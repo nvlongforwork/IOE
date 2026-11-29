@@ -1561,7 +1561,7 @@
     },
     {
       "id": 167,
-      "question": "Find one mistake from the following underlined parts: There are some orange juice and some milk to drink.",
+      "question": "Find one mistake from the following underlined parts: There <u>are</u> <u>some</u> orange <u>juice</u> and some milk <u>to</u> drink.",
       "options": [
         "A. some",
         "B. are",
@@ -1569,7 +1569,7 @@
         "D. juice"
       ],
       "answer": "B. are",
-      "explanation": "Đáp án: \"are\""
+      "explanation": "“Orange juice” là danh từ không đếm được nên phải dùng “There is”, không phải “There are”. Sửa “are” thành “is”: There is some orange juice and some milk to drink."
     },
     {
       "id": 168,

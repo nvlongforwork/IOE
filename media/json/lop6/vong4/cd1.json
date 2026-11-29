@@ -1348,7 +1348,7 @@
     },
     {
       "id": 113,
-      "question": "Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: He began his career as a newsreader at the age of twenty-five.",
+      "question": "Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: He began his <u>career</u> as a newsreader at the age of twenty-five.",
       "options": [
         "A. working",
         "B. company",
@@ -1356,7 +1356,7 @@
         "D. job"
       ],
       "answer": "D. job",
-      "explanation": "Trong câu “Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: He began his career as a newsreader at the age of twenty-fi…”, ngữ cảnh và cụm từ đi kèm quyết định từ hoặc dạng từ cần dùng. Vì vậy chọn “job”; các phương án khác không khớp nghĩa hoặc cấu trúc."
+      "explanation": "“Career” nghĩa là sự nghiệp, nghề nghiệp — gần nghĩa nhất với “job”. “Working” là việc đang làm, “company” là công ty, “exercise” là bài tập, đều không thay thế được."
     },
     {
       "id": 114,
@@ -1372,7 +1372,7 @@
     },
     {
       "id": 115,
-      "question": "Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: Finally, Alice helped the White Queen defeat the Red Queen.",
+      "question": "Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: <u>Finally</u>, Alice helped the White Queen defeat the Red Queen.",
       "options": [
         "A. Firstly",
         "B. Then",
@@ -1380,7 +1380,7 @@
         "D. In the end"
       ],
       "answer": "D. In the end",
-      "explanation": "Trong câu “Choose the word(s) CLOSEST in meaning to the underlined word/phrase in the following sentence: Finally, Alice helped the White Queen defeat the Red Queen”, ngữ cảnh và cụm từ đi kèm quyết định từ hoặc dạng từ cần dùng. Vì vậy chọn “In the end”; các phương án khác không khớp nghĩa hoặc cấu trúc."
+      "explanation": "“Finally” nghĩa là cuối cùng, đồng nghĩa với “In the end”. “Firstly” là đầu tiên; “Then” và “After that” là sau đó, chưa phải cuối cùng."
     }
   ],
   "part_B": [
