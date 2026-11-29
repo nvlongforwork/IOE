@@ -135,17 +135,19 @@
                 <div class="w-9 h-9 sm:w-10 sm:h-10 bg-ruby text-white rounded-lg flex items-center justify-center shrink-0 text-base sm:text-lg">
                     <i class="fas fa-graduation-cap"></i>
                 </div>
-                <span class="font-bold text-ruby text-sm sm:text-base shrink-0">Ruby School</span>
+                <!-- Máy điện thoại dọc thì ẩn chữ, chỉ để lại logo: nếu không, chữ này
+                     đẩy sang phải và đè lên đồng hồ khi số câu có 3 chữ số (vd 0/199). -->
+                <span class="font-bold text-ruby text-sm sm:text-base hidden xs:inline truncate">Ruby School</span>
                 <div class="min-w-0 hidden sm:block">
                     <div class="font-bold text-gray-800 text-sm leading-tight">Bài Thi Thực Hành</div>
                     <div class="text-xs text-gray-500 truncate max-w-[180px]" id="quiz-student-info">Tên - Lớp</div>
                 </div>
             </div>
 
-            <div class="flex items-center gap-2 sm:gap-4">
+            <div class="flex items-center gap-2 sm:gap-4 shrink-0">
                 <div class="text-center">
                     <div class="text-[10px] font-semibold text-gray-400 uppercase tracking-wide hidden sm:block">Thời gian</div>
-                    <div id="timer" class="font-mono text-lg sm:text-xl font-bold text-gray-800">00:00</div>
+                    <div id="timer" class="font-mono text-base sm:text-xl font-bold text-gray-800">00:00</div>
                 </div>
                 <!-- Answered count (mobile) -->
                 <div id="answered-count-mobile" class="text-xs font-bold text-gray-500 sm:hidden">0/0</div>
