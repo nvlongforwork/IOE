@@ -1222,15 +1222,15 @@
     },
     {
       "id": 97,
-      "question": "How much kerosene a week do they buy? - ...",
+      "question": "What do they buy every week? - ...",
       "options": [
-        "A. Over fourteen liters",
-        "B. Over four liters",
-        "C. Over forty liters",
-        "D. Over fourteen gallons"
+        "A. Dry cell batteries for their radio and camera",
+        "B. Dry cell batteries for their stereo and computers",
+        "C. Dry cell batteries for their torch and television",
+        "D. Dry cell batteries for their radio and flashlights"
       ],
-      "answer": "A. Over fourteen liters",
-      "explanation": "Câu hỏi hỏi về lượng dầu mua mỗi tuần nên đáp án phải là một mức số lượng. Bản ghi cho biết họ mua hơn mười bốn lít một tuần.",
+      "answer": "D. Dry cell batteries for their radio and flashlights",
+      "explanation": "Bản ghi cho biết họ mua pin cho radio và đèn pin. Ba phương án còn lại nêu sai thiết bị.",
       "audio": "media/audio/lop7/3a53c519824606c77c09.mp3"
     },
     {
