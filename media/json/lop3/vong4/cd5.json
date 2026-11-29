@@ -7,7 +7,7 @@
       "question": "Sắp xếp: Santa Claus/ coffee?/ drinking/ like/ Does/",
       "options": [],
       "answer": "Does Santa Claus like drinking coffee?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does Santa Claus like drinking coffee?”. Nguồn đối chiếu: đề IOE gốc số 37, câu 69."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Santa”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Santa Claus like drinking coffee?”. Nguồn đối chiếu: đề IOE gốc số 37, câu 69."
     },
     {
       "id": 2,
@@ -140,7 +140,7 @@
       "question": "Sắp xếp: you/ “Tom and Jerry”?/ Do/ like/",
       "options": [],
       "answer": "Do you like “Tom and Jerry”?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you like “Tom and Jerry”?”. Nguồn đối chiếu: đề IOE gốc số 38, câu 120."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like “Tom and Jerry”?”. Nguồn đối chiếu: đề IOE gốc số 38, câu 120."
     },
     {
       "id": 21,
@@ -154,7 +154,7 @@
       "question": "Sắp xếp: come/ teacher/ in?/ . May I/ Good morning/",
       "options": [],
       "answer": "Good morning teacher. May I come in?",
-      "explanation": "Đặt “Good” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Good morning teacher. May I come in?”. Nguồn đối chiếu: đề IOE gốc số 30, câu 59."
+      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Good morning teacher. May I come in?”. Nguồn đối chiếu: đề IOE gốc số 30, câu 59."
     },
     {
       "id": 23,
@@ -175,7 +175,7 @@
       "question": "Sắp xếp: where/ the/ Excuse me, / principal’s room?/ is/",
       "options": [],
       "answer": "Excuse me, where is the principal’s room?",
-      "explanation": "Đặt “Excuse” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Excuse me, where is the principal’s room?”. Nguồn đối chiếu: đề IOE gốc số 18, câu 48."
+      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Excuse me, where is the principal’s room?”. Nguồn đối chiếu: đề IOE gốc số 18, câu 48."
     },
     {
       "id": 26,
@@ -189,21 +189,21 @@
       "question": "Sắp xếp: rice?/ I have/ more/ some/ Can/",
       "options": [],
       "answer": "Can I have some more rice?",
-      "explanation": "Đặt “Can” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Can I have some more rice?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 19."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I have some more rice?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 19."
     },
     {
       "id": 28,
       "question": "Sắp xếp: a/ your house/ have/ Does/ garage?/",
       "options": [],
       "answer": "Does your house have a garage?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does your house have a garage?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 48."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your house”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your house have a garage?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 48."
     },
     {
       "id": 29,
       "question": "Sắp xếp: Does/ he/ football after school?/ play/",
       "options": [],
       "answer": "Does he play football after school?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does he play football after school?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 180."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he play football after school?”. Nguồn đối chiếu: đề IOE gốc số 39, câu 180."
     },
     {
       "id": 30,
@@ -217,7 +217,7 @@
       "question": "Sắp xếp: any/ you/ pets?/ Do/ have/",
       "options": [],
       "answer": "Do you have any pets?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you have any pets?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 32."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you have any pets?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 32."
     },
     {
       "id": 32,
@@ -231,7 +231,7 @@
       "question": "Sắp xếp: favourite/ Science/ your/ subject?/ Is/",
       "options": [],
       "answer": "Is Science your favourite subject?",
-      "explanation": "Đặt “Is” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Is Science your favourite subject?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 129."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Science”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Science your favourite subject?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 129."
     },
     {
       "id": 34,
@@ -266,7 +266,7 @@
       "question": "Sắp xếp: you/ right now?/ at home/ Are/",
       "options": [],
       "answer": "Are you at home right now?",
-      "explanation": "Đặt “Are” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Are you at home right now?”. Nguồn đối chiếu: đề IOE gốc số 40, câu 37."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you at home right now?”. Nguồn đối chiếu: đề IOE gốc số 40, câu 37."
     },
     {
       "id": 39,
@@ -336,7 +336,7 @@
       "question": "Sắp xếp: bluff?/ like/ Do you/ man’s/ blind/",
       "options": [],
       "answer": "Do you like blind man’s bluff?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you like blind man’s bluff?”. Nguồn đối chiếu: đề IOE gốc số 41, câu 84."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like blind man’s bluff?”. Nguồn đối chiếu: đề IOE gốc số 41, câu 84."
     },
     {
       "id": 49,
@@ -399,7 +399,7 @@
       "question": "Sắp xếp: have/ Do you/ Susan?/ any/ pets,/",
       "options": [],
       "answer": "Do you have any pets, Susan?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you have any pets, Susan?”. Nguồn đối chiếu: đề IOE gốc số 30, câu 148."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you have any pets, Susan?”. Nguồn đối chiếu: đề IOE gốc số 30, câu 148."
     },
     {
       "id": 58,
@@ -448,7 +448,7 @@
       "question": "Sắp xếp: please?/ I/ sit/ Can/ here/",
       "options": [],
       "answer": "Can I sit here please?",
-      "explanation": "Đặt “Can” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Can I sit here please?”. Nguồn đối chiếu: đề IOE gốc số 48, câu 120."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I sit here please?”. Nguồn đối chiếu: đề IOE gốc số 48, câu 120."
     },
     {
       "id": 65,
@@ -518,7 +518,7 @@
       "question": "Sắp xếp: in a/ your sister/ work/ factory?/ Does/",
       "options": [],
       "answer": "Does your sister work in a factory?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does your sister work in a factory?”. Nguồn đối chiếu: đề IOE gốc số 36, câu 182."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your sister”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your sister work in a factory?”. Nguồn đối chiếu: đề IOE gốc số 36, câu 182."
     },
     {
       "id": 75,
@@ -560,7 +560,7 @@
       "question": "Sắp xếp: Does/ your/ friend/ a robot?/ have/",
       "options": [],
       "answer": "Does your friend have a robot?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does your friend have a robot?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 48."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your friend”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your friend have a robot?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 48."
     },
     {
       "id": 81,
@@ -728,7 +728,7 @@
       "question": "Sắp xếp: work/ Do/ a company?/ your parents/ in/",
       "options": [],
       "answer": "Do your parents work in a company?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do your parents work in a company?”. Nguồn đối chiếu: đề IOE gốc số 40, câu 73."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your parents”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your parents work in a company?”. Nguồn đối chiếu: đề IOE gốc số 40, câu 73."
     },
     {
       "id": 105,
@@ -924,7 +924,7 @@
       "question": "Sắp xếp: hide-and-seek?/ Do you/ play/ like/ to/",
       "options": [],
       "answer": "Do you like to play hide-and-seek?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you like to play hide-and-seek?”. Nguồn đối chiếu: đề IOE gốc số 38, câu 136."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like to play hide-and-seek?”. Nguồn đối chiếu: đề IOE gốc số 38, câu 136."
     },
     {
       "id": 133,
@@ -938,7 +938,7 @@
       "question": "Sắp xếp: your parents/ right now?/ at home/ Are/",
       "options": [],
       "answer": "Are your parents at home right now?",
-      "explanation": "Đặt “Are” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Are your parents at home right now?”. Nguồn đối chiếu: đề IOE gốc số 47, câu 31."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “your parents”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are your parents at home right now?”. Nguồn đối chiếu: đề IOE gốc số 47, câu 31."
     },
     {
       "id": 135,
@@ -1022,7 +1022,7 @@
       "question": "Sắp xếp: a pond/ of/ Is there/ in front/ your house?/",
       "options": [],
       "answer": "Is there a pond in front of your house?",
-      "explanation": "Đặt “Is” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Is there a pond in front of your house?”. Nguồn đối chiếu: đề IOE gốc số 35, câu 135."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is there a pond in front of your house?”. Nguồn đối chiếu: đề IOE gốc số 35, câu 135."
     },
     {
       "id": 147,
@@ -1048,7 +1048,7 @@
       "question": "Sắp xếp: in the/ Do you/ late/ evening?/ come home/",
       "options": [],
       "answer": "Do you come home late in the evening?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you come home late in the evening?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 92."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you come home late in the evening?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 92."
     },
     {
       "id": 150,
@@ -1098,7 +1098,7 @@
       "question": "Sắp xếp: pencil case?/ in your/ Are/ there any/ crayons/",
       "options": [],
       "answer": "Are there any crayons in your pencil case?",
-      "explanation": "Đặt “Are” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Are there any crayons in your pencil case?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 72."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any crayons in your pencil case?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 72."
     },
     {
       "id": 155,
@@ -1288,7 +1288,7 @@
       "question": "Sắp xếp: Does Khanh/ bluff/ blind man’s/ play/ break time?/ at/",
       "options": [],
       "answer": "Does Khanh play blind man’s bluff at break time?",
-      "explanation": "Đặt “Does” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Does Khanh play blind man’s bluff at break time?”. Nguồn đối chiếu: đề IOE gốc số 42, câu 74."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Khanh”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Khanh play blind man’s bluff at break time?”. Nguồn đối chiếu: đề IOE gốc số 42, câu 74."
     },
     {
       "id": 175,
@@ -1484,7 +1484,7 @@
       "question": "Sắp xếp: over there?/ on the desk/ that/ Is/ your pencil sharpener/",
       "options": [],
       "answer": "Is that your pencil sharpener on the desk over there?",
-      "explanation": "Đặt “Is” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Is that your pencil sharpener on the desk over there?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 8."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that your”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that your pencil sharpener on the desk over there?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 8."
     },
     {
       "id": 193,
@@ -1575,7 +1575,7 @@
       "question": "Sắp xếp: you play/ badminton/ Do/ yard at break time?/ in the school/",
       "options": [],
       "answer": "Do you play badminton in the school yard at break time?",
-      "explanation": "Đặt “Do” ở đầu để tạo câu hỏi Yes/No; sau đó là chủ ngữ và phần còn lại của câu. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Do you play badminton in the school yard at break time?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 194."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you play badminton in the school yard at break time?”. Nguồn đối chiếu: đề IOE gốc số 44, câu 194."
     }
   ],
   "part_B": [],
