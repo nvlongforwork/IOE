@@ -1,5 +1,5 @@
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-    body { font-family: 'Inter', sans-serif; background: #f8f9fa; color: #333; overflow-x: hidden; }
+    @import url('./inter.css');
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background: #f8f9fa; color: #333; overflow-x: hidden; }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #f1f1f1; }
     ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
@@ -28,6 +28,31 @@
 
 #global-modal { background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); }
 #sidebar-overlay { background: rgba(0,0,0,0.4); }
-#audio-player { height: 44px; }
 .result-decoration { background-image: radial-gradient(circle at 2px 2px,white 1px,transparent 0); background-size: 20px 20px; }
 .question-media { max-height: 260px; object-fit: contain; }
+
+/* ---------------------------------------------------------------
+   css/tailwind.css là bản BIÊN DỊCH SẴN: lớp nào chưa từng dùng thì
+   không có trong đó. Dưới đây là đúng những lớp mới cần cho nút nghe
+   cỡ lớn và phần đệm dưới đáp án, lấy theo đúng thang của Tailwind.
+   --------------------------------------------------------------- */
+.h-12 { height: 3rem; }
+.w-12 { width: 3rem; }
+.h-14 { height: 3.5rem; }
+.h-20 { height: 5rem; }
+.w-20 { width: 5rem; }
+.h-3  { height: .75rem; }
+.pb-6 { padding-bottom: 1.5rem; }
+.gap-1 { gap: .25rem; }
+.leading-snug { line-height: 1.375; }
+.text-11 { font-size: 11px; line-height: 1rem; }
+@media (min-width:1024px) {
+    .lg\:h-20 { height: 5rem; }
+    .lg\:w-20 { width: 5rem; }
+    .lg\:h-3  { height: .75rem; }
+    .lg\:gap-5 { gap: 1.25rem; }
+    /* File này nạp SAU tailwind.css nên .h-12/.w-12 ở trên sẽ đè mất
+       .lg\:h-16/.lg\:w-16 của Tailwind. Khai báo lại để nút to đúng cỡ. */
+    .lg\:h-16 { height: 4rem; }
+    .lg\:w-16 { width: 4rem; }
+}

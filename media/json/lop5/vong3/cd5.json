@@ -1318,8 +1318,8 @@
       "id": 141,
       "question": "What is the _ _ _ _ _ of a box of chocolates?",
       "options": [],
-      "answer": "Have you finished",
-      "explanation": "Nghe file gốc, nhận diện từ hoặc cụm từ còn thiếu và điền “Have you finished”. Câu hoàn chỉnh là “What is the Have you finished of a box of chocolates?”. Kiểm tra cả chính tả, dạng từ và nghĩa của câu sau khi điền. Nguồn: IOE Lớp 6, đề 1, câu 157.",
+      "answer": "price",
+      "explanation": "Nghe từ hoặc cụm từ trong file MP3 gốc, rồi điền đúng phần còn thiếu. Từ/cụm đúng là “price”.",
       "audio": "media/audio/lop5/66ebe85d82bd8ba2f2d4.mp3"
     },
     {

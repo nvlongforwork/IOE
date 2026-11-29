@@ -6,8 +6,11 @@
     <title>LUYỆN THI IOE - Ruby School</title>
 
     <link rel="stylesheet" href="./css/tailwind.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!-- Font Awesome 6.4.0 + html2canvas 1.4.1 để sẵn trong máy, không tải từ Internet:
+         mất mạng hay wifi trường yếu thì biểu tượng và nút "Lưu kết quả" vẫn chạy. -->
+    <link rel="stylesheet" href="./css/fontawesome.min.css">
+    <link rel="stylesheet" href="./css/fa-solid.min.css">
+    <script src="./js/html2canvas.min.js"></script>
 
     <link rel="stylesheet" href="./css/styles.css">
 </head>
@@ -125,9 +128,9 @@
         <header class="bg-white border-b border-gray-200 px-3 sm:px-6 py-3 flex justify-between items-center shrink-0 z-20">
             <div class="flex items-center gap-2 sm:gap-3 min-w-0">
                 <!-- Sidebar toggle (mobile only) -->
-                <button id="btn-sidebar-toggle"
-                    class="md:hidden w-9 h-9 bg-gray-100 text-gray-600 rounded-lg flex items-center justify-center shrink-0">
-                    <i class="fas fa-list-ol text-sm"></i>
+                <button id="btn-sidebar-toggle" aria-label="Danh sách câu hỏi" title="Danh sách câu hỏi"
+                    class="md:hidden h-9 px-2 bg-gray-100 text-gray-600 rounded-lg flex items-center justify-center gap-1 shrink-0">
+                    <i class="fas fa-list-ol text-sm"></i><span class="text-11 font-semibold">Câu</span>
                 </button>
                 <div class="w-9 h-9 sm:w-10 sm:h-10 bg-ruby text-white rounded-lg flex items-center justify-center shrink-0 text-base sm:text-lg">
                     <i class="fas fa-graduation-cap"></i>
@@ -219,10 +222,28 @@
                             </div>
                             <div id="question-image" class="mb-4 hidden">
                             </div>
+                            <!-- Nút nghe cỡ lớn cho học sinh nhỏ: tam giác bé của trình duyệt
+                                 quá khó bấm trên điện thoại, lại kèm menu "Tải xuống". -->
                             <div id="question-audio" class="mb-4 hidden">
-                                <audio id="audio-player" controls class="w-full rounded-lg">
+                                <audio id="audio-player" class="hidden" preload="metadata">
                                     <source id="audio-src" src="" type="audio/mpeg">
                                 </audio>
+                                <div class="flex items-center gap-3 lg:gap-5 bg-gray-50 border border-gray-200 rounded-2xl p-3 lg:p-5">
+                                    <button id="btn-audio-play" type="button" aria-label="Nghe"
+                                        class="shrink-0 w-14 h-14 lg:w-20 lg:h-20 rounded-full bg-ruby text-white text-xl lg:text-3xl flex items-center justify-center shadow-md active:scale-95 transition-all">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                    <div class="flex-1 min-w-0">
+                                        <div id="audio-label" class="text-sm lg:text-xl font-semibold text-gray-700">Bấm để nghe</div>
+                                        <div class="mt-2 h-2 lg:h-3 w-full bg-gray-200 rounded-full overflow-hidden">
+                                            <div id="audio-progress" class="h-full w-0 bg-ruby rounded-full"></div>
+                                        </div>
+                                    </div>
+                                    <button id="btn-audio-replay" type="button" aria-label="Nghe lại" title="Nghe lại"
+                                        class="shrink-0 w-12 h-12 lg:w-16 lg:h-16 rounded-full bg-white border border-gray-300 text-gray-600 text-base lg:text-2xl flex items-center justify-center active:scale-95 transition-all">
+                                        <i class="fas fa-rotate-left"></i>
+                                    </button>
+                                </div>
                             </div>
                             <div id="question-text" translate="no" class="notranslate
                                 text-xl sm:text-2xl lg:text-4xl font-semibold text-gray-800 leading-relaxed">
@@ -230,7 +251,7 @@
                         </div>
 
                         <!-- Options -->
-                        <div class="notranslate flex flex-col gap-3" id="options-container" translate="no">
+                        <div class="notranslate flex flex-col gap-3 pb-6" id="options-container" translate="no">
                         </div>
 
                     </div>

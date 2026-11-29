@@ -398,6 +398,43 @@
         updateAnsweredCount();
     }
 
+    // ===== Nút nghe cỡ lớn =====
+    // Thanh <audio controls> mặc định của trình duyệt có nút play bé xíu và kèm
+    // menu "Tải xuống", học sinh lớp 3-5 rất khó bấm trên điện thoại.
+    function resetAudioUI() {
+        const bar  = document.getElementById('audio-progress');
+        const lbl  = document.getElementById('audio-label');
+        const icon = document.querySelector('#btn-audio-play i');
+        if (bar)  bar.style.width = '0%';
+        if (lbl)  lbl.textContent = 'Bấm để nghe';
+        if (icon) icon.className = 'fas fa-play';
+    }
+
+    function setupAudioControls() {
+        const aud    = document.getElementById('audio-player');
+        const btn    = document.getElementById('btn-audio-play');
+        const replay = document.getElementById('btn-audio-replay');
+        const bar    = document.getElementById('audio-progress');
+        const lbl    = document.getElementById('audio-label');
+        if (!aud || !btn) return;
+        const icon = () => btn.querySelector('i');
+
+        btn.onclick = () => { if (aud.paused) aud.play().catch(()=>{}); else aud.pause(); };
+        replay.onclick = () => { aud.currentTime = 0; aud.play().catch(()=>{}); };
+
+        aud.addEventListener('play',  () => { icon().className = 'fas fa-pause'; lbl.textContent = 'Đang phát…'; });
+        aud.addEventListener('pause', () => { icon().className = 'fas fa-play';  lbl.textContent = 'Tạm dừng – bấm để nghe tiếp'; });
+        aud.addEventListener('ended', () => {
+        icon().className = 'fas fa-play';
+        lbl.textContent = 'Nghe xong – bấm ↺ để nghe lại';
+        bar.style.width = '100%';
+        });
+        aud.addEventListener('timeupdate', () => {
+        if (aud.duration) bar.style.width = (aud.currentTime / aud.duration * 100) + '%';
+        });
+        aud.addEventListener('error', () => { lbl.textContent = 'Không tải được file nghe'; });
+    }
+
     function renderQuestion(index) {
         if (index<0||index>=appState.questions.length) return;
         const old = document.getElementById(`nav-btn-${appState.currentQuestionIndex}`);
@@ -442,9 +479,11 @@
         audPlayer.load();
         qAudEl.classList.remove('hidden');
         } else {
+        audPlayer.pause();
         audSrc.src = '';
         qAudEl.classList.add('hidden');
         }
+        resetAudioUI();
 
         const opts = document.getElementById('options-container');
         opts.innerHTML = '';
@@ -472,14 +511,38 @@
         } else if (isOrder) {
         renderOrderUI(q, parseOrderFragments(q.text));
         } else {
+        // Đề dùng HAI quy ước ô trống khác hẳn nhau:
+        //   "beh_ _ _"  (gạch RỜI, có dấu cách) -> chỉ điền những CHỮ CÁI còn thiếu -> "ind"
+        //   "______" hoặc "..." (liền)          -> điền CẢ TỪ
+        // Trước đây màn hình lúc nào cũng ghi "Gõ từ/cụm từ còn thiếu", nên học sinh
+        // gõ "behind" và bị chấm sai dù viết đúng chính tả. Nay nhãn đổi theo đúng kiểu
+        // câu, và với kiểu gạch rời thì nói luôn cần bao nhiêu chữ cái.
+        const plain = String(q.text || '').replace(/<[^>]+>/g, '');
+        const run = plain.match(/_(?:[ \t]+_)+/);
+        const nLetters = run ? (run[0].match(/_/g) || []).length : 0;
+        const label = nLetters
+            ? `Gõ <b class="text-ruby">${nLetters} chữ cái</b> còn thiếu – chỉ phần chữ cái thôi:`
+            : 'Gõ từ/cụm từ còn thiếu:';
+        const hint = nLetters
+            ? `<p class="text-xs lg:text-base text-gray-400 mt-2 leading-snug">
+                 Ví dụ: <span class="font-mono text-gray-600">beh_ _ _</span> → gõ <b class="text-gray-700">ind</b>,
+                 <span class="text-gray-400">không gõ cả từ “behind”.</span>
+               </p>`
+            : '';
         opts.innerHTML = `
-            <label class="text-sm lg:text-xl font-semibold text-gray-500 mb-1 lg:mb-2 block">Gõ từ/cụm từ còn thiếu:</label>
-            <input type="text" id="fill-answer-input" autocomplete="off" autocorrect="off" spellcheck="false"
+            <label for="fill-answer-input" class="text-sm lg:text-xl font-semibold text-gray-500 mb-1 lg:mb-2 block">${label}</label>
+            <input type="text" id="fill-answer-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+            enterkeyhint="next"
             class="w-full px-4 py-3.5 lg:px-6 lg:py-6 rounded-xl border-2 border-gray-200 focus:border-ruby focus:ring-2 focus:ring-red-100 outline-none transition-all text-base lg:text-3xl font-medium text-gray-800"
-            placeholder="Nhập đáp án...">`;
+            placeholder="${nLetters ? nLetters + ' chữ cái...' : 'Nhập đáp án...'}">
+            ${hint}`;
         const inp = document.getElementById('fill-answer-input');
         inp.value = appState.answers[q.id]||'';
         inp.addEventListener('input', e => inputTextAnswer(q.id, e.target.value));
+        // Bàn phím điện thoại che mất nút "Tiếp theo"; bấm Enter là sang câu sau luôn.
+        inp.addEventListener('keydown', e => {
+            if (e.key === 'Enter') { e.preventDefault(); goNextQuestion(); }
+        });
         inp.focus();
         }
 
@@ -564,12 +627,15 @@
         document.getElementById('progress-bar').style.width = `${p}%`;
     }
 
-    document.getElementById('btn-prev').onclick = () => renderQuestion(appState.currentQuestionIndex-1);
-    document.getElementById('btn-next').onclick = () => {
+    function goNextQuestion() {
         if (appState.currentQuestionIndex===appState.questions.length-1) confirmSubmit();
         else renderQuestion(appState.currentQuestionIndex+1);
-    };
+    }
+
+    document.getElementById('btn-prev').onclick = () => renderQuestion(appState.currentQuestionIndex-1);
+    document.getElementById('btn-next').onclick = goNextQuestion;
     document.getElementById('btn-submit-top').onclick = confirmSubmit;
+    setupAudioControls();
 
     function startTimer() {
         appState.timeElapsed = 0;
@@ -658,8 +724,11 @@
             </div>
             </div>
             <div class="w-full bg-amber-50 border border-amber-200 rounded-2xl p-4 text-center">
-            <p class="text-amber-800 font-semibold text-sm"><i class="fas fa-exclamation-triangle text-amber-500 mr-1"></i>Bạn còn <b>${r1.wrong} câu sai</b>. Hãy làm lại để cải thiện điểm!</p>
+            <p class="text-amber-800 font-semibold text-sm"><i class="fas fa-exclamation-triangle text-amber-500 mr-1"></i>Bạn còn <b>${r1.wrong} câu sai</b>. Xem lại cho kỹ rồi hãy làm lại nhé!</p>
             </div>
+            <button id="btn-review-r1" class="w-full py-3.5 bg-gray-100 text-gray-700 font-bold rounded-2xl text-base flex items-center justify-center gap-2 hover:bg-gray-200 active:scale-95 transition-all">
+            <i class="fas fa-list-ul"></i> Xem lại ${r1.wrong} câu sai
+            </button>
             <button id="btn-start-round2" class="w-full py-3.5 bg-ruby text-white font-bold rounded-2xl text-base flex items-center justify-center gap-2 hover:bg-ruby-dark active:scale-95 transition-all">
             <i class="fas fa-redo"></i> Bắt đầu Lần 2
             </button>
@@ -674,6 +743,12 @@
         pctEl.textContent = `${cur}%`;
         circleEl.style.strokeDashoffset = 283 - (283 * cur / 100);
         }, 20);
+        // Trước đây màn hình Lần 1 chỉ có mỗi nút "Bắt đầu Lần 2": học sinh phải làm lại
+        // cả bài mà vẫn chưa biết mình sai câu nào. Giờ cho xem lại ngay.
+        document.getElementById('btn-review-r1').onclick = () => {
+        showScreen('screen-review');
+        renderReview('wrong');
+        };
         document.getElementById('btn-start-round2').onclick = startRetryMode;
     }
 
