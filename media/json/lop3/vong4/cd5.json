@@ -14,7 +14,7 @@
       "question": "Sắp xếp: is/ Her/ years old./ sister/ twelve/",
       "options": [],
       "answer": "Her sister is twelve years old.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Her sister is twelve years old.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 75."
+      "explanation": "Câu kể: chủ ngữ “Her sister” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “twelve years old”. Câu hoàn chỉnh: “Her sister is twelve years old.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 75."
     },
     {
       "id": 3,
@@ -28,21 +28,21 @@
       "question": "Sắp xếp: My school/ new./ all/ are/ things/",
       "options": [],
       "answer": "My school things are all new.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My school things are all new.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 109."
+      "explanation": "Câu kể: chủ ngữ “My school things” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “all new”. Câu hoàn chỉnh: “My school things are all new.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 109."
     },
     {
       "id": 5,
       "question": "Sắp xếp: tidy./ but/ Her/ room is/ small/",
       "options": [],
       "answer": "Her room is small but tidy.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Her room is small but tidy.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 182."
+      "explanation": "Câu kể: chủ ngữ “Her room” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “small but tidy”. Câu hoàn chỉnh: “Her room is small but tidy.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 182."
     },
     {
       "id": 6,
       "question": "Sắp xếp: in/ is/ the blue T-shirt/ my brother./ The boy/",
       "options": [],
       "answer": "The boy in the blue T-shirt is my brother.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The boy in the blue T-shirt is my brother.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 171."
+      "explanation": "Câu kể: chủ ngữ “The boy in the blue T-shirt” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my brother”. Câu hoàn chỉnh: “The boy in the blue T-shirt is my brother.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 171."
     },
     {
       "id": 7,
@@ -63,7 +63,7 @@
       "question": "Sắp xếp: in/ my bag./ There are/ pencils/ two/",
       "options": [],
       "answer": "There are two pencils in my bag.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are two pencils in my bag.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 123."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “two pencils in my bag” mà câu nói tới. Câu hoàn chỉnh: “There are two pencils in my bag.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 123."
     },
     {
       "id": 10,
@@ -77,42 +77,42 @@
       "question": "Sắp xếp: Andy./ is/ My name/",
       "options": [],
       "answer": "My name is Andy.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My name is Andy.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 99."
+      "explanation": "Câu kể: chủ ngữ “My name” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Andy”. Câu hoàn chỉnh: “My name is Andy.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 99."
     },
     {
       "id": 12,
       "question": "Sắp xếp: two rulers/ in/ school bag./ my/ There are/",
       "options": [],
       "answer": "There are two rulers in my school bag.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are two rulers in my school bag.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 109."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “two rulers in my school bag” mà câu nói tới. Câu hoàn chỉnh: “There are two rulers in my school bag.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 109."
     },
     {
       "id": 13,
       "question": "Sắp xếp: white. It's/ small./ Lan's eraser/ is/",
       "options": [],
       "answer": "Lan's eraser is white. It's small.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Lan's eraser is white. It's small.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 28."
+      "explanation": "Câu kể: chủ ngữ “Lan” đứng đầu, viết liền với động từ thành “Lan's” (= Lan is), rồi mới đến phần còn lại “eraser is white. It's small”. Câu hoàn chỉnh: “Lan's eraser is white. It's small.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 28."
     },
     {
       "id": 14,
       "question": "Sắp xếp: best./ Art/ I/ lessons/ like/",
       "options": [],
       "answer": "I like Art lessons best.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I like Art lessons best.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 29."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “Art lessons best”. Câu hoàn chỉnh: “I like Art lessons best.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 29."
     },
     {
       "id": 15,
       "question": "Sắp xếp: I/ am/ very/ now./ tired/",
       "options": [],
       "answer": "I am very tired now.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I am very tired now.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 95."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “am”, cuối cùng là phần còn lại “very tired now”. Câu hoàn chỉnh: “I am very tired now.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 95."
     },
     {
       "id": 16,
       "question": "Sắp xếp: school/ bags./ are/ our/ Those/",
       "options": [],
       "answer": "Those are our school bags.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Those are our school bags.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 117."
+      "explanation": "Câu kể: chủ ngữ “Those” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “our school bags”. Câu hoàn chỉnh: “Those are our school bags.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 117."
     },
     {
       "id": 17,
@@ -133,7 +133,7 @@
       "question": "Sắp xếp: summer./ sunny/ in/ always/ It is/",
       "options": [],
       "answer": "It is always sunny in summer.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It is always sunny in summer.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 19."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “always sunny in summer”. Câu hoàn chỉnh: “It is always sunny in summer.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 19."
     },
     {
       "id": 20,
@@ -147,7 +147,7 @@
       "question": "Sắp xếp: colouring/ now./ Alex is/ his/ pictures/",
       "options": [],
       "answer": "Alex is colouring his pictures now.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Alex is colouring his pictures now.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 135."
+      "explanation": "Câu kể: chủ ngữ “Alex” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “colouring his pictures now”. Câu hoàn chỉnh: “Alex is colouring his pictures now.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 135."
     },
     {
       "id": 22,
@@ -182,7 +182,7 @@
       "question": "Sắp xếp: Nam./ outside, / go/ Let’s/",
       "options": [],
       "answer": "Let’s go outside, Nam.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Let’s go outside, Nam.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 178."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “go”, rồi mới đến phần còn lại “outside, Nam”. Câu hoàn chỉnh: “Let’s go outside, Nam.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 178."
     },
     {
       "id": 27,
@@ -210,7 +210,7 @@
       "question": "Sắp xếp: on the wall./ hangs/ the clock/ My father/",
       "options": [],
       "answer": "My father hangs the clock on the wall.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My father hangs the clock on the wall.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 104."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My father hangs the clock on the wall.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 104."
     },
     {
       "id": 31,
@@ -238,14 +238,14 @@
       "question": "Sắp xếp: twelve/ is/ old./ She/ years/",
       "options": [],
       "answer": "She is twelve years old.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “She is twelve years old.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 154."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “twelve years old”. Câu hoàn chỉnh: “She is twelve years old.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 154."
     },
     {
       "id": 35,
       "question": "Sắp xếp: I like/ my friends./ to go/ with/ to school/",
       "options": [],
       "answer": "I like to go to school with my friends.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I like to go to school with my friends.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 75."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “to go to school with my friends”. Câu hoàn chỉnh: “I like to go to school with my friends.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 75."
     },
     {
       "id": 36,
@@ -259,7 +259,7 @@
       "question": "Sắp xếp: My family/ watching/ now./ is/ TV/",
       "options": [],
       "answer": "My family is watching TV now.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My family is watching TV now.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 29."
+      "explanation": "Câu kể: chủ ngữ “My family” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “watching TV now”. Câu hoàn chỉnh: “My family is watching TV now.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 29."
     },
     {
       "id": 38,
@@ -280,7 +280,7 @@
       "question": "Sắp xếp: football/ and James/ likes basketball./ likes/ Jacob/",
       "options": [],
       "answer": "Jacob likes football and James likes basketball.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Jacob likes football and James likes basketball.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 142."
+      "explanation": "Câu kể: chủ ngữ “Jacob” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “football and James likes basketball”. Câu hoàn chỉnh: “Jacob likes football and James likes basketball.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 142."
     },
     {
       "id": 41,
@@ -308,7 +308,7 @@
       "question": "Sắp xếp: is/ bag/ Your/ pink./ school/",
       "options": [],
       "answer": "Your school bag is pink.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Your school bag is pink.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 75."
+      "explanation": "Câu kể: chủ ngữ “Your school bag” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “pink”. Câu hoàn chỉnh: “Your school bag is pink.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 75."
     },
     {
       "id": 45,
@@ -322,14 +322,14 @@
       "question": "Sắp xếp: Nguyen Du Primary School./ I am/ at/ a/ student/",
       "options": [],
       "answer": "I am a student at Nguyen Du Primary School.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I am a student at Nguyen Du Primary School.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 56."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “am”, cuối cùng là phần còn lại “a student at Nguyen Du Primary School”. Câu hoàn chỉnh: “I am a student at Nguyen Du Primary School.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 56."
     },
     {
       "id": 47,
       "question": "Sắp xếp: cooking/ doesn’t/ He/ like/ at home./",
       "options": [],
       "answer": "He doesn’t like cooking at home.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “He doesn’t like cooking at home.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 51."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “doesn’t”, cuối cùng là phần còn lại “like cooking at home”. Câu hoàn chỉnh: “He doesn’t like cooking at home.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 51."
     },
     {
       "id": 48,
@@ -350,35 +350,35 @@
       "question": "Sắp xếp: next to/ the living room./ The/ is/ kitchen/",
       "options": [],
       "answer": "The kitchen is next to the living room.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The kitchen is next to the living room.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 34."
+      "explanation": "Câu kể: chủ ngữ “The kitchen” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “next to the living room”. Câu hoàn chỉnh: “The kitchen is next to the living room.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 34."
     },
     {
       "id": 51,
       "question": "Sắp xếp: blue/ It/ is/ phone./ a/",
       "options": [],
       "answer": "It is a blue phone.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It is a blue phone.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 111."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a blue phone”. Câu hoàn chỉnh: “It is a blue phone.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 111."
     },
     {
       "id": 52,
       "question": "Sắp xếp: like/ the/ weather./ I/ windy/",
       "options": [],
       "answer": "I like the windy weather.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I like the windy weather.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 177."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “the windy weather”. Câu hoàn chỉnh: “I like the windy weather.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 177."
     },
     {
       "id": 53,
       "question": "Sắp xếp: in/ My/ father/ is/ the kitchen./",
       "options": [],
       "answer": "My father is in the kitchen.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My father is in the kitchen.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 28."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in the kitchen”. Câu hoàn chỉnh: “My father is in the kitchen.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 28."
     },
     {
       "id": 54,
       "question": "Sắp xếp: Don’t/ much fast/ eat/ food./ too/",
       "options": [],
       "answer": "Don’t eat too much fast food.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Don’t eat too much fast food.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 38."
+      "explanation": "Câu mệnh lệnh phủ định: “Don’t” đứng đầu, ngay sau là động từ nguyên mẫu “eat”, rồi đến phần còn lại “too much fast food”. Câu hoàn chỉnh: “Don’t eat too much fast food.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 38."
     },
     {
       "id": 55,
@@ -392,7 +392,7 @@
       "question": "Sắp xếp: seek/ with my friends./ hide/ I play/ and/",
       "options": [],
       "answer": "I play hide and seek with my friends.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I play hide and seek with my friends.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 79."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “play”, cuối cùng là phần bổ sung “hide and seek with my friends”. Câu hoàn chỉnh: “I play hide and seek with my friends.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 79."
     },
     {
       "id": 57,
@@ -406,42 +406,42 @@
       "question": "Sắp xếp: cake./ pink/ a/ It is/",
       "options": [],
       "answer": "It is a pink cake.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It is a pink cake.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 11."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a pink cake”. Câu hoàn chỉnh: “It is a pink cake.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 11."
     },
     {
       "id": 59,
       "question": "Sắp xếp: big/ I/ want/ a/ carrot./",
       "options": [],
       "answer": "I want a big carrot.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I want a big carrot.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 112."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “want”, cuối cùng là phần bổ sung “a big carrot”. Câu hoàn chỉnh: “I want a big carrot.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 112."
     },
     {
       "id": 60,
       "question": "Sắp xếp: I/ read/ to/ books./ like/",
       "options": [],
       "answer": "I like to read books.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I like to read books.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 140."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “to read books”. Câu hoàn chỉnh: “I like to read books.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 140."
     },
     {
       "id": 61,
       "question": "Sắp xếp: photos./ taking/ He/ really/ likes/",
       "options": [],
       "answer": "He really likes taking photos.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “He really likes taking photos.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 153."
+      "explanation": "Câu kể: chủ ngữ “He really” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “taking photos”. Câu hoàn chỉnh: “He really likes taking photos.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 153."
     },
     {
       "id": 62,
       "question": "Sắp xếp: My family/ the drawer./ album/ in/ is/",
       "options": [],
       "answer": "My family album is in the drawer.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My family album is in the drawer.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 18."
+      "explanation": "Câu kể: chủ ngữ “My family album” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in the drawer”. Câu hoàn chỉnh: “My family album is in the drawer.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 18."
     },
     {
       "id": 63,
       "question": "Sắp xếp: in/ my classroom./ are/ There/ twenty desks/",
       "options": [],
       "answer": "There are twenty desks in my classroom.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are twenty desks in my classroom.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 97."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “twenty desks in my classroom” mà câu nói tới. Câu hoàn chỉnh: “There are twenty desks in my classroom.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 97."
     },
     {
       "id": 64,
@@ -455,21 +455,21 @@
       "question": "Sắp xếp: don’t/ have/ pencils./ any/ I/",
       "options": [],
       "answer": "I don’t have any pencils.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I don’t have any pencils.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 162."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “have any pencils”. Câu hoàn chỉnh: “I don’t have any pencils.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 162."
     },
     {
       "id": 66,
       "question": "Sắp xếp: his free time./ often/ reads books/ in/ My father/",
       "options": [],
       "answer": "My father often reads books in his free time.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My father often reads books in his free time.”. Nguồn đối chiếu: đề IOE gốc số 19, câu 23."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu, trạng từ tần suất “often” đứng trước động từ “reads”, cuối cùng là phần bổ sung “books in his free time”. Câu hoàn chỉnh: “My father often reads books in his free time.”. Nguồn đối chiếu: đề IOE gốc số 19, câu 23."
     },
     {
       "id": 67,
       "question": "Sắp xếp: and/ your pencil/ Show me/ rulers, / please./",
       "options": [],
       "answer": "Show me your pencil and rulers, please.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Show me your pencil and rulers, please.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 99."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Show” đứng ngay đầu câu, theo sau là “me your pencil and rulers, please”. Câu hoàn chỉnh: “Show me your pencil and rulers, please.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 99."
     },
     {
       "id": 68,
@@ -483,7 +483,7 @@
       "question": "Sắp xếp: room./ a bookcase/ my/ There’s/ in/",
       "options": [],
       "answer": "There’s a bookcase in my room.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There’s a bookcase in my room.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 49."
+      "explanation": "Câu kể: chủ ngữ “There” đứng đầu, viết liền với động từ thành “There’s” (= There is), rồi mới đến phần còn lại “a bookcase in my room”. Câu hoàn chỉnh: “There’s a bookcase in my room.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 49."
     },
     {
       "id": 70,
@@ -497,21 +497,21 @@
       "question": "Sắp xếp: volleyball/ after/ He often/ plays/ school./",
       "options": [],
       "answer": "He often plays volleyball after school.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “He often plays volleyball after school.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 101."
+      "explanation": "Câu kể gồm hai vế nối bằng “after”: vế đầu “He often plays volleyball”, vế sau “school”. Câu hoàn chỉnh: “He often plays volleyball after school.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 101."
     },
     {
       "id": 72,
       "question": "Sắp xếp: with Nhung./ I always/ go/ school/ to/",
       "options": [],
       "answer": "I always go to school with Nhung.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I always go to school with Nhung.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 108."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, trạng từ tần suất “always” đứng trước động từ “go”, cuối cùng là phần bổ sung “to school with Nhung”. Câu hoàn chỉnh: “I always go to school with Nhung.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 108."
     },
     {
       "id": 73,
       "question": "Sắp xếp: School./ is/ school/ My/ Nguyen Gia Thieu/",
       "options": [],
       "answer": "My school is Nguyen Gia Thieu School.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My school is Nguyen Gia Thieu School.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 164."
+      "explanation": "Câu kể: chủ ngữ “My school” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Nguyen Gia Thieu School”. Câu hoàn chỉnh: “My school is Nguyen Gia Thieu School.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 164."
     },
     {
       "id": 74,
@@ -525,7 +525,7 @@
       "question": "Sắp xếp: cat/ the table./ is a/ next to/ There/",
       "options": [],
       "answer": "There is a cat next to the table.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There is a cat next to the table.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 50."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “is”, rồi mới đến danh từ “a cat next to the table” mà câu nói tới. Câu hoàn chỉnh: “There is a cat next to the table.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 50."
     },
     {
       "id": 76,
@@ -539,21 +539,21 @@
       "question": "Sắp xếp: weather/ sunny/ today./ is/ The/",
       "options": [],
       "answer": "The weather is sunny today.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The weather is sunny today.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 35."
+      "explanation": "Câu kể: chủ ngữ “The weather” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “sunny today”. Câu hoàn chỉnh: “The weather is sunny today.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 35."
     },
     {
       "id": 78,
       "question": "Sắp xếp: Friday/ is/ day./ favourite/ my/",
       "options": [],
       "answer": "Friday is my favourite day.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Friday is my favourite day.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 45."
+      "explanation": "Câu kể: chủ ngữ “Friday” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my favourite day”. Câu hoàn chỉnh: “Friday is my favourite day.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 45."
     },
     {
       "id": 79,
       "question": "Sắp xếp: green/ pen./ It is/ a/",
       "options": [],
       "answer": "It is a green pen.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It is a green pen.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 125."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a green pen”. Câu hoàn chỉnh: “It is a green pen.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 125."
     },
     {
       "id": 80,
@@ -567,21 +567,21 @@
       "question": "Sắp xếp: It/ a/ school bus./ green/ is/",
       "options": [],
       "answer": "It is a green school bus.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It is a green school bus.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 142."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a green school bus”. Câu hoàn chỉnh: “It is a green school bus.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 142."
     },
     {
       "id": 82,
       "question": "Sắp xếp: The white cat/ that/ is/ desk./ on/",
       "options": [],
       "answer": "The white cat is on that desk.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The white cat is on that desk.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 95."
+      "explanation": "Câu kể: chủ ngữ “The white cat” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “on that desk”. Câu hoàn chỉnh: “The white cat is on that desk.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 95."
     },
     {
       "id": 83,
       "question": "Sắp xếp: My father/ in/ works/ a local/ hospital./",
       "options": [],
       "answer": "My father works in a local hospital.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My father works in a local hospital.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 144."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu, tiếp theo là động từ “works”, cuối cùng là phần bổ sung “in a local hospital”. Câu hoàn chỉnh: “My father works in a local hospital.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 144."
     },
     {
       "id": 84,
@@ -595,28 +595,28 @@
       "question": "Sắp xếp: Our/ is/ so much/ fun./ class/",
       "options": [],
       "answer": "Our class is so much fun.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Our class is so much fun.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 124."
+      "explanation": "Câu kể: chủ ngữ “Our class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “so much fun”. Câu hoàn chỉnh: “Our class is so much fun.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 124."
     },
     {
       "id": 86,
       "question": "Sắp xếp: playing/ and Sarah/ Linda/ board games./ are/",
       "options": [],
       "answer": "Linda and Sarah are playing board games.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Linda and Sarah are playing board games.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 15."
+      "explanation": "Câu kể: chủ ngữ “Linda” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Linda and Sarah are playing board games.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 15."
     },
     {
       "id": 87,
       "question": "Sắp xếp: sixty-seven/ is/ old./ years/ My grandfather/",
       "options": [],
       "answer": "My grandfather is sixty-seven years old.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My grandfather is sixty-seven years old.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 53."
+      "explanation": "Câu kể: chủ ngữ “My grandfather” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “sixty-seven years old”. Câu hoàn chỉnh: “My grandfather is sixty-seven years old.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 53."
     },
     {
       "id": 88,
       "question": "Sắp xếp: I/ would like/ a/ of milk./ glass/",
       "options": [],
       "answer": "I would like a glass of milk.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I would like a glass of milk.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 96."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “like a glass of milk”. Câu hoàn chỉnh: “I would like a glass of milk.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 96."
     },
     {
       "id": 89,
@@ -637,21 +637,21 @@
       "question": "Sắp xếp: and/ that is/ her pencil./ This is/ my pen/",
       "options": [],
       "answer": "This is my pen and that is her pencil.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “This is my pen and that is her pencil.”. Nguồn đối chiếu: đề IOE gốc số 22, câu 53."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my pen and that is her pencil”. Câu hoàn chỉnh: “This is my pen and that is her pencil.”. Nguồn đối chiếu: đề IOE gốc số 22, câu 53."
     },
     {
       "id": 92,
       "question": "Sắp xếp: a mat./ on/ is/ Lucy/ sitting/",
       "options": [],
       "answer": "Lucy is sitting on a mat.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Lucy is sitting on a mat.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 18."
+      "explanation": "Câu kể: chủ ngữ “Lucy” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “sitting on a mat”. Câu hoàn chỉnh: “Lucy is sitting on a mat.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 18."
     },
     {
       "id": 93,
       "question": "Sắp xếp: my/ toy./ This doll/ favourite/ is/",
       "options": [],
       "answer": "This doll is my favourite toy.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “This doll is my favourite toy.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 159."
+      "explanation": "Câu kể: chủ ngữ “This doll” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my favourite toy”. Câu hoàn chỉnh: “This doll is my favourite toy.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 159."
     },
     {
       "id": 94,
@@ -672,56 +672,56 @@
       "question": "Sắp xếp: three times/ He/ English/ a week./ has/",
       "options": [],
       "answer": "He has English three times a week.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “He has English three times a week.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 125."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “English three times a week”. Câu hoàn chỉnh: “He has English three times a week.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 125."
     },
     {
       "id": 97,
       "question": "Sắp xếp: too./ meet/ you, / to/ Nice/",
       "options": [],
       "answer": "Nice to meet you, too.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Nice to meet you, too.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 145."
+      "explanation": "Câu kể: chủ ngữ “Nice to” đứng đầu, tiếp theo là động từ “meet”, cuối cùng là phần bổ sung “you, too”. Câu hoàn chỉnh: “Nice to meet you, too.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 145."
     },
     {
       "id": 98,
       "question": "Sắp xếp: are/ the bus/ We/ all at/ stop./",
       "options": [],
       "answer": "We are all at the bus stop.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “We are all at the bus stop.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 174."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “all at the bus stop”. Câu hoàn chỉnh: “We are all at the bus stop.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 174."
     },
     {
       "id": 99,
       "question": "Sắp xếp: teacher./ morning, / Good/",
       "options": [],
       "answer": "Good morning, teacher.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Good morning, teacher.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 1."
+      "explanation": "Câu kể: chủ ngữ “Good” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Good morning, teacher.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 1."
     },
     {
       "id": 100,
       "question": "Sắp xếp: desk./ The lamp/ is/ the/ behind/",
       "options": [],
       "answer": "The lamp is behind the desk.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The lamp is behind the desk.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 29."
+      "explanation": "Câu kể: chủ ngữ “The lamp” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “behind the desk”. Câu hoàn chỉnh: “The lamp is behind the desk.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 29."
     },
     {
       "id": 101,
       "question": "Sắp xếp: The cat/ under/ the/ is/ chair./",
       "options": [],
       "answer": "The cat is under the chair.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The cat is under the chair.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 76."
+      "explanation": "Câu kể: chủ ngữ “The cat” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “under the chair”. Câu hoàn chỉnh: “The cat is under the chair.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 76."
     },
     {
       "id": 102,
       "question": "Sắp xếp: to/ Nice/ you, / meet/ Alex./",
       "options": [],
       "answer": "Nice to meet you, Alex.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Nice to meet you, Alex.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 16."
+      "explanation": "Câu kể: chủ ngữ “Nice to” đứng đầu, tiếp theo là động từ “meet”, cuối cùng là phần bổ sung “you, Alex”. Câu hoàn chỉnh: “Nice to meet you, Alex.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 16."
     },
     {
       "id": 103,
       "question": "Sắp xếp: My primary/ a nice/ is/ school/ place./",
       "options": [],
       "answer": "My primary school is a nice place.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My primary school is a nice place.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 43."
+      "explanation": "Câu kể: chủ ngữ “My primary school” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a nice place”. Câu hoàn chỉnh: “My primary school is a nice place.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 43."
     },
     {
       "id": 104,
@@ -735,35 +735,35 @@
       "question": "Sắp xếp: old/ It’s an/ television./ black/ and white/",
       "options": [],
       "answer": "It’s an old black and white television.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It’s an old black and white television.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 125."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “an old black and white television”. Câu hoàn chỉnh: “It’s an old black and white television.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 125."
     },
     {
       "id": 106,
       "question": "Sắp xếp: goldfish/ tank./ his/ in the/ Peter keeps/",
       "options": [],
       "answer": "Peter keeps his goldfish in the tank.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Peter keeps his goldfish in the tank.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 167."
+      "explanation": "Câu kể: chủ ngữ “Peter” đứng đầu, tiếp theo là động từ “keeps”, cuối cùng là phần bổ sung “his goldfish in the tank”. Câu hoàn chỉnh: “Peter keeps his goldfish in the tank.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 167."
     },
     {
       "id": 107,
       "question": "Sắp xếp: I don’t/ my bedroom./ have a/ in/ bookcase/",
       "options": [],
       "answer": "I don’t have a bookcase in my bedroom.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I don’t have a bookcase in my bedroom.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 56."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “have a bookcase in my bedroom”. Câu hoàn chỉnh: “I don’t have a bookcase in my bedroom.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 56."
     },
     {
       "id": 108,
       "question": "Sắp xếp: The dog/ in front/ of the/ desk./ is/",
       "options": [],
       "answer": "The dog is in front of the desk.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The dog is in front of the desk.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 64."
+      "explanation": "Câu kể: chủ ngữ “The dog” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in front of the desk”. Câu hoàn chỉnh: “The dog is in front of the desk.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 64."
     },
     {
       "id": 109,
       "question": "Sắp xếp: likes comics./ fairy tales/ likes/ and Rosy/ Shelly/",
       "options": [],
       "answer": "Shelly likes fairy tales and Rosy likes comics.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Shelly likes fairy tales and Rosy likes comics.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 124."
+      "explanation": "Câu kể: chủ ngữ “Shelly” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “fairy tales and Rosy likes comics”. Câu hoàn chỉnh: “Shelly likes fairy tales and Rosy likes comics.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 124."
     },
     {
       "id": 110,
@@ -777,119 +777,119 @@
       "question": "Sắp xếp: fish/ many/ There are/ in the/ lake./",
       "options": [],
       "answer": "There are many fish in the lake.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are many fish in the lake.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 1."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many fish in the lake” mà câu nói tới. Câu hoàn chỉnh: “There are many fish in the lake.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 1."
     },
     {
       "id": 112,
       "question": "Sắp xếp: ten o’clock./ goes to/ Mary/ bed/ at/",
       "options": [],
       "answer": "Mary goes to bed at ten o’clock.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Mary goes to bed at ten o’clock.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 15."
+      "explanation": "Câu kể: chủ ngữ “Mary” đứng đầu, tiếp theo là động từ “goes”, cuối cùng là phần bổ sung “to bed at ten o’clock”. Câu hoàn chỉnh: “Mary goes to bed at ten o’clock.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 15."
     },
     {
       "id": 113,
       "question": "Sắp xếp: cloudy/ in/ It’s/ and windy/ Ha Noi./",
       "options": [],
       "answer": "It’s cloudy and windy in Ha Noi.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It’s cloudy and windy in Ha Noi.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 150."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “cloudy and windy in Ha Noi”. Câu hoàn chỉnh: “It’s cloudy and windy in Ha Noi.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 150."
     },
     {
       "id": 114,
       "question": "Sắp xếp: good/ It’s/ Hoa./ to/ see you,/",
       "options": [],
       "answer": "It’s good to see you, Hoa.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It’s good to see you, Hoa.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 77."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “good to see you, Hoa”. Câu hoàn chỉnh: “It’s good to see you, Hoa.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 77."
     },
     {
       "id": 115,
       "question": "Sắp xếp: They/ playing/ the violin/ very much./ like/",
       "options": [],
       "answer": "They like playing the violin very much.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “They like playing the violin very much.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 149."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “playing the violin very much”. Câu hoàn chỉnh: “They like playing the violin very much.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 149."
     },
     {
       "id": 116,
       "question": "Sắp xếp: school/ is in her/ now./ Chi/ garden/",
       "options": [],
       "answer": "Chi is in her school garden now.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Chi is in her school garden now.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 161."
+      "explanation": "Câu kể: chủ ngữ “Chi” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in her school garden now”. Câu hoàn chỉnh: “Chi is in her school garden now.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 161."
     },
     {
       "id": 117,
       "question": "Sắp xếp: Her shirts/ are/ aren't pink./ white. They/",
       "options": [],
       "answer": "Her shirts are white. They aren't pink.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Her shirts are white. They aren't pink.”. Nguồn đối chiếu: đề IOE gốc số 30, câu 163."
+      "explanation": "Câu kể: chủ ngữ “Her shirts” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “white. They aren't pink”. Câu hoàn chỉnh: “Her shirts are white. They aren't pink.”. Nguồn đối chiếu: đề IOE gốc số 30, câu 163."
     },
     {
       "id": 118,
       "question": "Sắp xếp: a song/ for/ I like/ you./ to sing/",
       "options": [],
       "answer": "I like to sing a song for you.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I like to sing a song for you.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 100."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “to sing a song for you”. Câu hoàn chỉnh: “I like to sing a song for you.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 100."
     },
     {
       "id": 119,
       "question": "Sắp xếp: the park./ in/ is/ cycling fast/ A girl/",
       "options": [],
       "answer": "A girl is cycling fast in the park.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “A girl is cycling fast in the park.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 109."
+      "explanation": "Câu kể: chủ ngữ “A girl” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “cycling fast in the park”. Câu hoàn chỉnh: “A girl is cycling fast in the park.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 109."
     },
     {
       "id": 120,
       "question": "Sắp xếp: a/ is/ teacher./ good/ Mr. Manh/",
       "options": [],
       "answer": "Mr. Manh is a good teacher.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Mr. Manh is a good teacher.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 114."
+      "explanation": "Câu kể: chủ ngữ “Mr. Manh” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a good teacher”. Câu hoàn chỉnh: “Mr. Manh is a good teacher.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 114."
     },
     {
       "id": 121,
       "question": "Sắp xếp: in/ family./ There are/ five people/ Phong’s/",
       "options": [],
       "answer": "There are five people in Phong’s family.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are five people in Phong’s family.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 182."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “five people in Phong’s family” mà câu nói tới. Câu hoàn chỉnh: “There are five people in Phong’s family.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 182."
     },
     {
       "id": 122,
       "question": "Sắp xếp: tree/ There is/ in/ a big/ my garden./",
       "options": [],
       "answer": "There is a big tree in my garden.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There is a big tree in my garden.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 93."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “is”, rồi mới đến danh từ “a big tree in my garden” mà câu nói tới. Câu hoàn chỉnh: “There is a big tree in my garden.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 93."
     },
     {
       "id": 123,
       "question": "Sắp xếp: a bowl./ is swimming/ A small/ fish/ in/",
       "options": [],
       "answer": "A small fish is swimming in a bowl.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “A small fish is swimming in a bowl.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 172."
+      "explanation": "Câu kể: chủ ngữ “A small fish” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “swimming in a bowl”. Câu hoàn chỉnh: “A small fish is swimming in a bowl.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 172."
     },
     {
       "id": 124,
       "question": "Sắp xếp: notebook/ I/ and a big/ book./ have a small/",
       "options": [],
       "answer": "I have a small notebook and a big book.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I have a small notebook and a big book.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 197."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “a small notebook and a big book”. Câu hoàn chỉnh: “I have a small notebook and a big book.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 197."
     },
     {
       "id": 125,
       "question": "Sắp xếp: playing/ No, / the piano./ like/ I do not/",
       "options": [],
       "answer": "No, I do not like playing the piano.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “No, I do not like playing the piano.”. Nguồn đối chiếu: đề IOE gốc số 24, câu 23."
+      "explanation": "Câu kể: chủ ngữ “No, I” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “not like playing the piano”. Câu hoàn chỉnh: “No, I do not like playing the piano.”. Nguồn đối chiếu: đề IOE gốc số 24, câu 23."
     },
     {
       "id": 126,
       "question": "Sắp xếp: time/ John./ homework, / for/ It’s/",
       "options": [],
       "answer": "It’s time for homework, John.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It’s time for homework, John.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 175."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “time for homework, John”. Câu hoàn chỉnh: “It’s time for homework, John.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 175."
     },
     {
       "id": 127,
       "question": "Sắp xếp: a TV/ my/ living room./ There is/ in/",
       "options": [],
       "answer": "There is a TV in my living room.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There is a TV in my living room.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 37."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “is”, rồi mới đến danh từ “a TV in my living room” mà câu nói tới. Câu hoàn chỉnh: “There is a TV in my living room.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 37."
     },
     {
       "id": 128,
@@ -903,21 +903,21 @@
       "question": "Sắp xếp: in a/ coffee shop./ cakes and/ We eat/ drink tea/",
       "options": [],
       "answer": "We eat cakes and drink tea in a coffee shop.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “We eat cakes and drink tea in a coffee shop.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 45."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “eat”, cuối cùng là phần bổ sung “cakes and drink tea in a coffee shop”. Câu hoàn chỉnh: “We eat cakes and drink tea in a coffee shop.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 45."
     },
     {
       "id": 130,
       "question": "Sắp xếp: of sports./ play/ can/ I/ a lot/",
       "options": [],
       "answer": "I can play a lot of sports.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I can play a lot of sports.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 85."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “play a lot of sports”. Câu hoàn chỉnh: “I can play a lot of sports.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 85."
     },
     {
       "id": 131,
       "question": "Sắp xếp: in/ are/ the/ brown box./ My toys/",
       "options": [],
       "answer": "My toys are in the brown box.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My toys are in the brown box.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 96."
+      "explanation": "Câu kể: chủ ngữ “My toys” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “in the brown box”. Câu hoàn chỉnh: “My toys are in the brown box.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 96."
     },
     {
       "id": 132,
@@ -931,7 +931,7 @@
       "question": "Sắp xếp: is/ Mr. Gerhard/ now./ the computer room/ in/",
       "options": [],
       "answer": "Mr. Gerhard is in the computer room now.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Mr. Gerhard is in the computer room now.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 144."
+      "explanation": "Câu kể: chủ ngữ “Mr. Gerhard” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in the computer room now”. Câu hoàn chỉnh: “Mr. Gerhard is in the computer room now.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 144."
     },
     {
       "id": 134,
@@ -945,21 +945,21 @@
       "question": "Sắp xếp: her favourite/ I want/ film./ to/ know/",
       "options": [],
       "answer": "I want to know her favourite film.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I want to know her favourite film.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 122."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “want”, cuối cùng là phần bổ sung “to know her favourite film”. Câu hoàn chỉnh: “I want to know her favourite film.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 122."
     },
     {
       "id": 136,
       "question": "Sắp xếp: hand/ down, / your/ Simon./ Put/",
       "options": [],
       "answer": "Put your hand down, Simon.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Put your hand down, Simon.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 190."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Put” đứng ngay đầu câu, theo sau là “your hand down, Simon”. Câu hoàn chỉnh: “Put your hand down, Simon.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 190."
     },
     {
       "id": 137,
       "question": "Sắp xếp: has a/ lot/ He/ at school./ of friends/",
       "options": [],
       "answer": "He has a lot of friends at school.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “He has a lot of friends at school.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 22."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “a lot of friends at school”. Câu hoàn chỉnh: “He has a lot of friends at school.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 22."
     },
     {
       "id": 138,
@@ -973,7 +973,7 @@
       "question": "Sắp xếp: and/ yellow/ I love/ rubbers/ red pencils./",
       "options": [],
       "answer": "I love yellow rubbers and red pencils.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I love yellow rubbers and red pencils.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 58."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “love”, cuối cùng là phần bổ sung “yellow rubbers and red pencils”. Câu hoàn chỉnh: “I love yellow rubbers and red pencils.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 58."
     },
     {
       "id": 140,
@@ -987,35 +987,35 @@
       "question": "Sắp xếp: brown./ green and/ My pencils/ are/ red, blue, /",
       "options": [],
       "answer": "My pencils are red, blue, green and brown.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My pencils are red, blue, green and brown.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 141."
+      "explanation": "Câu kể: chủ ngữ “My pencils” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “red, blue, green and brown”. Câu hoàn chỉnh: “My pencils are red, blue, green and brown.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 141."
     },
     {
       "id": 142,
       "question": "Sắp xếp: in/ lots of/ my hometown./ There are/ mountains/",
       "options": [],
       "answer": "There are lots of mountains in my hometown.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are lots of mountains in my hometown.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 83."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “lots of mountains in my hometown” mà câu nói tới. Câu hoàn chỉnh: “There are lots of mountains in my hometown.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 83."
     },
     {
       "id": 143,
       "question": "Sắp xếp: for me./ to buy/ my mother/ I want/ a blue scarf/",
       "options": [],
       "answer": "I want my mother to buy a blue scarf for me.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “I want my mother to buy a blue scarf for me.”. Nguồn đối chiếu: đề IOE gốc số 17, câu 76."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “want”, cuối cùng là phần bổ sung “my mother to buy a blue scarf for me”. Câu hoàn chỉnh: “I want my mother to buy a blue scarf for me.”. Nguồn đối chiếu: đề IOE gốc số 17, câu 76."
     },
     {
       "id": 144,
       "question": "Sắp xếp: case is/ is old./ This pencil/ new. That/ pencil case/",
       "options": [],
       "answer": "This pencil case is new. That pencil case is old.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “This pencil case is new. That pencil case is old.”. Nguồn đối chiếu: đề IOE gốc số 13, câu 175."
+      "explanation": "Câu kể: chủ ngữ “This pencil case” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “new. That pencil case is old”. Câu hoàn chỉnh: “This pencil case is new. That pencil case is old.”. Nguồn đối chiếu: đề IOE gốc số 13, câu 175."
     },
     {
       "id": 145,
       "question": "Sắp xếp: my bedroom/ that is/ and/ This is/ my brother’s./",
       "options": [],
       "answer": "This is my bedroom and that is my brother’s.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “This is my bedroom and that is my brother’s.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 61."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my bedroom and that is my brother’s”. Câu hoàn chỉnh: “This is my bedroom and that is my brother’s.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 61."
     },
     {
       "id": 146,
@@ -1041,7 +1041,7 @@
       "question": "Sắp xếp: my class./ There are/ only/ in/ three girls/",
       "options": [],
       "answer": "There are only three girls in my class.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There are only three girls in my class.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 12."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “only three girls in my class” mà câu nói tới. Câu hoàn chỉnh: “There are only three girls in my class.”. Nguồn đối chiếu: đề IOE gốc số 44, câu 12."
     },
     {
       "id": 149,
@@ -1091,7 +1091,7 @@
       "question": "Sắp xếp: is/ my parents./ my birthday present/ from/ The cat/",
       "options": [],
       "answer": "The cat is my birthday present from my parents.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The cat is my birthday present from my parents.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 168."
+      "explanation": "Câu kể: chủ ngữ “The cat” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my birthday present from my parents”. Câu hoàn chỉnh: “The cat is my birthday present from my parents.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 168."
     },
     {
       "id": 154,
@@ -1105,21 +1105,21 @@
       "question": "Sắp xếp: Your rulers/ are/ green. They/ are in the bag./",
       "options": [],
       "answer": "Your rulers are green. They are in the bag.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Your rulers are green. They are in the bag.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 161."
+      "explanation": "Câu kể: chủ ngữ “Your rulers” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “green. They are in the bag”. Câu hoàn chỉnh: “Your rulers are green. They are in the bag.”. Nguồn đối chiếu: đề IOE gốc số 25, câu 161."
     },
     {
       "id": 156,
       "question": "Sắp xếp: There is/ my garden./ dog/ in/ a big/",
       "options": [],
       "answer": "There is a big dog in my garden.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “There is a big dog in my garden.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 147."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “is”, rồi mới đến danh từ “a big dog in my garden” mà câu nói tới. Câu hoàn chỉnh: “There is a big dog in my garden.”. Nguồn đối chiếu: đề IOE gốc số 46, câu 147."
     },
     {
       "id": 157,
       "question": "Sắp xếp: his friends./ in the playground/ John/ is playing/ with/",
       "options": [],
       "answer": "John is playing in the playground with his friends.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “John is playing in the playground with his friends.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 83."
+      "explanation": "Câu kể: chủ ngữ “John” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “playing in the playground with his friends”. Câu hoàn chỉnh: “John is playing in the playground with his friends.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 83."
     },
     {
       "id": 158,
@@ -1162,7 +1162,7 @@
       "question": "Sắp xếp: a garage/ have/ our car./ to keep/ We/",
       "options": [],
       "answer": "We have a garage to keep our car.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “We have a garage to keep our car.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 156."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “a garage to keep our car”. Câu hoàn chỉnh: “We have a garage to keep our car.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 156."
     },
     {
       "id": 162,
@@ -1205,7 +1205,7 @@
       "question": "Sắp xếp: my/ my sister’s./ This is/ and that is/ bedroom/",
       "options": [],
       "answer": "This is my bedroom and that is my sister’s.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “This is my bedroom and that is my sister’s.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 61."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my bedroom and that is my sister’s”. Câu hoàn chỉnh: “This is my bedroom and that is my sister’s.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 61."
     },
     {
       "id": 166,
@@ -1236,14 +1236,14 @@
       "question": "Sắp xếp: a new/ ship. It/ is my/ birthday present./ It's/",
       "options": [],
       "answer": "It's a new ship. It is my birthday present.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “It's a new ship. It is my birthday present.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 75."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “a new ship. It is my birthday present”. Câu hoàn chỉnh: “It's a new ship. It is my birthday present.”. Nguồn đối chiếu: đề IOE gốc số 28, câu 75."
     },
     {
       "id": 169,
       "question": "Sắp xếp: is/ The gate of/ the house/ green./ dark/",
       "options": [],
       "answer": "The gate of the house is dark green.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “The gate of the house is dark green.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 42."
+      "explanation": "Câu kể: chủ ngữ “The gate of the house” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “dark green”. Câu hoàn chỉnh: “The gate of the house is dark green.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 42."
     },
     {
       "id": 170,
@@ -1262,14 +1262,14 @@
       "question": "Sắp xếp: has twenty/ girls./ boys and/ My class/ twenty-two/",
       "options": [],
       "answer": "My class has twenty boys and twenty-two girls.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “My class has twenty boys and twenty-two girls.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 54."
+      "explanation": "Câu kể: chủ ngữ “My class” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “twenty boys and twenty-two girls”. Câu hoàn chỉnh: “My class has twenty boys and twenty-two girls.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 54."
     },
     {
       "id": 172,
       "question": "Sắp xếp: here, / Your/ are/ on the desk./ school things/",
       "options": [],
       "answer": "Your school things are here, on the desk.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Your school things are here, on the desk.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 142."
+      "explanation": "Câu kể: chủ ngữ “Your school things” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “here, on the desk”. Câu hoàn chỉnh: “Your school things are here, on the desk.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 142."
     },
     {
       "id": 173,
@@ -1362,7 +1362,7 @@
       "question": "Sắp xếp: . Good bye, / Well!/ Peter./ This is my/ school bus/",
       "options": [],
       "answer": "Well! This is my school bus. Good bye, Peter.",
-      "explanation": "Sắp xếp theo trật tự câu kể: chủ ngữ đứng trước, tiếp theo là động từ, rồi đến tân ngữ hoặc thông tin bổ sung. Câu hoàn chỉnh: “Well! This is my school bus. Good bye, Peter.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 114."
+      "explanation": "Câu kể: chủ ngữ “Well! This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my school bus. Good bye, Peter”. Câu hoàn chỉnh: “Well! This is my school bus. Good bye, Peter.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 114."
     },
     {
       "id": 182,
