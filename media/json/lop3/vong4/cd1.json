@@ -1038,7 +1038,7 @@
         "D. how"
       ],
       "answer": "B. well",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “well” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“I’m very well, thanks.” = Mình rất khỏe, cảm ơn. “well” là tính từ chỉ sức khỏe nên đứng được sau “very”. “when/and/how” không phải tính từ."
     },
     {
       "id": 135,
@@ -1050,7 +1050,7 @@
         "D. She can swim"
       ],
       "answer": "A. She’s at school",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “She’s at school” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“Where…?” hỏi nơi chốn nên câu trả lời phải nêu địa điểm: “She’s at school.”. Ba phương án còn lại nói về quốc tịch, tuổi và khả năng bơi."
     },
     {
       "id": 136,
@@ -1074,7 +1074,7 @@
         "D. It’s in third of June"
       ],
       "answer": "B. It’s in October",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “It’s in October” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Trước tên tháng đứng một mình phải dùng giới từ “in”: “It’s in October.”. “It’s on September” sai giới từ; “It’s second of June” thiếu “the”; “It’s in third of June” vừa sai giới từ vừa thiếu “the”."
     },
     {
       "id": 138,
@@ -1134,7 +1134,7 @@
         "D. full - That’s"
       ],
       "answer": "A. family - It’s",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “family - It’s” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“Carter” là họ, tiếng Anh gọi là “family name”. Khi đánh vần một cái tên ta nói “It’s Carter.”. “surname – I’m”, “first – He’s”, “full – That’s” đều ghép sai vì “I’m/He’s” dùng cho người chứ không dùng cho tên."
     },
     {
       "id": 143,
@@ -1170,7 +1170,7 @@
         "D. Yes. I don’t have any pets"
       ],
       "answer": "C. Yes, I do. I have one cat and one rabbit",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes, I do. I have one cat and one rabbit” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu hỏi dùng trợ động từ “Do” nên trả lời ngắn là “Yes, I do.”. “Yes, I am” và “Yes, I have” sai trợ động từ; “Yes. I don’t have any pets” tự mâu thuẫn. Ngoài ra yo‑yo là đồ chơi, không phải thú nuôi."
     },
     {
       "id": 146,
@@ -1194,7 +1194,7 @@
         "D. narrow"
       ],
       "answer": "C. large",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “large” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu trả lời kể bốn tòa nhà lớn và một sân rộng, tức là trường rộng lớn – “large”. “small/little” nghĩa là nhỏ, “narrow” là hẹp, đều trái với thông tin ở vế sau."
     },
     {
       "id": 148,
@@ -1230,7 +1230,7 @@
         "D. Yes, I am"
       ],
       "answer": "C. Yes, I do",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes, I do” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Hỏi “Do you…?” thì trả lời “Yes, I do.”. “Yes, you do” sai chủ ngữ, “Yes, I am” sai trợ động từ, “No, you can’t” không trả lời đúng câu hỏi."
     },
     {
       "id": 151,
@@ -1242,7 +1242,7 @@
         "D. aren’t"
       ],
       "answer": "A. don’t",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “don’t” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“Why don’t we + động từ nguyên mẫu?” là cách rủ rê, vì vậy câu đáp mới là “That’s a good idea.”. Ghép “have/do/aren’t” vào đều sai cấu trúc."
     },
     {
       "id": 152,
@@ -1290,7 +1290,7 @@
         "D. Well, she is nice"
       ],
       "answer": "B. She is a cook",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “She is a cook” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“What does … do?” là câu hỏi về nghề nghiệp, nên phải trả lời bằng tên nghề: “She is a cook.” (đầu bếp). “She does homework” và “She works hard” nói việc đang làm; “she is nice” nói tính cách."
     },
     {
       "id": 156,
@@ -1362,7 +1362,7 @@
         "D. She’s"
       ],
       "answer": "D. She’s",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “She’s” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Sandra là tên bạn nữ nên dùng “She”, và câu cần động từ “is”: “She’s at school.”. “He/He’s” sai giới tính; riêng “She” thì thiếu động từ."
     },
     {
       "id": 162,
@@ -1374,7 +1374,7 @@
         "D. I am in the classroom"
       ],
       "answer": "B. I am fine, thanks",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “I am fine, thanks” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“How are you?” hỏi thăm sức khỏe nên trả lời “I am fine, thanks.”. Ba phương án còn lại nói về tuổi, màu yêu thích và chỗ ngồi – không trả lời đúng câu hỏi."
     },
     {
       "id": 163,
@@ -1386,7 +1386,7 @@
         "D. It's large and big"
       ],
       "answer": "B. There are five chairs",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “There are five chairs” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“How many…?” hỏi số lượng nên câu trả lời phải có số: “There are five chairs.”. “There are two days” đếm nhầm thứ khác; hai phương án còn lại không nêu số ghế."
     },
     {
       "id": 164,
@@ -1494,7 +1494,7 @@
         "D. Yes, it does"
       ],
       "answer": "B. No, it isn’t",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “No, it isn’t” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Vế sau đính chính “It’s the computer room.” nên vế trước phải phủ định: “No, it isn’t.”. Với động từ “is” thì phủ định ngắn là “isn’t”, không dùng “doesn’t”."
     },
     {
       "id": 173,
@@ -1506,7 +1506,7 @@
         "D. You are listening to the radio"
       ],
       "answer": "C. I’m listening to the radio",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “I’m listening to the radio” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Daniel được hỏi trực tiếp nên tự trả lời bằng ngôi “I”: “I’m listening to the radio.”. “He is…”, “Daniel is…”, “You are…” đều là nói về người khác."
     },
     {
       "id": 174,
@@ -1542,7 +1542,7 @@
         "D. Nice to see you"
       ],
       "answer": "D. Nice to see you",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Nice to see you” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Khi ai đó giới thiệu tên mình, câu đáp lịch sự là “Nice to see you.”. “Goodbye…” là lời tạm biệt; “I don’t know” không liên quan; “Hi, I am fine. Thanks” là trả lời câu hỏi sức khỏe mà ở đây không ai hỏi."
     },
     {
       "id": 177,
@@ -1590,7 +1590,7 @@
         "D. do - go"
       ],
       "answer": "D. do - go",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “do - go” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Chủ ngữ “you” đi với trợ động từ “do”, và sau trợ động từ phải là động từ nguyên mẫu “go”: “Where do you go on Sundays?”. “does” chỉ dùng với he/she/it; “do – do” thì thiếu động từ chính có nghĩa."
     },
     {
       "id": 181,
@@ -1626,7 +1626,7 @@
         "D. See you later"
       ],
       "answer": "C. I’m fine, thank you. And you?",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “I’m fine, thank you. And you?” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“How are you?” hỏi sức khỏe nên trả lời “I’m fine, thank you.” rồi hỏi lại “And you?”. Các phương án khác nói về tuổi, về chị gái, hoặc là lời tạm biệt."
     },
     {
       "id": 184,
@@ -1638,7 +1638,7 @@
         "D. Does your father have any pets?"
       ],
       "answer": "C. Is your father watching TV?",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Is your father watching TV?” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu đáp “No, he isn’t.” dùng động từ “is”, nên câu hỏi cũng phải bắt đầu bằng “Is” và nói về một bạn nam: “Is your father watching TV?”. Hai phương án “Does…?” phải đáp “No, he doesn’t.”; còn “Is that your father?” thì đáp “No, it isn’t.”."
     },
     {
       "id": 185,
@@ -1650,7 +1650,7 @@
         "D. rubbers – aren’t"
       ],
       "answer": "D. rubbers – aren’t",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “rubbers – aren’t” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“these” và “they” đều số nhiều, nên danh từ phải ở số nhiều “rubbers” và phủ định ngắn của “are” là “aren’t”: “Are these your rubbers? – No, they aren’t.”."
     },
     {
       "id": 186,
@@ -1710,7 +1710,7 @@
         "D. They are on bag"
       ],
       "answer": "C. They're in the bag",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “They're in the bag” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“Where…?” hỏi nơi chốn nên cần giới từ chỉ vị trí; bút nằm bên trong cặp nên dùng “in the bag”. “They’re the bag” thiếu giới từ; “They on the bag” thiếu động từ; “They are on bag” sai giới từ và thiếu mạo từ “the”."
     },
     {
       "id": 191,
@@ -1722,7 +1722,7 @@
         "D. I have a doll, a dog and a goldfish"
       ],
       "answer": "B. I have a doll, a teddy bear and a yo-yo",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “I have a doll, a teddy bear and a yo-yo” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu hỏi về “toys” (đồ chơi) nên mọi thứ kể ra đều phải là đồ chơi: búp bê, gấu bông và yo‑yo. Các phương án khác có chó, mèo, thỏ, cá vàng (con vật) hoặc sách (đồ dùng học tập)."
     },
     {
       "id": 192,
@@ -1770,7 +1770,7 @@
         "D. My toys are in the cupboard"
       ],
       "answer": "B. There are both of them",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “There are both of them” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu hỏi lựa chọn “a cupboard or a wardrobe” cần cho biết có cái nào. “There are both of them.” = có cả hai. “Yes, there is” không cho biết là cái nào; hai phương án còn lại nói về quần áo và đồ chơi."
     },
     {
       "id": 196,
@@ -1794,7 +1794,7 @@
         "D. I don’t know, son"
       ],
       "answer": "D. I don’t know, son",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “I don’t know, son” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“Where…?” hỏi vị trí, nên câu đáp phải nói chỗ để hoặc cho biết không rõ chỗ: “I don’t know, son.”. Ba phương án còn lại tả màu sắc và kích cỡ."
     },
     {
       "id": 198,

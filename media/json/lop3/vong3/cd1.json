@@ -1102,7 +1102,7 @@
         "D. small"
       ],
       "answer": "C. long",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “long” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“short” (ngắn) trái nghĩa với “long” (dài). Đã trả lời “No, it isn’t” thì phải nói thước dài: “It’s long.”. “large/big” nghĩa là to, “small” là nhỏ – không phải trái nghĩa của “short”."
     },
     {
       "id": 142,
@@ -1114,7 +1114,7 @@
         "D. At"
       ],
       "answer": "B. And",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “And” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“And you?” = Còn bạn thì sao? – cách hỏi lại sau khi đã trả lời. “End” là kết thúc, “An” là mạo từ, “At” là giới từ, đều không dùng được ở đây."
     },
     {
       "id": 143,
@@ -1162,7 +1162,7 @@
         "D. Her name is Sammy"
       ],
       "answer": "D. Her name is Sammy",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Her name is Sammy” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Hỏi về “her name” (tên bạn nữ) nên phải trả lời “Her name is Sammy.”. “He name/His name” là của bạn nam; “Her name Sammy” thiếu động từ “is”."
     },
     {
       "id": 147,
@@ -1174,7 +1174,7 @@
         "D. No"
       ],
       "answer": "D. No",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “No” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Vế sau là “it isn’t” (phủ định) nên câu phải mở đầu bằng “No”. Câu đầy đủ: “No, it isn’t. It’s small.”. “Yes” mâu thuẫn với “isn’t”; “Yes, it isn’t” và “No, it is” đều tự mâu thuẫn."
     },
     {
       "id": 148,
@@ -1270,7 +1270,7 @@
         "D. It is my friend"
       ],
       "answer": "B. It is a ruler",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “It is a ruler” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Hỏi “What is this?” về đồ vật thì trả lời “It is a + đồ vật”: “It is a ruler.”. “It’s an ruler” sai mạo từ (“ruler” bắt đầu bằng phụ âm nên dùng “a”); hai phương án còn lại nói về người, không khớp câu hỏi."
     },
     {
       "id": 156,
@@ -1282,7 +1282,7 @@
         "D. Nice to meet you"
       ],
       "answer": "A. Yes, it is",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes, it is” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu hỏi Yes/No dạng “Is this…?” có câu trả lời ngắn là “Yes, it is.” hoặc “No, it isn’t.”. “Yes, isn’t” thiếu chủ ngữ và tự mâu thuẫn; “No, it is” mâu thuẫn; “Nice to meet you” là lời chào."
     },
     {
       "id": 157,
@@ -1354,7 +1354,7 @@
         "D. Nice to meet you"
       ],
       "answer": "A. Yes, it is",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes, it is” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu hỏi Yes/No dạng “Is this…?” có câu trả lời ngắn là “Yes, it is.” hoặc “No, it isn’t.”. “Yes, isn’t” thiếu chủ ngữ và tự mâu thuẫn; “No, It is” mâu thuẫn; “Nice to meet you” là lời chào."
     },
     {
       "id": 163,
@@ -1402,7 +1402,7 @@
         "D. is"
       ],
       "answer": "B. old",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “old” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“new” (mới) trái nghĩa với “old” (cũ). Đã trả lời “No.” thì phải nói trường cũ: “It’s old.”. Lặp lại “new” thì mâu thuẫn; “not” và “is” không phải tính từ."
     },
     {
       "id": 167,
@@ -1426,7 +1426,7 @@
         "D. it's"
       ],
       "answer": "A. it",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “it” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Câu trả lời ngắn về đồ vật dùng đại từ “it”: “No, it isn’t.”. “its” là sở hữu, “it’s” = “it is” (thành “it is isn’t”), còn “that” không dùng trong câu trả lời ngắn."
     },
     {
       "id": 169,
@@ -1474,7 +1474,7 @@
         "D. Is – he is"
       ],
       "answer": "D. Is – he is",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Is – he is” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "“That boy” số ít nên dùng “Is”; nhắc lại một bạn nam thì dùng “he”. Vế đáp mở đầu bằng “Yes” nên phải khẳng định: “Is that boy your friend? – Yes, he is.”. “Are/they” dành cho số nhiều; “he isn’t” mâu thuẫn với “Yes”."
     },
     {
       "id": 173,
@@ -1534,7 +1534,7 @@
         "D. No’s"
       ],
       "answer": "C. Yes",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Vế sau là “it is” (khẳng định) nên câu phải mở đầu bằng “Yes”: “Yes, it is.”. “No/Not/No’s” đều mâu thuẫn hoặc sai dạng."
     },
     {
       "id": 178,
@@ -1678,7 +1678,7 @@
         "D. No, I’m not"
       ],
       "answer": "C. Yes, it is",
-      "explanation": "Câu hỏi yêu cầu một câu trả lời đúng trọng tâm. “Yes, it is” cung cấp đúng loại thông tin và đúng mẫu ngữ pháp, nên tạo thành cặp hỏi–đáp hợp lý."
+      "explanation": "Hỏi “Is that…?” thì câu trả lời ngắn dùng đại từ “it”. “Yes, it is.” là phương án duy nhất vừa đúng đại từ vừa không tự mâu thuẫn: “Yes, he isn’t” mâu thuẫn, còn “No, she isn’t” và “No, I’m not” dùng sai đại từ."
     },
     {
       "id": 190,
