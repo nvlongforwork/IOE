@@ -14,7 +14,7 @@
       "question": "of music./ kind/ Tony/ doesn’t/ like this/",
       "options": [],
       "answer": "Tony doesn’t like this kind of music.",
-      "explanation": "Câu đúng: \"Tony doesn’t like this kind of music.\" → Lưu ý trật tự: \"of music.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Tony” đứng đầu, tiếp theo là “doesn’t”, cuối cùng là phần còn lại “like this kind of music”. Câu hoàn chỉnh: “Tony doesn’t like this kind of music.”."
     },
     {
       "id": 3,
@@ -49,7 +49,7 @@
       "question": "like/ the children/ cartoons./ watching/ Most of/",
       "options": [],
       "answer": "Most of the children like watching cartoons.",
-      "explanation": "Câu đúng: \"Most of the children like watching cartoons.\" → Lưu ý trật tự: \"like\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Most of the children” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “watching cartoons”. Câu hoàn chỉnh: “Most of the children like watching cartoons.”."
     },
     {
       "id": 8,
@@ -63,14 +63,14 @@
       "question": "stopped/ for dinner./ We/ restaurant/ at the/",
       "options": [],
       "answer": "We stopped at the restaurant for dinner.",
-      "explanation": "Câu đúng: \"We stopped at the restaurant for dinner.\" → Lưu ý trật tự: \"stopped\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
     },
     {
       "id": 10,
       "question": "the children/ like/ cartoons./ Most of/ watching/",
       "options": [],
       "answer": "Most of the children like watching cartoons.",
-      "explanation": "Câu đúng: \"Most of the children like watching cartoons.\" → Lưu ý trật tự: \"the children\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Most of the children” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “watching cartoons”. Câu hoàn chỉnh: “Most of the children like watching cartoons.”."
     },
     {
       "id": 11,
@@ -84,14 +84,14 @@
       "question": "with some/ cucumber/ onions./ salad/ She made/",
       "options": [],
       "answer": "She made cucumber salad with some onions.",
-      "explanation": "Câu đúng: \"She made cucumber salad with some onions.\" → Lưu ý trật tự: \"with some\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “made”, cuối cùng là phần bổ sung “cucumber salad with some onions”. Câu hoàn chỉnh: “She made cucumber salad with some onions.”."
     },
     {
       "id": 13,
       "question": "all/ weekdays./ work/ hard/ Sammy and Blake/",
       "options": [],
       "answer": "Sammy and Blake work hard all weekdays.",
-      "explanation": "Câu đúng: \"Sammy and Blake work hard all weekdays.\" → Lưu ý trật tự: \"all\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Sammy and Blake” đứng đầu, tiếp theo là động từ “work”, cuối cùng là phần bổ sung “hard all weekdays”. Câu hoàn chỉnh: “Sammy and Blake work hard all weekdays.”."
     },
     {
       "id": 14,
@@ -105,7 +105,7 @@
       "question": "healthful and/ They/ only/ eat/ delicious food./",
       "options": [],
       "answer": "They only eat healthful and delicious food.",
-      "explanation": "Câu đúng: \"They only eat healthful and delicious food.\" → Lưu ý trật tự: \"healthful and\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, trạng từ tần suất “only” đứng trước động từ “eat”, cuối cùng là phần bổ sung “healthful and delicious food”. Câu hoàn chỉnh: “They only eat healthful and delicious food.”."
     },
     {
       "id": 16,
@@ -126,7 +126,7 @@
       "question": "left/ driving/ difficult./ Jane found/ on the/",
       "options": [],
       "answer": "Jane found driving on the left difficult.",
-      "explanation": "Câu đúng: \"Jane found driving on the left difficult.\" → Lưu ý trật tự: \"left\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Jane” đứng đầu, tiếp theo là động từ “found”, cuối cùng là phần bổ sung “driving on the left difficult”. Câu hoàn chỉnh: “Jane found driving on the left difficult.”."
     },
     {
       "id": 19,
@@ -161,7 +161,7 @@
       "question": "over/ Look/ at/ there./ the girl/",
       "options": [],
       "answer": "Look at the girl over there.",
-      "explanation": "Câu đúng: \"Look at the girl over there.\" → Lưu ý trật tự: \"over\" không phải từ đứng đầu câu."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Look” đứng ngay đầu câu, theo sau là “at the girl over there”. Câu hoàn chỉnh: “Look at the girl over there.”."
     },
     {
       "id": 24,
@@ -182,21 +182,21 @@
       "question": "dollars./ me/ Six bananas/ six/ cost/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu đúng: \"Six bananas cost me six dollars.\" → Lưu ý trật tự: \"dollars.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Six” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 27,
       "question": "for dinner./ at the/ We/ stopped/ restaurant/",
       "options": [],
       "answer": "We stopped at the restaurant for dinner.",
-      "explanation": "Câu đúng: \"We stopped at the restaurant for dinner.\" → Lưu ý trật tự: \"for dinner.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
     },
     {
       "id": 28,
       "question": "Sundays./ are/ on/ never free/ We/",
       "options": [],
       "answer": "We are never free on Sundays.",
-      "explanation": "Câu đúng: \"We are never free on Sundays.\" → Lưu ý trật tự: \"Sundays.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never free on Sundays”. Câu hoàn chỉnh: “We are never free on Sundays.”."
     },
     {
       "id": 29,
@@ -224,7 +224,7 @@
       "question": "made a/ Taylor/ dress/ graceful/ for me./",
       "options": [],
       "answer": "Taylor made a graceful dress for me.",
-      "explanation": "Câu đúng: \"Taylor made a graceful dress for me.\" → Lưu ý trật tự: \"made a\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Taylor” đứng đầu, tiếp theo là động từ “made”, cuối cùng là phần bổ sung “a graceful dress for me”. Câu hoàn chỉnh: “Taylor made a graceful dress for me.”."
     },
     {
       "id": 33,
@@ -238,21 +238,21 @@
       "question": "decay./ Fluoride/ toothpaste helps/ preventing/ tooth/",
       "options": [],
       "answer": "Fluoride toothpaste helps preventing tooth decay.",
-      "explanation": "Câu đúng: \"Fluoride toothpaste helps preventing tooth decay.\" → Lưu ý trật tự: \"decay.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Fluoride toothpaste” đứng đầu, tiếp theo là động từ “helps”, cuối cùng là phần bổ sung “preventing tooth decay”. Câu hoàn chỉnh: “Fluoride toothpaste helps preventing tooth decay.”."
     },
     {
       "id": 35,
       "question": "on/ Sundays./ are/ never free/ We/",
       "options": [],
       "answer": "We are never free on Sundays.",
-      "explanation": "Câu đúng: \"We are never free on Sundays.\" → Lưu ý trật tự: \"on\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never free on Sundays”. Câu hoàn chỉnh: “We are never free on Sundays.”."
     },
     {
       "id": 36,
       "question": "is a singer./ younger/ Janet/ sister/ My/",
       "options": [],
       "answer": "My younger sister Janet is a singer.",
-      "explanation": "Câu đúng: \"My younger sister Janet is a singer.\" → Lưu ý trật tự: \"is a singer.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My younger sister Janet” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a singer”. Câu hoàn chỉnh: “My younger sister Janet is a singer.”."
     },
     {
       "id": 37,
@@ -280,14 +280,14 @@
       "question": "11th of/ April/ 2015./ Today/ is/",
       "options": [],
       "answer": "Today is 11th of April 2015.",
-      "explanation": "Câu đúng: \"Today is 11th of April 2015.\" → Lưu ý trật tự: \"11th of\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Today” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “11th of April 2015”. Câu hoàn chỉnh: “Today is 11th of April 2015.”."
     },
     {
       "id": 41,
       "question": "is a singer./ sister/ My/ younger/ Janet/",
       "options": [],
       "answer": "My younger sister Janet is a singer.",
-      "explanation": "Câu đúng: \"My younger sister Janet is a singer.\" → Lưu ý trật tự: \"is a singer.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My younger sister Janet” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a singer”. Câu hoàn chỉnh: “My younger sister Janet is a singer.”."
     },
     {
       "id": 42,
@@ -308,7 +308,7 @@
       "question": "novels,/ Unlike the/ actions./ films show/ more/",
       "options": [],
       "answer": "Unlike the novels, films show more actions.",
-      "explanation": "Câu đúng: \"Unlike the novels, films show more actions.\" → Lưu ý trật tự: \"novels,\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Unlike the novels” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “films” và phần còn lại. Câu hoàn chỉnh: “Unlike the novels, films show more actions.”."
     },
     {
       "id": 45,
@@ -329,7 +329,7 @@
       "question": "pollution./ helps/ bicycles more/ Using/ reduce air/",
       "options": [],
       "answer": "Using bicycles more helps reduce air pollution.",
-      "explanation": "Câu đúng: \"Using bicycles more helps reduce air pollution.\" → Lưu ý trật tự: \"pollution.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Using bicycles more” đứng đầu, tiếp theo là động từ “helps”, cuối cùng là phần bổ sung “reduce air pollution”. Câu hoàn chỉnh: “Using bicycles more helps reduce air pollution.”."
     },
     {
       "id": 48,
@@ -343,14 +343,14 @@
       "question": "called/ Mrs. Lan/ newspaper delivery./ her/ about/",
       "options": [],
       "answer": "Mrs. Lan called about her newspaper delivery.",
-      "explanation": "Câu đúng: \"Mrs. Lan called about her newspaper delivery.\" → Lưu ý trật tự: \"called\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Mrs” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
     },
     {
       "id": 50,
       "question": "you/ the stadium./ outside/ I’ll wait/ for/",
       "options": [],
       "answer": "I’ll wait for you outside the stadium.",
-      "explanation": "Câu đúng: \"I’ll wait for you outside the stadium.\" → Lưu ý trật tự: \"you\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’ll” (= I will), rồi mới đến phần còn lại “wait for you outside the stadium”. Câu hoàn chỉnh: “I’ll wait for you outside the stadium.”."
     },
     {
       "id": 51,
@@ -364,14 +364,14 @@
       "question": "during/ eat food/ You/ the class./ mustn’t/",
       "options": [],
       "answer": "You mustn’t eat food during the class.",
-      "explanation": "Câu đúng: \"You mustn’t eat food during the class.\" → Lưu ý trật tự: \"during\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “mustn’t”), tiếp theo là “mustn’t”, cuối cùng là phần còn lại “eat food during the class”. Câu hoàn chỉnh: “You mustn’t eat food during the class.”."
     },
     {
       "id": 53,
       "question": "his joke./ audience/ laugh at/ didn’t/ The/",
       "options": [],
       "answer": "The audience didn’t laugh at his joke.",
-      "explanation": "Câu đúng: \"The audience didn’t laugh at his joke.\" → Lưu ý trật tự: \"his joke.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The audience” đứng đầu, tiếp theo là “didn’t”, cuối cùng là phần còn lại “laugh at his joke”. Câu hoàn chỉnh: “The audience didn’t laugh at his joke.”."
     },
     {
       "id": 54,
@@ -392,14 +392,14 @@
       "question": "on/ are/ Sundays./ We/ never free/",
       "options": [],
       "answer": "We are never free on Sundays.",
-      "explanation": "Câu đúng: \"We are never free on Sundays.\" → Lưu ý trật tự: \"on\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never free on Sundays”. Câu hoàn chỉnh: “We are never free on Sundays.”."
     },
     {
       "id": 57,
       "question": "please./ the song/ our country,/ Sing/ about/",
       "options": [],
       "answer": "Sing the song about our country, please.",
-      "explanation": "Câu đúng: \"Sing the song about our country, please.\" → Lưu ý trật tự: \"please.\" không phải từ đứng đầu câu."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Sing” đứng ngay đầu câu, theo sau là “the song about our country, please”. Câu hoàn chỉnh: “Sing the song about our country, please.”."
     },
     {
       "id": 58,
@@ -413,7 +413,7 @@
       "question": "young/ with/ is popular/ children./ Disneyland/",
       "options": [],
       "answer": "Disneyland is popular with young children.",
-      "explanation": "Câu đúng: \"Disneyland is popular with young children.\" → Lưu ý trật tự: \"young\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Disneyland” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “popular with young children”. Câu hoàn chỉnh: “Disneyland is popular with young children.”."
     },
     {
       "id": 60,
@@ -427,7 +427,7 @@
       "question": "11th of/ April/ 2015./ is/ Today/",
       "options": [],
       "answer": "Today is 11th of April 2015.",
-      "explanation": "Câu đúng: \"Today is 11th of April 2015.\" → Lưu ý trật tự: \"11th of\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Today” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “11th of April 2015”. Câu hoàn chỉnh: “Today is 11th of April 2015.”."
     },
     {
       "id": 62,
@@ -448,7 +448,7 @@
       "question": "again./ check/ wants to/ She/ my height/",
       "options": [],
       "answer": "She wants to check my height again.",
-      "explanation": "Câu đúng: \"She wants to check my height again.\" → Lưu ý trật tự: \"again.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “wants”, cuối cùng là phần bổ sung “to check my height again”. Câu hoàn chỉnh: “She wants to check my height again.”."
     },
     {
       "id": 65,
@@ -462,35 +462,35 @@
       "question": "hard/ weekdays./ Sammy and Blake/ all/ work/",
       "options": [],
       "answer": "Sammy and Blake work hard all weekdays.",
-      "explanation": "Câu đúng: \"Sammy and Blake work hard all weekdays.\" → Lưu ý trật tự: \"hard\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Sammy and Blake” đứng đầu, tiếp theo là động từ “work”, cuối cùng là phần bổ sung “hard all weekdays”. Câu hoàn chỉnh: “Sammy and Blake work hard all weekdays.”."
     },
     {
       "id": 67,
       "question": "smiled/ kindly./ at/ The dentist/ him/",
       "options": [],
       "answer": "The dentist smiled at him kindly.",
-      "explanation": "Câu đúng: \"The dentist smiled at him kindly.\" → Lưu ý trật tự: \"smiled\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
     },
     {
       "id": 68,
       "question": "don’t/ taste fresh/ vegetables/ These/ to us./",
       "options": [],
       "answer": "These vegetables don’t taste fresh to us.",
-      "explanation": "Câu đúng: \"These vegetables don’t taste fresh to us.\" → Lưu ý trật tự: \"don’t\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “These vegetables” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “taste fresh to us”. Câu hoàn chỉnh: “These vegetables don’t taste fresh to us.”."
     },
     {
       "id": 69,
       "question": "everyday./ Uyen/ to school/ a bus/ takes/",
       "options": [],
       "answer": "Uyen takes a bus to school everyday.",
-      "explanation": "Câu đúng: \"Uyen takes a bus to school everyday.\" → Lưu ý trật tự: \"everyday.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Uyen” đứng đầu, tiếp theo là động từ “takes”, cuối cùng là phần bổ sung “a bus to school everyday”. Câu hoàn chỉnh: “Uyen takes a bus to school everyday.”."
     },
     {
       "id": 70,
       "question": "April/ is/ Today/ 11th of/ 2015./",
       "options": [],
       "answer": "Today is 11th of April 2015.",
-      "explanation": "Câu đúng: \"Today is 11th of April 2015.\" → Lưu ý trật tự: \"April\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Today” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “11th of April 2015”. Câu hoàn chỉnh: “Today is 11th of April 2015.”."
     },
     {
       "id": 71,
@@ -525,7 +525,7 @@
       "question": "Sundays./ We/ on/ never free/ are/",
       "options": [],
       "answer": "We are never free on Sundays.",
-      "explanation": "Câu đúng: \"We are never free on Sundays.\" → Lưu ý trật tự: \"Sundays.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never free on Sundays”. Câu hoàn chỉnh: “We are never free on Sundays.”."
     },
     {
       "id": 76,
@@ -546,7 +546,7 @@
       "question": "to school/ a bus/ takes/ Uyen/ everyday./",
       "options": [],
       "answer": "Uyen takes a bus to school everyday.",
-      "explanation": "Câu đúng: \"Uyen takes a bus to school everyday.\" → Lưu ý trật tự: \"to school\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Uyen” đứng đầu, tiếp theo là động từ “takes”, cuối cùng là phần bổ sung “a bus to school everyday”. Câu hoàn chỉnh: “Uyen takes a bus to school everyday.”."
     },
     {
       "id": 79,
@@ -574,7 +574,7 @@
       "question": "younger/ Janet/ is a singer./ sister/ My/",
       "options": [],
       "answer": "My younger sister Janet is a singer.",
-      "explanation": "Câu đúng: \"My younger sister Janet is a singer.\" → Lưu ý trật tự: \"younger\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My younger sister Janet” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a singer”. Câu hoàn chỉnh: “My younger sister Janet is a singer.”."
     },
     {
       "id": 83,
@@ -588,7 +588,7 @@
       "question": "dining room./ having/ We’re/ the/ dinner in/",
       "options": [],
       "answer": "We’re having dinner in the dining room.",
-      "explanation": "Câu đúng: \"We’re having dinner in the dining room.\" → Lưu ý trật tự: \"dining room.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “having dinner in the dining room”. Câu hoàn chỉnh: “We’re having dinner in the dining room.”."
     },
     {
       "id": 85,
@@ -609,7 +609,7 @@
       "question": "to school/ takes/ Uyen/ a bus/ everyday./",
       "options": [],
       "answer": "Uyen takes a bus to school everyday.",
-      "explanation": "Câu đúng: \"Uyen takes a bus to school everyday.\" → Lưu ý trật tự: \"to school\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Uyen” đứng đầu, tiếp theo là động từ “takes”, cuối cùng là phần bổ sung “a bus to school everyday”. Câu hoàn chỉnh: “Uyen takes a bus to school everyday.”."
     },
     {
       "id": 88,
@@ -623,7 +623,7 @@
       "question": "up/ My husband/ at night./ late/ stays/",
       "options": [],
       "answer": "My husband stays up late at night.",
-      "explanation": "Câu đúng: \"My husband stays up late at night.\" → Lưu ý trật tự: \"up\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My husband” đứng đầu, tiếp theo là động từ “stays”, cuối cùng là phần bổ sung “up late at night”. Câu hoàn chỉnh: “My husband stays up late at night.”."
     },
     {
       "id": 90,
@@ -651,7 +651,7 @@
       "question": "happy to/ They/ activities./ are very/ join our winter/",
       "options": [],
       "answer": "They are very happy to join our winter activities.",
-      "explanation": "Câu đúng: \"They are very happy to join our winter activities.\" → Lưu ý trật tự: \"happy to\" không phải từ đứng đầu câu. | \"very\" là trạng từ bổ nghĩa cho tính từ/trạng từ sau nó."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “very happy to join our winter activities”. Câu hoàn chỉnh: “They are very happy to join our winter activities.”."
     },
     {
       "id": 94,
@@ -665,7 +665,7 @@
       "question": "are on/ to/ English books/ the right./ the shelf/",
       "options": [],
       "answer": "English books are on the shelf to the right.",
-      "explanation": "Câu đúng: \"English books are on the shelf to the right.\" → Lưu ý trật tự: \"are on\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “English books” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “on the shelf to the right”. Câu hoàn chỉnh: “English books are on the shelf to the right.”."
     },
     {
       "id": 96,
@@ -686,7 +686,7 @@
       "question": "all evening./ TV/ My sisters/ just sit/ and watch/",
       "options": [],
       "answer": "My sisters just sit and watch TV all evening.",
-      "explanation": "Câu đúng: \"My sisters just sit and watch TV all evening.\" → Lưu ý trật tự: \"all evening.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My sisters” đứng đầu, trạng từ tần suất “just” đứng trước động từ “sit”, cuối cùng là phần bổ sung “and watch TV all evening”. Câu hoàn chỉnh: “My sisters just sit and watch TV all evening.”."
     },
     {
       "id": 99,
@@ -700,14 +700,14 @@
       "question": "regularly./ and I/ each other/ My friend/ write to/",
       "options": [],
       "answer": "My friend and I write to each other regularly.",
-      "explanation": "Câu đúng: \"My friend and I write to each other regularly.\" → Lưu ý trật tự: \"regularly.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My friend and I” đứng đầu, tiếp theo là động từ “write”, cuối cùng là phần bổ sung “to each other regularly”. Câu hoàn chỉnh: “My friend and I write to each other regularly.”."
     },
     {
       "id": 101,
       "question": "an hour/ spends half/ cooking/ My mother/ lunch./",
       "options": [],
       "answer": "My mother spends half an hour cooking lunch.",
-      "explanation": "Câu đúng: \"My mother spends half an hour cooking lunch.\" → Lưu ý trật tự: \"an hour\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My mother spends half an hour cooking lunch.”."
     },
     {
       "id": 102,
@@ -721,14 +721,14 @@
       "question": "is the/ This book/ most/ interesting/ of the three./",
       "options": [],
       "answer": "This book is the most interesting of the three.",
-      "explanation": "Câu đúng: \"This book is the most interesting of the three.\" → Lưu ý trật tự: \"is the\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “This book” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most interesting of the three”. Câu hoàn chỉnh: “This book is the most interesting of the three.”."
     },
     {
       "id": 104,
       "question": "friends again./ They’re/ forward to/ looking/ meeting old/",
       "options": [],
       "answer": "They’re looking forward to meeting old friends again.",
-      "explanation": "Câu đúng: \"They’re looking forward to meeting old friends again.\" → Lưu ý trật tự: \"friends again.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, viết liền với động từ thành “They’re” (= They are), rồi mới đến phần còn lại “looking forward to meeting old friends again”. Câu hoàn chỉnh: “They’re looking forward to meeting old friends again.”."
     },
     {
       "id": 105,
@@ -749,7 +749,7 @@
       "question": "children./ on the beach/ three/ with their/ They were/",
       "options": [],
       "answer": "They were on the beach with their three children.",
-      "explanation": "Câu đúng: \"They were on the beach with their three children.\" → Lưu ý trật tự: \"children.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “were”), tiếp theo là “were”, cuối cùng là phần còn lại “on the beach with their three children”. Câu hoàn chỉnh: “They were on the beach with their three children.”."
     },
     {
       "id": 108,
@@ -770,7 +770,7 @@
       "question": "is the most/ of/ interesting/ the three./ This book/",
       "options": [],
       "answer": "This book is the most interesting of the three.",
-      "explanation": "Câu đúng: \"This book is the most interesting of the three.\" → Lưu ý trật tự: \"is the most\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “This book” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most interesting of the three”. Câu hoàn chỉnh: “This book is the most interesting of the three.”."
     },
     {
       "id": 111,
@@ -805,35 +805,35 @@
       "question": "me./ helping/ I want/ you for/ to thank/",
       "options": [],
       "answer": "I want to thank you for helping me.",
-      "explanation": "Câu đúng: \"I want to thank you for helping me.\" → Lưu ý trật tự: \"me.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “want”, cuối cùng là phần bổ sung “to thank you for helping me”. Câu hoàn chỉnh: “I want to thank you for helping me.”."
     },
     {
       "id": 116,
       "question": "at night./ go/ alone/ Janet doesn’t/ want me to/",
       "options": [],
       "answer": "Janet doesn’t want me to go alone at night.",
-      "explanation": "Câu đúng: \"Janet doesn’t want me to go alone at night.\" → Lưu ý trật tự: \"at night.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Janet” đứng đầu, tiếp theo là “doesn’t”, cuối cùng là phần còn lại “want me to go alone at night”. Câu hoàn chỉnh: “Janet doesn’t want me to go alone at night.”."
     },
     {
       "id": 117,
       "question": "couple is/ the street./ slowly walking/ A young/ along/",
       "options": [],
       "answer": "A young couple is slowly walking along the street.",
-      "explanation": "Câu đúng: \"A young couple is slowly walking along the street.\" → Lưu ý trật tự: \"couple is\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “A young couple” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “slowly walking along the street”. Câu hoàn chỉnh: “A young couple is slowly walking along the street.”."
     },
     {
       "id": 118,
       "question": "the morning./ regularly at/ eight in/ The post/ arrives/",
       "options": [],
       "answer": "The post arrives regularly at eight in the morning.",
-      "explanation": "Câu đúng: \"The post arrives regularly at eight in the morning.\" → Lưu ý trật tự: \"the morning.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The post” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The post arrives regularly at eight in the morning.”."
     },
     {
       "id": 119,
       "question": "and watch/ My sisters/ TV/ just sit/ all evening./",
       "options": [],
       "answer": "My sisters just sit and watch TV all evening.",
-      "explanation": "Câu đúng: \"My sisters just sit and watch TV all evening.\" → Lưu ý trật tự: \"and watch\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My sisters” đứng đầu, trạng từ tần suất “just” đứng trước động từ “sit”, cuối cùng là phần bổ sung “and watch TV all evening”. Câu hoàn chỉnh: “My sisters just sit and watch TV all evening.”."
     },
     {
       "id": 120,
@@ -910,7 +910,7 @@
       "question": "quiet./ is large/ near my house/ and/ The park/",
       "options": [],
       "answer": "The park near my house is large and quiet.",
-      "explanation": "Câu đúng: \"The park near my house is large and quiet.\" → Lưu ý trật tự: \"quiet.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The park near my house” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “large and quiet”. Câu hoàn chỉnh: “The park near my house is large and quiet.”."
     },
     {
       "id": 131,
@@ -931,7 +931,7 @@
       "question": "laugh./ class/ the whole/ My funny/ story made/",
       "options": [],
       "answer": "My funny story made the whole class laugh.",
-      "explanation": "Câu đúng: \"My funny story made the whole class laugh.\" → Lưu ý trật tự: \"laugh.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My funny story” đứng đầu, tiếp theo là động từ “made”, cuối cùng là phần bổ sung “the whole class laugh”. Câu hoàn chỉnh: “My funny story made the whole class laugh.”."
     },
     {
       "id": 134,
@@ -959,7 +959,7 @@
       "question": "does./ I don’t/ my sister/ hard as/ work as/",
       "options": [],
       "answer": "I don’t work as hard as my sister does.",
-      "explanation": "Câu đúng: \"I don’t work as hard as my sister does.\" → Lưu ý trật tự: \"does.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “work as hard as my sister does”. Câu hoàn chỉnh: “I don’t work as hard as my sister does.”."
     },
     {
       "id": 138,
@@ -980,28 +980,28 @@
       "question": "paddies./ This was/ saw the/ the second/ time Liz/",
       "options": [],
       "answer": "This was the second time Liz saw the paddies.",
-      "explanation": "Câu đúng: \"This was the second time Liz saw the paddies.\" → Lưu ý trật tự: \"paddies.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “the second time Liz saw the paddies”. Câu hoàn chỉnh: “This was the second time Liz saw the paddies.”."
     },
     {
       "id": 141,
       "question": "from/ the city centre./ very/ far/ John’s apartment is/",
       "options": [],
       "answer": "John’s apartment is very far from the city centre.",
-      "explanation": "Câu đúng: \"John’s apartment is very far from the city centre.\" → Lưu ý trật tự: \"from\" không phải từ đứng đầu câu. | \"very\" là trạng từ bổ nghĩa cho tính từ/trạng từ sau nó."
+      "explanation": "Câu kể: chủ ngữ “John” đứng đầu, viết liền với động từ thành “John’s” (= John is), rồi mới đến phần còn lại “apartment is very far from the city centre”. Câu hoàn chỉnh: “John’s apartment is very far from the city centre.”."
     },
     {
       "id": 142,
       "question": "not/ for/ Drinking wine is/ your health./ good/",
       "options": [],
       "answer": "Drinking wine is not good for your health.",
-      "explanation": "Câu đúng: \"Drinking wine is not good for your health.\" → Lưu ý trật tự: \"not\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Drinking wine” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “not good for your health”. Câu hoàn chỉnh: “Drinking wine is not good for your health.”."
     },
     {
       "id": 143,
       "question": "morning./ the news/ listen to/ every/ They don’t/",
       "options": [],
       "answer": "They don’t listen to the news every morning.",
-      "explanation": "Câu đúng: \"They don’t listen to the news every morning.\" → Lưu ý trật tự: \"morning.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “listen to the news every morning”. Câu hoàn chỉnh: “They don’t listen to the news every morning.”."
     },
     {
       "id": 144,
@@ -1029,7 +1029,7 @@
       "question": "has/ long/ Nam’s new friend/ hair./ black/",
       "options": [],
       "answer": "Nam’s new friend has long black hair.",
-      "explanation": "Câu đúng: \"Nam’s new friend has long black hair.\" → Lưu ý trật tự: \"has\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Nam” đứng đầu, viết liền với động từ thành “Nam’s” (= Nam is), rồi mới đến phần còn lại “new friend has long black hair”. Câu hoàn chỉnh: “Nam’s new friend has long black hair.”."
     },
     {
       "id": 148,
@@ -1064,14 +1064,14 @@
       "question": "is on/ Her date/ of May./ twelfth/ of birth/",
       "options": [],
       "answer": "Her date of birth is on twelfth of May.",
-      "explanation": "Câu đúng: \"Her date of birth is on twelfth of May.\" → Lưu ý trật tự: \"is on\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Her date of birth” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “on twelfth of May”. Câu hoàn chỉnh: “Her date of birth is on twelfth of May.”."
     },
     {
       "id": 153,
       "question": "the right./ to/ are on/ English books/ the shelf/",
       "options": [],
       "answer": "English books are on the shelf to the right.",
-      "explanation": "Câu đúng: \"English books are on the shelf to the right.\" → Lưu ý trật tự: \"the right.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “English books” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “on the shelf to the right”. Câu hoàn chỉnh: “English books are on the shelf to the right.”."
     },
     {
       "id": 154,
@@ -1092,7 +1092,7 @@
       "question": "soccer and tennis./ He/ such as/ playing sports/ likes/",
       "options": [],
       "answer": "He likes playing sports such as soccer and tennis.",
-      "explanation": "Câu đúng: \"He likes playing sports such as soccer and tennis.\" → Lưu ý trật tự: \"soccer and tennis.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “playing sports such as soccer and tennis”. Câu hoàn chỉnh: “He likes playing sports such as soccer and tennis.”."
     },
     {
       "id": 157,
@@ -1127,7 +1127,7 @@
       "question": "a book/ for health/ He reads/ about Yoga/ problems./",
       "options": [],
       "answer": "He reads a book about Yoga for health problems.",
-      "explanation": "Câu đúng: \"He reads a book about Yoga for health problems.\" → Lưu ý trật tự: \"a book\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là động từ “reads”, cuối cùng là phần bổ sung “a book about Yoga for health problems”. Câu hoàn chỉnh: “He reads a book about Yoga for health problems.”."
     },
     {
       "id": 162,
@@ -1176,7 +1176,7 @@
       "question": "this kind of music./ Mr. Steve/ to/ listens/ never/",
       "options": [],
       "answer": "Mr. Steve never listens to this kind of music.",
-      "explanation": "Câu đúng: \"Mr. Steve never listens to this kind of music.\" → Lưu ý trật tự: \"this kind of music.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Mr. Steve” đứng đầu, trạng từ tần suất “never” đứng trước động từ “listens”, cuối cùng là phần bổ sung “to this kind of music”. Câu hoàn chỉnh: “Mr. Steve never listens to this kind of music.”."
     },
     {
       "id": 169,
@@ -1197,14 +1197,14 @@
       "question": "stop/ use advising/ It’s no/ him to/ smoking./",
       "options": [],
       "answer": "It’s no use advising him to stop smoking.",
-      "explanation": "Câu đúng: \"It’s no use advising him to stop smoking.\" → Lưu ý trật tự: \"stop\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “no use advising him to stop smoking”. Câu hoàn chỉnh: “It’s no use advising him to stop smoking.”."
     },
     {
       "id": 172,
       "question": "in finding/ I’m not/ job./ interested/ a new/",
       "options": [],
       "answer": "I’m not interested in finding a new job.",
-      "explanation": "Câu đúng: \"I’m not interested in finding a new job.\" → Lưu ý trật tự: \"in finding\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “not interested in finding a new job”. Câu hoàn chỉnh: “I’m not interested in finding a new job.”."
     },
     {
       "id": 173,
@@ -1218,7 +1218,7 @@
       "question": "a short/ time./ They stopped/ restaurant for/ at the/",
       "options": [],
       "answer": "They stopped at the restaurant for a short time.",
-      "explanation": "Câu đúng: \"They stopped at the restaurant for a short time.\" → Lưu ý trật tự: \"a short\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “They stopped at the restaurant for a short time.”."
     },
     {
       "id": 175,
@@ -1260,7 +1260,7 @@
       "question": "to/ Our teacher/ read/ this book./ told us/",
       "options": [],
       "answer": "Our teacher told us to read this book.",
-      "explanation": "Câu đúng: \"Our teacher told us to read this book.\" → Lưu ý trật tự: \"to\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Our teacher” đứng đầu, tiếp theo là động từ “told”, cuối cùng là phần bổ sung “us to read this book”. Câu hoàn chỉnh: “Our teacher told us to read this book.”."
     },
     {
       "id": 181,
@@ -1295,7 +1295,7 @@
       "question": "curly/ My sister/ has/ short/ hair./",
       "options": [],
       "answer": "My sister has short curly hair.",
-      "explanation": "Câu đúng: \"My sister has short curly hair.\" → Lưu ý trật tự: \"curly\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My sister” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “short curly hair”. Câu hoàn chỉnh: “My sister has short curly hair.”."
     },
     {
       "id": 186,
@@ -1330,21 +1330,21 @@
       "question": "everyday./ needs a/ Our body/ lot of/ water/",
       "options": [],
       "answer": "Our body needs a lot of water everyday.",
-      "explanation": "Câu đúng: \"Our body needs a lot of water everyday.\" → Lưu ý trật tự: \"everyday.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Our body” đứng đầu, tiếp theo là động từ “needs”, cuối cùng là phần bổ sung “a lot of water everyday”. Câu hoàn chỉnh: “Our body needs a lot of water everyday.”."
     },
     {
       "id": 191,
       "question": "humour./ sense of/ Dave/ good/ has a/",
       "options": [],
       "answer": "Dave has a good sense of humour.",
-      "explanation": "Câu đúng: \"Dave has a good sense of humour.\" → Lưu ý trật tự: \"humour.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Dave” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “a good sense of humour”. Câu hoàn chỉnh: “Dave has a good sense of humour.”."
     },
     {
       "id": 192,
       "question": "to/ make/ difficult/ It’s not/ a new doll./",
       "options": [],
       "answer": "It’s not difficult to make a new doll.",
-      "explanation": "Câu đúng: \"It’s not difficult to make a new doll.\" → Lưu ý trật tự: \"to\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not difficult to make a new doll”. Câu hoàn chỉnh: “It’s not difficult to make a new doll.”."
     },
     {
       "id": 193,
@@ -1358,7 +1358,7 @@
       "question": "and watch/ just sit/ TV/ all evening./ My sisters/",
       "options": [],
       "answer": "My sisters just sit and watch TV all evening.",
-      "explanation": "Câu đúng: \"My sisters just sit and watch TV all evening.\" → Lưu ý trật tự: \"and watch\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My sisters” đứng đầu, trạng từ tần suất “just” đứng trước động từ “sit”, cuối cùng là phần bổ sung “and watch TV all evening”. Câu hoàn chỉnh: “My sisters just sit and watch TV all evening.”."
     },
     {
       "id": 195,

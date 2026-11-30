@@ -14,7 +14,7 @@
       "question": "wants to/ Neither you/ become/ nor she/ a pharmacist./",
       "options": [],
       "answer": "Neither you nor she wants to become a pharmacist.",
-      "explanation": "Câu đúng: \"Neither you nor she wants to become a pharmacist.\" → Lưu ý trật tự: \"wants to\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Neither you nor she” đứng đầu, tiếp theo là động từ “wants”, cuối cùng là phần bổ sung “to become a pharmacist”. Câu hoàn chỉnh: “Neither you nor she wants to become a pharmacist.”."
     },
     {
       "id": 3,
@@ -28,7 +28,7 @@
       "question": "reasonable./ that the prices/ I think/ in that supermarket/ are/",
       "options": [],
       "answer": "I think that the prices in that supermarket are reasonable.",
-      "explanation": "Câu đúng: \"I think that the prices in that supermarket are reasonable.\" → Lưu ý trật tự: \"reasonable.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I think that the prices in that supermarket” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “reasonable”. Câu hoàn chỉnh: “I think that the prices in that supermarket are reasonable.”."
     },
     {
       "id": 5,
@@ -70,7 +70,7 @@
       "question": "with just one/ You can’t/ library card./ than four books/ borrow more/",
       "options": [],
       "answer": "You can’t borrow more than four books with just one library card.",
-      "explanation": "Câu đúng: \"You can’t borrow more than four books with just one library card.\" → Lưu ý trật tự: \"with just one\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “can”), tiếp theo là “can”, cuối cùng là phần còn lại “’t borrow more than four books with just one library card”. Câu hoàn chỉnh: “You can’t borrow more than four books with just one library card.”."
     },
     {
       "id": 11,
@@ -91,14 +91,14 @@
       "question": "in this/ class is/ No one/ as good at/ English as Mai./",
       "options": [],
       "answer": "No one in this class is as good at English as Mai.",
-      "explanation": "Câu đúng: \"No one in this class is as good at English as Mai.\" → Lưu ý trật tự: \"in this\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “No one in this class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “as good at English as Mai”. Câu hoàn chỉnh: “No one in this class is as good at English as Mai.”."
     },
     {
       "id": 14,
       "question": "likes out door activities/ Taylor/ : Swimming, fishing/ rowing and/ flying kites./",
       "options": [],
       "answer": "Taylor likes out door activities : Swimming, fishing rowing and flying kites.",
-      "explanation": "Câu đúng: \"Taylor likes out door activities : Swimming, fishing rowing and flying kites.\" → Lưu ý trật tự: \"likes out door activities\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Taylor” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “out door activities : Swimming, fishing rowing and flying kites”. Câu hoàn chỉnh: “Taylor likes out door activities : Swimming, fishing rowing and flying kites.”."
     },
     {
       "id": 15,
@@ -119,7 +119,7 @@
       "question": "for us/ an ideal place/ to go swimming/ The lake is/ and fishing./",
       "options": [],
       "answer": "The lake is an ideal place for us to go swimming and fishing.",
-      "explanation": "Câu đúng: \"The lake is an ideal place for us to go swimming and fishing.\" → Lưu ý trật tự: \"for us\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The lake” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “an ideal place for us to go swimming and fishing”. Câu hoàn chỉnh: “The lake is an ideal place for us to go swimming and fishing.”."
     },
     {
       "id": 18,
@@ -140,7 +140,7 @@
       "question": "football team/ to join the school/ one day./ and I hope/ Both Peter/",
       "options": [],
       "answer": "Both Peter and I hope to join the school football team one day.",
-      "explanation": "Câu đúng: \"Both Peter and I hope to join the school football team one day.\" → Lưu ý trật tự: \"football team\" không phải từ đứng đầu câu. | \"both A and B\" = cả A lẫn B."
+      "explanation": "Câu kể: chủ ngữ “Both Peter and I” đứng đầu, tiếp theo là động từ “hope”, cuối cùng là phần bổ sung “to join the school football team one day”. Câu hoàn chỉnh: “Both Peter and I hope to join the school football team one day.”."
     },
     {
       "id": 21,
@@ -161,14 +161,14 @@
       "question": "sister./ and neither/ like beef/ I don’t/ does my/",
       "options": [],
       "answer": "I don’t like beef and neither does my sister.",
-      "explanation": "Câu đúng: \"I don’t like beef and neither does my sister.\" → Lưu ý trật tự: \"sister.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “like beef and neither does my sister”. Câu hoàn chỉnh: “I don’t like beef and neither does my sister.”."
     },
     {
       "id": 24,
       "question": "football team/ to join the school/ one day./ Both Peter/ and I hope/",
       "options": [],
       "answer": "Both Peter and I hope to join the school football team one day.",
-      "explanation": "Câu đúng: \"Both Peter and I hope to join the school football team one day.\" → Lưu ý trật tự: \"football team\" không phải từ đứng đầu câu. | \"both A and B\" = cả A lẫn B."
+      "explanation": "Câu kể: chủ ngữ “Both Peter and I” đứng đầu, tiếp theo là động từ “hope”, cuối cùng là phần bổ sung “to join the school football team one day”. Câu hoàn chỉnh: “Both Peter and I hope to join the school football team one day.”."
     },
     {
       "id": 25,
@@ -203,7 +203,7 @@
       "question": "nor she/ a pharmacist./ become/ Neither you/ wants to/",
       "options": [],
       "answer": "Neither you nor she wants to become a pharmacist.",
-      "explanation": "Câu đúng: \"Neither you nor she wants to become a pharmacist.\" → Lưu ý trật tự: \"nor she\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Neither you nor she” đứng đầu, tiếp theo là động từ “wants”, cuối cùng là phần bổ sung “to become a pharmacist”. Câu hoàn chỉnh: “Neither you nor she wants to become a pharmacist.”."
     },
     {
       "id": 30,
@@ -231,7 +231,7 @@
       "question": "early so/ that we/ the bus./ We left/ wouldn’t miss/",
       "options": [],
       "answer": "We left early so that we wouldn’t miss the bus.",
-      "explanation": "Câu đúng: \"We left early so that we wouldn’t miss the bus.\" → Lưu ý trật tự: \"early so\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể gồm hai vế nối bằng “so that”: vế đầu “We left early”, vế sau “we wouldn’t miss the bus”. Câu hoàn chỉnh: “We left early so that we wouldn’t miss the bus.”."
     },
     {
       "id": 34,
@@ -259,35 +259,35 @@
       "question": "this letter/ to my friend/ in the USA./ I’d like/ to mail/",
       "options": [],
       "answer": "I’d like to mail this letter to my friend in the USA.",
-      "explanation": "Câu đúng: \"I’d like to mail this letter to my friend in the USA.\" → Lưu ý trật tự: \"this letter\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I’d” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “to mail this letter to my friend in the USA”. Câu hoàn chỉnh: “I’d like to mail this letter to my friend in the USA.”."
     },
     {
       "id": 38,
       "question": "meal is the/ the day for/ The evening/ main meal of/ many people./",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"meal is the\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 39,
       "question": "diseases that/ children get./ the infectious/ is one of/ Measles/",
       "options": [],
       "answer": "Measles is one of the infectious diseases that children get.",
-      "explanation": "Câu đúng: \"Measles is one of the infectious diseases that children get.\" → Lưu ý trật tự: \"diseases that\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Measles” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “one of the infectious diseases that children get”. Câu hoàn chỉnh: “Measles is one of the infectious diseases that children get.”."
     },
     {
       "id": 40,
       "question": "friends is/ way of relaxing/ at break time./ Talking with/ the most common/",
       "options": [],
       "answer": "Talking with friends is the most common way of relaxing at break time.",
-      "explanation": "Câu đúng: \"Talking with friends is the most common way of relaxing at break time.\" → Lưu ý trật tự: \"friends is\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “Talking with friends” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most common way of relaxing at break time”. Câu hoàn chỉnh: “Talking with friends is the most common way of relaxing at break time.”."
     },
     {
       "id": 41,
       "question": "apartment in/ a big city./ to find an/ not easy/ It is/",
       "options": [],
       "answer": "It is not easy to find an apartment in a big city.",
-      "explanation": "Câu đúng: \"It is not easy to find an apartment in a big city.\" → Lưu ý trật tự: \"apartment in\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “not easy to find an apartment in a big city”. Câu hoàn chỉnh: “It is not easy to find an apartment in a big city.”."
     },
     {
       "id": 42,
@@ -329,7 +329,7 @@
       "question": "Ho Chi Minh city./ born on/ November 10th/ 1997 in/ She was/",
       "options": [],
       "answer": "She was born on November 10th 1997 in Ho Chi Minh city.",
-      "explanation": "Câu đúng: \"She was born on November 10th 1997 in Ho Chi Minh city.\" → Lưu ý trật tự: \"Ho Chi Minh city.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “born on November 10th 1997 in Ho Chi Minh city”. Câu hoàn chỉnh: “She was born on November 10th 1997 in Ho Chi Minh city.”."
     },
     {
       "id": 48,
@@ -357,7 +357,7 @@
       "question": "many people./ meal is the/ The evening/ main meal of/ the day for/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"many people.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 52,
@@ -378,7 +378,7 @@
       "question": "has a collection/ My/ of drawings by/ Indian artists./ old teacher/",
       "options": [],
       "answer": "My old teacher has a collection of drawings by Indian artists.",
-      "explanation": "Câu đúng: \"My old teacher has a collection of drawings by Indian artists.\" → Lưu ý trật tự: \"has a collection\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My old teacher” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “a collection of drawings by Indian artists”. Câu hoàn chỉnh: “My old teacher has a collection of drawings by Indian artists.”."
     },
     {
       "id": 55,
@@ -392,21 +392,21 @@
       "question": "meal is the/ main meal of/ many people./ the day for/ The evening/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"meal is the\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 57,
       "question": "be a teacher./ Linda wants/ but her mother/ to be a singer/ wants her to/",
       "options": [],
       "answer": "Linda wants to be a singer but her mother wants her to be a teacher.",
-      "explanation": "Câu đúng: \"Linda wants to be a singer but her mother wants her to be a teacher.\" → Lưu ý trật tự: \"be a teacher.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể gồm hai vế nối bằng “but”: vế đầu “Linda wants to be a singer”, vế sau “her mother wants her to be a teacher”. Câu hoàn chỉnh: “Linda wants to be a singer but her mother wants her to be a teacher.”."
     },
     {
       "id": 58,
       "question": "class is/ English as Mai./ No one/ in this/ as good at/",
       "options": [],
       "answer": "No one in this class is as good at English as Mai.",
-      "explanation": "Câu đúng: \"No one in this class is as good at English as Mai.\" → Lưu ý trật tự: \"class is\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “No one in this class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “as good at English as Mai”. Câu hoàn chỉnh: “No one in this class is as good at English as Mai.”."
     },
     {
       "id": 59,
@@ -476,7 +476,7 @@
       "question": "to be oneself./ I think/ one has to/ have/ the courage/",
       "options": [],
       "answer": "I think one has to have the courage to be oneself.",
-      "explanation": "Câu đúng: \"I think one has to have the courage to be oneself.\" → Lưu ý trật tự: \"to be oneself.\" không phải từ đứng đầu câu. | \"have to / has to + V\" = phải làm gì (bắt buộc)."
+      "explanation": "Câu kể: chủ ngữ “I think one” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “to have the courage to be oneself”. Câu hoàn chỉnh: “I think one has to have the courage to be oneself.”."
     },
     {
       "id": 69,
@@ -490,7 +490,7 @@
       "question": "school uniforms./ All the teachers/ and students/ at the festival were/ in beautiful/",
       "options": [],
       "answer": "All the teachers and students at the festival were in beautiful school uniforms.",
-      "explanation": "Câu đúng: \"All the teachers and students at the festival were in beautiful school uniforms.\" → Lưu ý trật tự: \"school uniforms.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “All the” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “All the teachers and students at the festival were in beautiful school uniforms.”."
     },
     {
       "id": 71,
@@ -532,7 +532,7 @@
       "question": "to be oneself./ have/ the courage/ I think/ one has to/",
       "options": [],
       "answer": "I think one has to have the courage to be oneself.",
-      "explanation": "Câu đúng: \"I think one has to have the courage to be oneself.\" → Lưu ý trật tự: \"to be oneself.\" không phải từ đứng đầu câu. | \"have to / has to + V\" = phải làm gì (bắt buộc)."
+      "explanation": "Câu kể: chủ ngữ “I think one” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “to have the courage to be oneself”. Câu hoàn chỉnh: “I think one has to have the courage to be oneself.”."
     },
     {
       "id": 77,
@@ -546,21 +546,21 @@
       "question": "near/ their house./ Jack and his/ brother like/ playing on the beach/",
       "options": [],
       "answer": "Jack and his brother like playing on the beach near their house.",
-      "explanation": "Câu đúng: \"Jack and his brother like playing on the beach near their house.\" → Lưu ý trật tự: \"near\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Jack and his brother” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “playing on the beach near their house”. Câu hoàn chỉnh: “Jack and his brother like playing on the beach near their house.”."
     },
     {
       "id": 79,
       "question": "Street./ The hospital/ Street and Pine/ corner of the Green/ is on the/",
       "options": [],
       "answer": "The hospital is on the corner of the Green Street and Pine Street.",
-      "explanation": "Câu đúng: \"The hospital is on the corner of the Green Street and Pine Street.\" → Lưu ý trật tự: \"Street.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The hospital” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “on the corner of the Green Street and Pine Street”. Câu hoàn chỉnh: “The hospital is on the corner of the Green Street and Pine Street.”."
     },
     {
       "id": 80,
       "question": "and friends./ presents for/ lot of local/ my family/ I bought a/",
       "options": [],
       "answer": "I bought a lot of local presents for my family and friends.",
-      "explanation": "Câu đúng: \"I bought a lot of local presents for my family and friends.\" → Lưu ý trật tự: \"and friends.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “bought”, cuối cùng là phần bổ sung “a lot of local presents for my family and friends”. Câu hoàn chỉnh: “I bought a lot of local presents for my family and friends.”."
     },
     {
       "id": 81,
@@ -616,21 +616,21 @@
       "question": "the East of/ an exchange student/ living in a town in/ Nga is/ London./",
       "options": [],
       "answer": "Nga is an exchange student living in a town in the East of London.",
-      "explanation": "Câu đúng: \"Nga is an exchange student living in a town in the East of London.\" → Lưu ý trật tự: \"the East of\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Nga” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “an exchange student living in a town in the East of London”. Câu hoàn chỉnh: “Nga is an exchange student living in a town in the East of London.”."
     },
     {
       "id": 89,
       "question": "the infectious/ diseases that/ is one of/ Measles/ children get./",
       "options": [],
       "answer": "Measles is one of the infectious diseases that children get.",
-      "explanation": "Câu đúng: \"Measles is one of the infectious diseases that children get.\" → Lưu ý trật tự: \"the infectious\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Measles” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “one of the infectious diseases that children get”. Câu hoàn chỉnh: “Measles is one of the infectious diseases that children get.”."
     },
     {
       "id": 90,
       "question": "such as Math,/ and Music./ Jennifer studies/ English, Science, Art/ many subjects/",
       "options": [],
       "answer": "Jennifer studies many subjects such as Math, English, Science, Art and Music.",
-      "explanation": "Câu đúng: \"Jennifer studies many subjects such as Math, English, Science, Art and Music.\" → Lưu ý trật tự: \"such as Math,\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Jennifer” đứng đầu, tiếp theo là động từ “studies”, cuối cùng là phần bổ sung “many subjects such as Math, English, Science, Art and Music”. Câu hoàn chỉnh: “Jennifer studies many subjects such as Math, English, Science, Art and Music.”."
     },
     {
       "id": 91,
@@ -665,7 +665,7 @@
       "question": "many people./ main meal of/ The evening/ meal is the/ the day for/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"many people.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 96,
@@ -679,7 +679,7 @@
       "question": "early so/ We left/ that we/ the bus./ wouldn’t miss/",
       "options": [],
       "answer": "We left early so that we wouldn’t miss the bus.",
-      "explanation": "Câu đúng: \"We left early so that we wouldn’t miss the bus.\" → Lưu ý trật tự: \"early so\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể gồm hai vế nối bằng “so that”: vế đầu “We left early”, vế sau “we wouldn’t miss the bus”. Câu hoàn chỉnh: “We left early so that we wouldn’t miss the bus.”."
     },
     {
       "id": 98,
@@ -700,14 +700,14 @@
       "question": "It was my/ and Friday I/ favourite work./ planted trees./ On Wednesday/",
       "options": [],
       "answer": "On Wednesday and Friday I planted trees. It was my favourite work.",
-      "explanation": "Câu đúng: \"On Wednesday and Friday I planted trees. It was my favourite work.\" → Lưu ý trật tự: \"It was my\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “On”…, động từ chính là “work”, sau đó mới đến phần bổ sung “”. Câu hoàn chỉnh: “On Wednesday and Friday I planted trees. It was my favourite work.”."
     },
     {
       "id": 101,
       "question": "that I/ school again./ won’t be/ late for/ I promise/",
       "options": [],
       "answer": "I promise that I won’t be late for school again.",
-      "explanation": "Câu đúng: \"I promise that I won’t be late for school again.\" → Lưu ý trật tự: \"that I\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I promise that I” đứng đầu, tiếp theo là “won’t”, cuối cùng là phần còn lại “be late for school again”. Câu hoàn chỉnh: “I promise that I won’t be late for school again.”."
     },
     {
       "id": 102,
@@ -721,14 +721,14 @@
       "question": "the most common/ way of relaxing/ Talking with/ friends is/ at break time./",
       "options": [],
       "answer": "Talking with friends is the most common way of relaxing at break time.",
-      "explanation": "Câu đúng: \"Talking with friends is the most common way of relaxing at break time.\" → Lưu ý trật tự: \"the most common\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “Talking with friends” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most common way of relaxing at break time”. Câu hoàn chỉnh: “Talking with friends is the most common way of relaxing at break time.”."
     },
     {
       "id": 104,
       "question": "the world./ fables for children in/ is one of/ “The Tortoise and the Hare”/ Aesop’s famous/",
       "options": [],
       "answer": "“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.",
-      "explanation": "Câu đúng: \"“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.\" → Lưu ý trật tự: \"the world.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: ““The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.”."
     },
     {
       "id": 105,
@@ -791,7 +791,7 @@
       "question": "each day/ to do/ It takes me/ my homework./ about two hours/",
       "options": [],
       "answer": "It takes me about two hours each day to do my homework.",
-      "explanation": "Câu đúng: \"It takes me about two hours each day to do my homework.\" → Lưu ý trật tự: \"each day\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “It takes me about two hours each day to” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “my homework”. Câu hoàn chỉnh: “It takes me about two hours each day to do my homework.”."
     },
     {
       "id": 114,
@@ -819,14 +819,14 @@
       "question": "evening to/ I had/ to spend/ finish my work./ the whole/",
       "options": [],
       "answer": "I had to spend the whole evening to finish my work.",
-      "explanation": "Câu đúng: \"I had to spend the whole evening to finish my work.\" → Lưu ý trật tự: \"evening to\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “had”, cuối cùng là phần còn lại “to spend the whole evening to finish my work”. Câu hoàn chỉnh: “I had to spend the whole evening to finish my work.”."
     },
     {
       "id": 118,
       "question": "the courage/ one has to/ I think/ have/ to be oneself./",
       "options": [],
       "answer": "I think one has to have the courage to be oneself.",
-      "explanation": "Câu đúng: \"I think one has to have the courage to be oneself.\" → Lưu ý trật tự: \"the courage\" không phải từ đứng đầu câu. | \"have to / has to + V\" = phải làm gì (bắt buộc)."
+      "explanation": "Câu kể: chủ ngữ “I think one” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “to have the courage to be oneself”. Câu hoàn chỉnh: “I think one has to have the courage to be oneself.”."
     },
     {
       "id": 119,
@@ -840,14 +840,14 @@
       "question": "called Peter/ for you/ at the hotel./ left a message/ A man/",
       "options": [],
       "answer": "A man called Peter left a message for you at the hotel.",
-      "explanation": "Câu đúng: \"A man called Peter left a message for you at the hotel.\" → Lưu ý trật tự: \"called Peter\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “A man” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “A man called Peter left a message for you at the hotel.”."
     },
     {
       "id": 121,
       "question": "meal is the/ main meal of/ The evening/ many people./ the day for/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"meal is the\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 122,
@@ -868,7 +868,7 @@
       "question": "a science lesson./ On Monday,/ to school/ I went/ and had/",
       "options": [],
       "answer": "On Monday, I went to school and had a science lesson.",
-      "explanation": "Câu đúng: \"On Monday, I went to school and had a science lesson.\" → Lưu ý trật tự: \"a science lesson.\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “On Monday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “On Monday, I went to school and had a science lesson.”."
     },
     {
       "id": 125,
@@ -889,7 +889,7 @@
       "question": "and neither/ does my/ I don’t/ sister./ like beef/",
       "options": [],
       "answer": "I don’t like beef and neither does my sister.",
-      "explanation": "Câu đúng: \"I don’t like beef and neither does my sister.\" → Lưu ý trật tự: \"and neither\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “like beef and neither does my sister”. Câu hoàn chỉnh: “I don’t like beef and neither does my sister.”."
     },
     {
       "id": 128,
@@ -903,14 +903,14 @@
       "question": "want to do/ some shopping/ They/ so I go to/ the supermarket./",
       "options": [],
       "answer": "They want to do some shopping so I go to the supermarket.",
-      "explanation": "Câu đúng: \"They want to do some shopping so I go to the supermarket.\" → Lưu ý trật tự: \"want to do\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They want to” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “some shopping so I go to the supermarket”. Câu hoàn chỉnh: “They want to do some shopping so I go to the supermarket.”."
     },
     {
       "id": 130,
       "question": "way of relaxing/ friends is/ the most common/ Talking with/ at break time./",
       "options": [],
       "answer": "Talking with friends is the most common way of relaxing at break time.",
-      "explanation": "Câu đúng: \"Talking with friends is the most common way of relaxing at break time.\" → Lưu ý trật tự: \"way of relaxing\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “Talking with friends” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most common way of relaxing at break time”. Câu hoàn chỉnh: “Talking with friends is the most common way of relaxing at break time.”."
     },
     {
       "id": 131,
@@ -924,7 +924,7 @@
       "question": "a science lesson./ On Monday,/ I went/ to school/ and had/",
       "options": [],
       "answer": "On Monday, I went to school and had a science lesson.",
-      "explanation": "Câu đúng: \"On Monday, I went to school and had a science lesson.\" → Lưu ý trật tự: \"a science lesson.\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “On Monday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “On Monday, I went to school and had a science lesson.”."
     },
     {
       "id": 133,
@@ -938,7 +938,7 @@
       "question": "Aesop’s famous/ the world./ “The Tortoise and the Hare”/ fables for children in/ is one of/",
       "options": [],
       "answer": "“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.",
-      "explanation": "Câu đúng: \"“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.\" → Lưu ý trật tự: \"Aesop’s famous\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: ““The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.”."
     },
     {
       "id": 135,
@@ -959,7 +959,7 @@
       "question": "the USA./ in Hanoi/ this year from/ Liz and her/ parents arrived/",
       "options": [],
       "answer": "Liz and her parents arrived in Hanoi this year from the USA.",
-      "explanation": "Câu đúng: \"Liz and her parents arrived in Hanoi this year from the USA.\" → Lưu ý trật tự: \"the USA.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Liz” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Liz and her parents arrived in Hanoi this year from the USA.”."
     },
     {
       "id": 138,
@@ -973,7 +973,7 @@
       "question": "the whole/ I had/ to spend/ finish my work./ evening to/",
       "options": [],
       "answer": "I had to spend the whole evening to finish my work.",
-      "explanation": "Câu đúng: \"I had to spend the whole evening to finish my work.\" → Lưu ý trật tự: \"the whole\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “had”, cuối cùng là phần còn lại “to spend the whole evening to finish my work”. Câu hoàn chỉnh: “I had to spend the whole evening to finish my work.”."
     },
     {
       "id": 140,
@@ -987,14 +987,14 @@
       "question": "and had/ I went/ a science lesson./ to school/ On Monday,/",
       "options": [],
       "answer": "On Monday, I went to school and had a science lesson.",
-      "explanation": "Câu đúng: \"On Monday, I went to school and had a science lesson.\" → Lưu ý trật tự: \"and had\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “On Monday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “On Monday, I went to school and had a science lesson.”."
     },
     {
       "id": 142,
       "question": "an ideal place/ for us/ The lake is/ to go swimming/ and fishing./",
       "options": [],
       "answer": "The lake is an ideal place for us to go swimming and fishing.",
-      "explanation": "Câu đúng: \"The lake is an ideal place for us to go swimming and fishing.\" → Lưu ý trật tự: \"an ideal place\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The lake” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “an ideal place for us to go swimming and fishing”. Câu hoàn chỉnh: “The lake is an ideal place for us to go swimming and fishing.”."
     },
     {
       "id": 143,
@@ -1036,21 +1036,21 @@
       "question": "walk from the/ bus near my/ bus stop to school./ house and then/ I catch the/",
       "options": [],
       "answer": "I catch the bus near my house and then walk from the bus stop to school.",
-      "explanation": "Câu đúng: \"I catch the bus near my house and then walk from the bus stop to school.\" → Lưu ý trật tự: \"walk from the\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể gồm hai vế nối bằng “and then”: vế đầu “I catch the bus near my house”, vế sau “walk from the bus stop to school”. Câu hoàn chỉnh: “I catch the bus near my house and then walk from the bus stop to school.”."
     },
     {
       "id": 149,
       "question": "in the field./ real buffalo/ first time/ Jane saw a/ This is the/",
       "options": [],
       "answer": "This is the first time Jane saw a real buffalo in the field.",
-      "explanation": "Câu đúng: \"This is the first time Jane saw a real buffalo in the field.\" → Lưu ý trật tự: \"in the field.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the first time Jane saw a real buffalo in the field”. Câu hoàn chỉnh: “This is the first time Jane saw a real buffalo in the field.”."
     },
     {
       "id": 150,
       "question": "born on/ She was/ November 10th/ 1997 in/ Ho Chi Minh city./",
       "options": [],
       "answer": "She was born on November 10th 1997 in Ho Chi Minh city.",
-      "explanation": "Câu đúng: \"She was born on November 10th 1997 in Ho Chi Minh city.\" → Lưu ý trật tự: \"born on\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “born on November 10th 1997 in Ho Chi Minh city”. Câu hoàn chỉnh: “She was born on November 10th 1997 in Ho Chi Minh city.”."
     },
     {
       "id": 151,
@@ -1078,7 +1078,7 @@
       "question": "school alone./ to go to/ young/ too/ That boy is/",
       "options": [],
       "answer": "That boy is too young to go to school alone.",
-      "explanation": "Câu đúng: \"That boy is too young to go to school alone.\" → Lưu ý trật tự: \"school alone.\" không phải từ đứng đầu câu. | \"too\" là trạng từ bổ nghĩa cho tính từ/trạng từ sau nó."
+      "explanation": "Câu kể: chủ ngữ “That boy” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “too young to go to school alone”. Câu hoàn chỉnh: “That boy is too young to go to school alone.”."
     },
     {
       "id": 155,
@@ -1099,21 +1099,21 @@
       "question": "the day for/ many people./ main meal of/ The evening/ meal is the/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"the day for\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 158,
       "question": "class is/ No one/ as good at/ English as Mai./ in this/",
       "options": [],
       "answer": "No one in this class is as good at English as Mai.",
-      "explanation": "Câu đúng: \"No one in this class is as good at English as Mai.\" → Lưu ý trật tự: \"class is\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “No one in this class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “as good at English as Mai”. Câu hoàn chỉnh: “No one in this class is as good at English as Mai.”."
     },
     {
       "id": 159,
       "question": "wouldn’t miss/ early so/ the bus./ We left/ that we/",
       "options": [],
       "answer": "We left early so that we wouldn’t miss the bus.",
-      "explanation": "Câu đúng: \"We left early so that we wouldn’t miss the bus.\" → Lưu ý trật tự: \"wouldn’t miss\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể gồm hai vế nối bằng “so that”: vế đầu “We left early”, vế sau “we wouldn’t miss the bus”. Câu hoàn chỉnh: “We left early so that we wouldn’t miss the bus.”."
     },
     {
       "id": 160,
@@ -1169,7 +1169,7 @@
       "question": "has a collection/ of drawings by/ old teacher/ Indian artists./ My/",
       "options": [],
       "answer": "My old teacher has a collection of drawings by Indian artists.",
-      "explanation": "Câu đúng: \"My old teacher has a collection of drawings by Indian artists.\" → Lưu ý trật tự: \"has a collection\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My old teacher” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “a collection of drawings by Indian artists”. Câu hoàn chỉnh: “My old teacher has a collection of drawings by Indian artists.”."
     },
     {
       "id": 168,
@@ -1183,14 +1183,14 @@
       "question": "1997 in/ born on/ Ho Chi Minh city./ She was/ November 10th/",
       "options": [],
       "answer": "She was born on November 10th 1997 in Ho Chi Minh city.",
-      "explanation": "Câu đúng: \"She was born on November 10th 1997 in Ho Chi Minh city.\" → Lưu ý trật tự: \"1997 in\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “born on November 10th 1997 in Ho Chi Minh city”. Câu hoàn chỉnh: “She was born on November 10th 1997 in Ho Chi Minh city.”."
     },
     {
       "id": 170,
       "question": "days in/ of Viet Nam./ humid/ February in the north/ We don’t like/",
       "options": [],
       "answer": "We don’t like humid days in February in the north of Viet Nam.",
-      "explanation": "Câu đúng: \"We don’t like humid days in February in the north of Viet Nam.\" → Lưu ý trật tự: \"days in\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “like humid days in February in the north of Viet Nam”. Câu hoàn chỉnh: “We don’t like humid days in February in the north of Viet Nam.”."
     },
     {
       "id": 171,
@@ -1239,7 +1239,7 @@
       "question": "does my/ and neither/ I don’t/ like beef/ sister./",
       "options": [],
       "answer": "I don’t like beef and neither does my sister.",
-      "explanation": "Câu đúng: \"I don’t like beef and neither does my sister.\" → Lưu ý trật tự: \"does my\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “like beef and neither does my sister”. Câu hoàn chỉnh: “I don’t like beef and neither does my sister.”."
     },
     {
       "id": 178,
@@ -1253,7 +1253,7 @@
       "question": "we play football/ in the school yard/ Every Saturday afternoon,/ from other classes./ with my friends/",
       "options": [],
       "answer": "Every Saturday afternoon, we play football in the school yard with my friends from other classes.",
-      "explanation": "Câu đúng: \"Every Saturday afternoon, we play football in the school yard with my friends from other classes.\" → Lưu ý trật tự: \"we play football\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Every Saturday afternoon” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Every Saturday afternoon, we play football in the school yard with my friends from other classes.”."
     },
     {
       "id": 180,
@@ -1295,7 +1295,7 @@
       "question": "wants to/ nor she/ a pharmacist./ Neither you/ become/",
       "options": [],
       "answer": "Neither you nor she wants to become a pharmacist.",
-      "explanation": "Câu đúng: \"Neither you nor she wants to become a pharmacist.\" → Lưu ý trật tự: \"wants to\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Neither you nor she” đứng đầu, tiếp theo là động từ “wants”, cuối cùng là phần bổ sung “to become a pharmacist”. Câu hoàn chỉnh: “Neither you nor she wants to become a pharmacist.”."
     },
     {
       "id": 186,
@@ -1309,21 +1309,21 @@
       "question": "I went/ On Monday,/ and had/ a science lesson./ to school/",
       "options": [],
       "answer": "On Monday, I went to school and had a science lesson.",
-      "explanation": "Câu đúng: \"On Monday, I went to school and had a science lesson.\" → Lưu ý trật tự: \"I went\" không phải từ đứng đầu câu."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “On Monday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “On Monday, I went to school and had a science lesson.”."
     },
     {
       "id": 188,
       "question": "way of relaxing/ Talking with/ friends is/ the most common/ at break time./",
       "options": [],
       "answer": "Talking with friends is the most common way of relaxing at break time.",
-      "explanation": "Câu đúng: \"Talking with friends is the most common way of relaxing at break time.\" → Lưu ý trật tự: \"way of relaxing\" không phải từ đứng đầu câu. | So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “Talking with friends” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the most common way of relaxing at break time”. Câu hoàn chỉnh: “Talking with friends is the most common way of relaxing at break time.”."
     },
     {
       "id": 189,
       "question": "the supermarket./ want to do/ so I go to/ some shopping/ They/",
       "options": [],
       "answer": "They want to do some shopping so I go to the supermarket.",
-      "explanation": "Câu đúng: \"They want to do some shopping so I go to the supermarket.\" → Lưu ý trật tự: \"the supermarket.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They want to” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “some shopping so I go to the supermarket”. Câu hoàn chỉnh: “They want to do some shopping so I go to the supermarket.”."
     },
     {
       "id": 190,
@@ -1337,7 +1337,7 @@
       "question": "fables for children in/ Aesop’s famous/ the world./ is one of/ “The Tortoise and the Hare”/",
       "options": [],
       "answer": "“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.",
-      "explanation": "Câu đúng: \"“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.\" → Lưu ý trật tự: \"fables for children in\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: ““The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.”."
     },
     {
       "id": 192,
@@ -1358,7 +1358,7 @@
       "question": "the day for/ main meal of/ many people./ The evening/ meal is the/",
       "options": [],
       "answer": "The evening meal is the main meal of the day for many people.",
-      "explanation": "Câu đúng: \"The evening meal is the main meal of the day for many people.\" → Lưu ý trật tự: \"the day for\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “The evening meal” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the main meal of the day for many people”. Câu hoàn chỉnh: “The evening meal is the main meal of the day for many people.”."
     },
     {
       "id": 195,
@@ -1372,7 +1372,7 @@
       "question": "of Viet Nam./ We don’t like/ February in the north/ days in/ humid/",
       "options": [],
       "answer": "We don’t like humid days in February in the north of Viet Nam.",
-      "explanation": "Câu đúng: \"We don’t like humid days in February in the north of Viet Nam.\" → Lưu ý trật tự: \"of Viet Nam.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “like humid days in February in the north of Viet Nam”. Câu hoàn chỉnh: “We don’t like humid days in February in the north of Viet Nam.”."
     },
     {
       "id": 197,
@@ -1386,7 +1386,7 @@
       "question": "a pharmacist./ Neither you/ become/ nor she/ wants to/",
       "options": [],
       "answer": "Neither you nor she wants to become a pharmacist.",
-      "explanation": "Câu đúng: \"Neither you nor she wants to become a pharmacist.\" → Lưu ý trật tự: \"a pharmacist.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Neither you nor she” đứng đầu, tiếp theo là động từ “wants”, cuối cùng là phần bổ sung “to become a pharmacist”. Câu hoàn chỉnh: “Neither you nor she wants to become a pharmacist.”."
     },
     {
       "id": 199,
