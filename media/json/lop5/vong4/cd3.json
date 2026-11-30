@@ -398,7 +398,7 @@
       "question": "Please write/ numbers/ these/ in your/ notebook./",
       "options": [],
       "answer": "Please write these numbers in your notebook.",
-      "explanation": "“These/Those” chỉ danh từ số nhiều, nên danh từ phải có dạng số nhiều. “Please write these numbers in your notebook.” là dạng phù hợp với từ chỉ định trong câu. Câu đúng là: “Please write these numbers in your notebook.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 113."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “write these numbers in your notebook”. Câu hoàn chỉnh: “Please write these numbers in your notebook.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 113."
     },
     {
       "id": 40,
@@ -542,7 +542,7 @@
       "question": "fables for children in/ Aesop’s famous/ the world./ “The Tortoise and the Hare”/ is one of/",
       "options": [],
       "answer": "“The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.",
-      "explanation": "Câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: ““The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 170."
+      "explanation": "Câu kể: chủ ngữ ““The Tortoise and the Hare”” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “one of Aesop’s famous fables for children in the world”. Câu hoàn chỉnh: ““The Tortoise and the Hare” is one of Aesop’s famous fables for children in the world.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 170."
     },
     {
       "id": 57,
@@ -570,7 +570,7 @@
       "question": "was the winner./ I joined/ in/ last year. I/ an English contest/",
       "options": [],
       "answer": "I joined in an English contest last year. I was the winner.",
-      "explanation": "Câu kể: chủ ngữ “I joined in an English contest last year. I” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “the winner”. Câu hoàn chỉnh: “I joined in an English contest last year. I was the winner.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 181."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I joined in an English contest last year” đứng trước; câu sau: chủ ngữ “I” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “the winner”. Câu hoàn chỉnh: “I joined in an English contest last year. I was the winner.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 181."
     },
     {
       "id": 61,
@@ -598,7 +598,7 @@
       "question": "National Library of Vietnam?/ in the/ Why/ study/ don't we/",
       "options": [],
       "answer": "Why don't we study in the National Library of Vietnam?",
-      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “Why don't we study in the National Library of Vietnam?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 70."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don't”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Why don't we study in the National Library of Vietnam?”. Nguồn đối chiếu: đề IOE gốc số 45, câu 70."
     },
     {
       "id": 65,
@@ -731,7 +731,7 @@
       "question": "an English club/ to improve/ I will join/ my English speaking./ May be/",
       "options": [],
       "answer": "May be I will join an English club to improve my English speaking.",
-      "explanation": "Câu kể: chủ ngữ “May” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “May be I will join an English club to improve my English speaking.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 66."
+      "explanation": "Câu kể: chủ ngữ “May be I will join an English club to” đứng đầu, tiếp theo là động từ “improve”, cuối cùng là phần bổ sung “my English speaking”. Câu hoàn chỉnh: “May be I will join an English club to improve my English speaking.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 66."
     },
     {
       "id": 84,
@@ -773,7 +773,7 @@
       "question": "Mary and I/ to join/ Speaking Club./ would like/ the English/",
       "options": [],
       "answer": "Mary and I would like to join the English Speaking Club.",
-      "explanation": "Câu kể: chủ ngữ “Mary and I would” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “to join the English Speaking Club”. Câu hoàn chỉnh: “Mary and I would like to join the English Speaking Club.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 75."
+      "explanation": "Câu kể: chủ ngữ “Mary and I” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “like to join the English Speaking Club”. Câu hoàn chỉnh: “Mary and I would like to join the English Speaking Club.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 75."
     },
     {
       "id": 90,
@@ -1039,7 +1039,7 @@
       "question": "are you? One meter and/ How tall/ centimeters./ fifty-five/",
       "options": [],
       "answer": "How tall are you? One meter and fifty-five centimeters.",
-      "explanation": "Câu kể: chủ ngữ “How tall” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “you? One meter and fifty-five centimeters”. Câu hoàn chỉnh: “How tall are you? One meter and fifty-five centimeters.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 184."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “How tall are you?” đứng trước; câu sau: chủ ngữ “One” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “How tall are you? One meter and fifty-five centimeters.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 184."
     },
     {
       "id": 128,
@@ -1102,7 +1102,7 @@
       "question": "from Hanoi/ There are/ three trains/ to Lao Cai./ a day/",
       "options": [],
       "answer": "There are three trains a day from Hanoi to Lao Cai.",
-      "explanation": "Kết cấu “There are + danh từ số nhiều” dùng để nói có nhiều người/vật. Dạng số nhiều và động từ “are” phải khớp nhau trong câu này. Câu đúng là: “There are three trains a day from Hanoi to Lao Cai.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 116."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “three trains a day from Hanoi to Lao Cai” mà câu nói tới. Câu hoàn chỉnh: “There are three trains a day from Hanoi to Lao Cai.”. Nguồn đối chiếu: đề IOE gốc số 47, câu 116."
     },
     {
       "id": 137,
@@ -1207,7 +1207,7 @@
       "question": "and 9:20 a.m./ no lesson/ have/ between 9:00 a.m./ We/",
       "options": [],
       "answer": "We have no lesson between 9:00 a.m. and 9:20 a.m.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “no lesson between 9:00 a.m. and 9:20 a.m”. Câu hoàn chỉnh: “We have no lesson between 9:00 a.m. and 9:20 a.m.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 48."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “We have no lesson between 9:00 a.m” đứng trước; câu sau: câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: “We have no lesson between 9:00 a.m. and 9:20 a.m.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 48."
     },
     {
       "id": 152,
@@ -1277,7 +1277,7 @@
       "question": "Mrs. Diana/ teaching English/ your school?/ Is/ at/",
       "options": [],
       "answer": "Is Mrs. Diana teaching English at your school?",
-      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Mrs”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Mrs. Diana teaching English at your school?”. Nguồn đối chiếu: đề IOE gốc số 50, câu 66."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Is Mrs” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Is Mrs. Diana teaching English at your school?”. Nguồn đối chiếu: đề IOE gốc số 50, câu 66."
     },
     {
       "id": 162,
@@ -1375,7 +1375,7 @@
       "question": "love singing. I would/ I really/ become/ a famous singer./ like to/",
       "options": [],
       "answer": "I really love singing. I would like to become a famous singer.",
-      "explanation": "Câu kể: chủ ngữ “I really love singing. I” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “like to become a famous singer”. Câu hoàn chỉnh: “I really love singing. I would like to become a famous singer.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 52."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I really love singing” đứng trước; câu sau: chủ ngữ “I” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “like to become a famous singer”. Câu hoàn chỉnh: “I really love singing. I would like to become a famous singer.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 52."
     },
     {
       "id": 176,
@@ -1389,7 +1389,7 @@
       "question": "all famous songs./ pop music. She/ can sing/ Linh enjoys/ listening to/",
       "options": [],
       "answer": "Linh enjoys listening to pop music. She can sing all famous songs.",
-      "explanation": "Câu kể: chủ ngữ “Linh enjoys listening to pop music. She” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “sing all famous songs”. Câu hoàn chỉnh: “Linh enjoys listening to pop music. She can sing all famous songs.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 87."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Linh enjoys listening to pop music” đứng trước; câu sau: chủ ngữ “She” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “sing all famous songs”. Câu hoàn chỉnh: “Linh enjoys listening to pop music. She can sing all famous songs.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 87."
     },
     {
       "id": 178,
@@ -1459,7 +1459,7 @@
       "question": "very dangerous./ bike/ your new/ too fast. It’s/ Don’t ride/",
       "options": [],
       "answer": "Don’t ride your new bike too fast. It’s very dangerous.",
-      "explanation": "Câu mệnh lệnh phủ định: “Don’t” đứng đầu, ngay sau là động từ nguyên mẫu “ride”, rồi đến phần còn lại “your new bike too fast. It’s very dangerous”. Câu hoàn chỉnh: “Don’t ride your new bike too fast. It’s very dangerous.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 152."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Don’t ride your new bike too fast” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “very dangerous”. Câu hoàn chỉnh: “Don’t ride your new bike too fast. It’s very dangerous.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 152."
     },
     {
       "id": 188,
@@ -1543,7 +1543,7 @@
       "question": "play it both/ Hide-and-seek/ is a very exciting/ indoor and outdoor./ game and we can/",
       "options": [],
       "answer": "Hide-and-seek is a very exciting game and we can play it both indoor and outdoor.",
-      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “Hide-and-seek”…, động từ chính là “play”, sau đó mới đến phần bổ sung “it both indoor and outdoor”. Câu hoàn chỉnh: “Hide-and-seek is a very exciting game and we can play it both indoor and outdoor.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 180."
+      "explanation": "Câu kể: chủ ngữ “Hide-and-seek” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a very exciting game and we can play it both indoor and outdoor”. Câu hoàn chỉnh: “Hide-and-seek is a very exciting game and we can play it both indoor and outdoor.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 180."
     },
     {
       "id": 200,

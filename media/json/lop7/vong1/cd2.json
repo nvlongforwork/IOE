@@ -7,14 +7,14 @@
       "question": "is/ granddaughter’s/ What/ your/ age?/",
       "options": [],
       "answer": "What is your granddaughter’s age?",
-      "explanation": "Câu đúng: \"What is your granddaughter’s age?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"is\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your granddaughter’s age”. Câu hoàn chỉnh: “What is your granddaughter’s age?”."
     },
     {
       "id": 2,
       "question": "awful/ house!/ What/ an/",
       "options": [],
       "answer": "What an awful house!",
-      "explanation": "Câu đúng: \"What an awful house!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"awful\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What an awful house!”."
     },
     {
       "id": 3,
@@ -35,14 +35,14 @@
       "question": "I/ am/ bit/ tired./ a/",
       "options": [],
       "answer": "I am a bit tired.",
-      "explanation": "Câu đúng: \"I am a bit tired.\""
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “am”, cuối cùng là phần còn lại “a bit tired”. Câu hoàn chỉnh: “I am a bit tired.”."
     },
     {
       "id": 6,
       "question": "talk/ not/ in/ Let’s/ class./",
       "options": [],
       "answer": "Let’s not talk in class.",
-      "explanation": "Câu đúng: \"Let’s not talk in class.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"talk\" không phải từ đứng đầu câu."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “not”, rồi mới đến phần còn lại “talk in class”. Câu hoàn chỉnh: “Let’s not talk in class.”."
     },
     {
       "id": 7,
@@ -56,21 +56,21 @@
       "question": "Restaurant/ Flower/ alright?/ the/ Is/",
       "options": [],
       "answer": "Is the Flower Restaurant alright?",
-      "explanation": "Câu đúng: \"Is the Flower Restaurant alright?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"Restaurant\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the Flower”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the Flower Restaurant alright?”."
     },
     {
       "id": 9,
       "question": "age?/ your/ What/ is/ granddaughter’s/",
       "options": [],
       "answer": "What is your granddaughter’s age?",
-      "explanation": "Câu đúng: \"What is your granddaughter’s age?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"age?\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your granddaughter’s age”. Câu hoàn chỉnh: “What is your granddaughter’s age?”."
     },
     {
       "id": 10,
       "question": "heavy/ How/ is/ son?/ your/",
       "options": [],
       "answer": "How heavy is your son?",
-      "explanation": "Câu đúng: \"How heavy is your son?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"heavy\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your son” và phần còn lại. Câu hoàn chỉnh: “How heavy is your son?”."
     },
     {
       "id": 11,
@@ -84,21 +84,21 @@
       "question": "Nancy?/ I/ to/ Can/ speak/",
       "options": [],
       "answer": "Can I speak to Nancy?",
-      "explanation": "Câu đúng: \"Can I speak to Nancy?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"Nancy?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I speak to Nancy?”."
     },
     {
       "id": 13,
       "question": "How/ lovely/ is!/ the/ dress/",
       "options": [],
       "answer": "How lovely the dress is!",
-      "explanation": "Câu đúng: \"How lovely the dress is!\" → Cấu trúc: \"How + adj!\" (câu cảm thán với tính từ). | Loại câu: Câu cảm thán."
+      "explanation": "Câu kể: chủ ngữ “How” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “How lovely the dress is!”."
     },
     {
       "id": 14,
       "question": "speak/ to/ I/ Can/ Nancy?/",
       "options": [],
       "answer": "Can I speak to Nancy?",
-      "explanation": "Câu đúng: \"Can I speak to Nancy?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"speak\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I speak to Nancy?”."
     },
     {
       "id": 15,
@@ -112,7 +112,7 @@
       "question": "talk/ not/ class./ Let’s/ in/",
       "options": [],
       "answer": "Let’s not talk in class.",
-      "explanation": "Câu đúng: \"Let’s not talk in class.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"talk\" không phải từ đứng đầu câu."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “not”, rồi mới đến phần còn lại “talk in class”. Câu hoàn chỉnh: “Let’s not talk in class.”."
     },
     {
       "id": 17,
@@ -126,56 +126,56 @@
       "question": "house!/ an/ awful/ What/",
       "options": [],
       "answer": "What an awful house!",
-      "explanation": "Câu đúng: \"What an awful house!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"house!\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What an awful house!”."
     },
     {
       "id": 19,
       "question": "Bell/ demonstrated/ his/ invention./ successfully/",
       "options": [],
       "answer": "Bell successfully demonstrated his invention.",
-      "explanation": "Câu đúng: \"Bell successfully demonstrated his invention.\""
+      "explanation": "Câu kể: chủ ngữ “Bell” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Bell successfully demonstrated his invention.”."
     },
     {
       "id": 20,
       "question": "son?/ is/ heavy/ your/ How/",
       "options": [],
       "answer": "How heavy is your son?",
-      "explanation": "Câu đúng: \"How heavy is your son?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"son?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your son” và phần còn lại. Câu hoàn chỉnh: “How heavy is your son?”."
     },
     {
       "id": 21,
       "question": "She/ saying/ left/ goodbye./ without/",
       "options": [],
       "answer": "She left without saying goodbye.",
-      "explanation": "Câu đúng: \"She left without saying goodbye.\""
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “She left without saying goodbye.”."
     },
     {
       "id": 22,
       "question": "speak/ Can/ Nancy?/ to/ I/",
       "options": [],
       "answer": "Can I speak to Nancy?",
-      "explanation": "Câu đúng: \"Can I speak to Nancy?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"speak\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I speak to Nancy?”."
     },
     {
       "id": 23,
       "question": "is/ What/ age?/ granddaughter’s/ your/",
       "options": [],
       "answer": "What is your granddaughter’s age?",
-      "explanation": "Câu đúng: \"What is your granddaughter’s age?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"is\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your granddaughter’s age”. Câu hoàn chỉnh: “What is your granddaughter’s age?”."
     },
     {
       "id": 24,
       "question": "in/ Let’s/ class./ talk/ not/",
       "options": [],
       "answer": "Let’s not talk in class.",
-      "explanation": "Câu đúng: \"Let’s not talk in class.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"in\" không phải từ đứng đầu câu."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “not”, rồi mới đến phần còn lại “talk in class”. Câu hoàn chỉnh: “Let’s not talk in class.”."
     },
     {
       "id": 25,
       "question": "in/ talk/ Let’s/ class./ not/",
       "options": [],
       "answer": "Let’s not talk in class.",
-      "explanation": "Câu đúng: \"Let’s not talk in class.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"in\" không phải từ đứng đầu câu."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “not”, rồi mới đến phần còn lại “talk in class”. Câu hoàn chỉnh: “Let’s not talk in class.”."
     },
     {
       "id": 26,
@@ -189,14 +189,14 @@
       "question": "to/ I/ Can/ speak/ Nancy?/",
       "options": [],
       "answer": "Can I speak to Nancy?",
-      "explanation": "Câu đúng: \"Can I speak to Nancy?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"to\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I speak to Nancy?”."
     },
     {
       "id": 28,
       "question": "alright?/ Flower/ the/ Restaurant/ Is/",
       "options": [],
       "answer": "Is the Flower Restaurant alright?",
-      "explanation": "Câu đúng: \"Is the Flower Restaurant alright?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"alright?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the Flower”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the Flower Restaurant alright?”."
     },
     {
       "id": 29,
@@ -224,7 +224,7 @@
       "question": "It/ very/ raining/ isn’t/ heavily./",
       "options": [],
       "answer": "It isn’t raining very heavily.",
-      "explanation": "Câu đúng: \"It isn’t raining very heavily.\" → \"very\" là trạng từ bổ nghĩa cho tính từ/trạng từ sau nó."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là “isn’t”, cuối cùng là phần còn lại “raining very heavily”. Câu hoàn chỉnh: “It isn’t raining very heavily.”."
     },
     {
       "id": 33,
@@ -238,49 +238,49 @@
       "question": "Is/ Restaurant/ alright?/ Flower/ the/",
       "options": [],
       "answer": "Is the Flower Restaurant alright?",
-      "explanation": "Câu đúng: \"Is the Flower Restaurant alright?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the Flower”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the Flower Restaurant alright?”."
     },
     {
       "id": 35,
       "question": "What/ an/ awful/ house!/",
       "options": [],
       "answer": "What an awful house!",
-      "explanation": "Câu đúng: \"What an awful house!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What an awful house!”."
     },
     {
       "id": 36,
       "question": "age?/ granddaughter’s/ What/ your/ is/",
       "options": [],
       "answer": "What is your granddaughter’s age?",
-      "explanation": "Câu đúng: \"What is your granddaughter’s age?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"age?\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your granddaughter’s age”. Câu hoàn chỉnh: “What is your granddaughter’s age?”."
     },
     {
       "id": 37,
       "question": "in/ class./ Let’s/ not/ talk/",
       "options": [],
       "answer": "Let’s not talk in class.",
-      "explanation": "Câu đúng: \"Let’s not talk in class.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"in\" không phải từ đứng đầu câu."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “not”, rồi mới đến phần còn lại “talk in class”. Câu hoàn chỉnh: “Let’s not talk in class.”."
     },
     {
       "id": 38,
       "question": "What/ your/ granddaughter’s/ age?/ is/",
       "options": [],
       "answer": "What is your granddaughter’s age?",
-      "explanation": "Câu đúng: \"What is your granddaughter’s age?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì)."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your granddaughter’s age”. Câu hoàn chỉnh: “What is your granddaughter’s age?”."
     },
     {
       "id": 39,
       "question": "is!/ lovely/ the/ dress/ How/",
       "options": [],
       "answer": "How lovely the dress is!",
-      "explanation": "Câu đúng: \"How lovely the dress is!\" → Cấu trúc: \"How + adj!\" (câu cảm thán với tính từ). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"is!\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “How” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “How lovely the dress is!”."
     },
     {
       "id": 40,
       "question": "speak/ I/ Nancy?/ Can/ to/",
       "options": [],
       "answer": "Can I speak to Nancy?",
-      "explanation": "Câu đúng: \"Can I speak to Nancy?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"speak\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can I speak to Nancy?”."
     },
     {
       "id": 41,
@@ -294,28 +294,28 @@
       "question": "by plane?/ travel/ to/ interesting/ Is it/",
       "options": [],
       "answer": "Is it interesting to travel by plane?",
-      "explanation": "Câu đúng: \"Is it interesting to travel by plane?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"by plane?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is it interesting to travel by plane?”."
     },
     {
       "id": 43,
       "question": "on the tree?/ Are/ any/ birds/ there/",
       "options": [],
       "answer": "Are there any birds on the tree?",
-      "explanation": "Câu đúng: \"Are there any birds on the tree?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"on the tree?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any birds on the tree?”."
     },
     {
       "id": 44,
       "question": "people/ enough/ there/ in this meeting?/ Are/",
       "options": [],
       "answer": "Are there enough people in this meeting?",
-      "explanation": "Câu đúng: \"Are there enough people in this meeting?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"people\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there enough people in this meeting?”."
     },
     {
       "id": 45,
       "question": "Unlike the/ actions./ more/ novels,/ films show/",
       "options": [],
       "answer": "Unlike the novels, films show more actions.",
-      "explanation": "Câu đúng: \"Unlike the novels, films show more actions.\""
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Unlike the novels” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “films” và phần còn lại. Câu hoàn chỉnh: “Unlike the novels, films show more actions.”."
     },
     {
       "id": 46,
@@ -336,7 +336,7 @@
       "question": "eggshells./ hobby is/ Her/ carving/ mother’s/",
       "options": [],
       "answer": "Her mother’s hobby is carving eggshells.",
-      "explanation": "Câu đúng: \"Her mother’s hobby is carving eggshells.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"eggshells.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Her mother’s hobby” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “carving eggshells”. Câu hoàn chỉnh: “Her mother’s hobby is carving eggshells.”."
     },
     {
       "id": 49,
@@ -350,14 +350,14 @@
       "question": "dreams./ you/ forget/ your/ Never should/",
       "options": [],
       "answer": "Never should you forget your dreams.",
-      "explanation": "Câu đúng: \"Never should you forget your dreams.\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"dreams.\" không phải từ đứng đầu câu."
+      "explanation": "Câu mệnh lệnh phủ định: “Never” đứng đầu, ngay sau là động từ nguyên mẫu “should”, rồi đến phần còn lại “you forget your dreams”. Câu hoàn chỉnh: “Never should you forget your dreams.”."
     },
     {
       "id": 51,
       "question": "these pens/ Are/ and/ yours?/ rulers/",
       "options": [],
       "answer": "Are these pens and rulers yours?",
-      "explanation": "Câu đúng: \"Are these pens and rulers yours?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"these pens\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “these pens”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are these pens and rulers yours?”."
     },
     {
       "id": 52,
@@ -378,14 +378,14 @@
       "question": "Uyen/ everyday./ a bus/ takes/ to school/",
       "options": [],
       "answer": "Uyen takes a bus to school everyday.",
-      "explanation": "Câu đúng: \"Uyen takes a bus to school everyday.\""
+      "explanation": "Câu kể: chủ ngữ “Uyen” đứng đầu, tiếp theo là động từ “takes”, cuối cùng là phần bổ sung “a bus to school everyday”. Câu hoàn chỉnh: “Uyen takes a bus to school everyday.”."
     },
     {
       "id": 55,
       "question": "cost/ six/ Six bananas/ dollars./ me/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu kể: chủ ngữ “Six” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
+      "explanation": "Câu kể: chủ ngữ “Six bananas” đứng đầu, tiếp theo là động từ “cost”, cuối cùng là phần bổ sung “me six dollars”. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 56,
@@ -427,14 +427,14 @@
       "question": "What/ a/ beautiful/ she has!/ hat/",
       "options": [],
       "answer": "What a beautiful hat she has!",
-      "explanation": "Câu đúng: \"What a beautiful hat she has!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán."
+      "explanation": "Câu kể: chủ ngữ “What a beautiful hat she” đứng đầu, tiếp theo là động từ “has”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “What a beautiful hat she has!”."
     },
     {
       "id": 62,
       "question": "there/ any/ birds/ Are/ on the tree?/",
       "options": [],
       "answer": "Are there any birds on the tree?",
-      "explanation": "Câu đúng: \"Are there any birds on the tree?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"there\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any birds on the tree?”."
     },
     {
       "id": 63,
@@ -455,14 +455,14 @@
       "question": "in/ the fall./ They sometimes/ sailing/ go/",
       "options": [],
       "answer": "They sometimes go sailing in the fall.",
-      "explanation": "Câu đúng: \"They sometimes go sailing in the fall.\" → Thì: Hiện tại đơn (S + sometimes + V). Dấu hiệu: tần suất \"sometimes\". | Lưu ý trật tự: \"in\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, trạng từ tần suất “sometimes” đứng trước động từ “go”, cuối cùng là phần bổ sung “sailing in the fall”. Câu hoàn chỉnh: “They sometimes go sailing in the fall.”."
     },
     {
       "id": 66,
       "question": "weekends./ often/ watches/ She/ comedies at/",
       "options": [],
       "answer": "She often watches comedies at weekends.",
-      "explanation": "Câu đúng: \"She often watches comedies at weekends.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"often/sometimes\". | Lưu ý trật tự: \"weekends.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, trạng từ tần suất “often” đứng trước động từ “watches”, cuối cùng là phần bổ sung “comedies at weekends”. Câu hoàn chỉnh: “She often watches comedies at weekends.”."
     },
     {
       "id": 67,
@@ -476,7 +476,7 @@
       "question": "tonight./ the/ cat/ some milk/ Please give/",
       "options": [],
       "answer": "Please give the cat some milk tonight.",
-      "explanation": "Câu đúng: \"Please give the cat some milk tonight.\" → Loại câu: Câu mệnh lệnh / câu khuyên. | Lưu ý trật tự: \"tonight.\" không phải từ đứng đầu câu."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “give the cat some milk tonight”. Câu hoàn chỉnh: “Please give the cat some milk tonight.”."
     },
     {
       "id": 69,
@@ -490,7 +490,7 @@
       "question": "for/ dinner/ her family./ Trinh/ usually/ cooks/",
       "options": [],
       "answer": "Trinh usually cooks dinner for her family.",
-      "explanation": "Câu đúng: \"Trinh usually cooks dinner for her family.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"for\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Trinh” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “cooks”, cuối cùng là phần bổ sung “dinner for her family”. Câu hoàn chỉnh: “Trinh usually cooks dinner for her family.”."
     },
     {
       "id": 71,
@@ -504,14 +504,14 @@
       "question": "called/ newspaper delivery./ her/ Mrs. Lan/ about/",
       "options": [],
       "answer": "Mrs. Lan called about her newspaper delivery.",
-      "explanation": "Câu kể: chủ ngữ “Mrs” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: chủ ngữ “Lan” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
     },
     {
       "id": 73,
       "question": "knife!/ careful/ that/ with/ Be/",
       "options": [],
       "answer": "Be careful with that knife!",
-      "explanation": "Câu đúng: \"Be careful with that knife!\" → Loại câu: Câu cảm thán. | Lưu ý trật tự: \"knife!\" không phải từ đứng đầu câu."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Be” đứng ngay đầu câu, theo sau là “careful with that knife”. Câu hoàn chỉnh: “Be careful with that knife!”."
     },
     {
       "id": 74,
@@ -525,49 +525,49 @@
       "question": "last/ Was/ the club/ crowded/ Friday night?/",
       "options": [],
       "answer": "Was the club crowded last Friday night?",
-      "explanation": "Câu đúng: \"Was the club crowded last Friday night?\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"last week/month/year\". | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"last\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Was” được đảo lên đầu câu, đứng trước chủ ngữ “the club”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Was the club crowded last Friday night?”."
     },
     {
       "id": 76,
       "question": "to apologize./ too/ late/ It is/ never/",
       "options": [],
       "answer": "It is never too late to apologize.",
-      "explanation": "Câu đúng: \"It is never too late to apologize.\" → Cấu trúc: \"never too late to + V\" = không bao giờ là quá muộn để.... | Lưu ý trật tự: \"to apologize.\" không phải từ đứng đầu câu. | \"too\" là trạng từ bổ nghĩa cho tính từ/trạng từ sau nó."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “never too late to apologize”. Câu hoàn chỉnh: “It is never too late to apologize.”."
     },
     {
       "id": 77,
       "question": "They/ in the/ to race/ began/ forest./",
       "options": [],
       "answer": "They began to race in the forest.",
-      "explanation": "Câu đúng: \"They began to race in the forest.\" → So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “They began to race in the forest.”."
     },
     {
       "id": 78,
       "question": "cucumber/ favorite/ vegetables./ Spinach and/ are my/",
       "options": [],
       "answer": "Spinach and cucumber are my favorite vegetables.",
-      "explanation": "Câu kể: chủ ngữ “Spinach” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Spinach and cucumber are my favorite vegetables.”."
+      "explanation": "Câu kể: chủ ngữ “Spinach and cucumber” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “my favorite vegetables”. Câu hoàn chỉnh: “Spinach and cucumber are my favorite vegetables.”."
     },
     {
       "id": 79,
       "question": "Let/ you/ lift the box./ help/ me/",
       "options": [],
       "answer": "Let me help you lift the box.",
-      "explanation": "Câu đúng: \"Let me help you lift the box.\" → Loại câu: Câu mệnh lệnh / câu khuyên."
+      "explanation": "Câu kể: chủ ngữ “Let me” đứng đầu, tiếp theo là động từ “help”, cuối cùng là phần bổ sung “you lift the box”. Câu hoàn chỉnh: “Let me help you lift the box.”."
     },
     {
       "id": 80,
       "question": "Taylor/ last night./ lovely/ looked/ particularly/",
       "options": [],
       "answer": "Taylor looked particularly lovely last night.",
-      "explanation": "Câu đúng: \"Taylor looked particularly lovely last night.\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"last week/month/year\"."
+      "explanation": "Câu kể: chủ ngữ “Taylor” đứng đầu, tiếp theo là động từ “looked”, cuối cùng là phần bổ sung “particularly lovely last night”. Câu hoàn chỉnh: “Taylor looked particularly lovely last night.”."
     },
     {
       "id": 81,
       "question": "Mrs. Lan/ her/ called/ newspaper delivery./ about/",
       "options": [],
       "answer": "Mrs. Lan called about her newspaper delivery.",
-      "explanation": "Câu đúng: \"Mrs. Lan called about her newspaper delivery.\""
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: chủ ngữ “Lan” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
     },
     {
       "id": 82,
@@ -581,28 +581,28 @@
       "question": "be?/ will/ what/ I/ Mom,/",
       "options": [],
       "answer": "Mom, what will I be?",
-      "explanation": "Câu đúng: \"Mom, what will I be?\" → Thì: Tương lai đơn (will + V (nguyên mẫu)). Cấu trúc: S + will + V. | Loại câu: Câu hỏi. | Lưu ý trật tự: \"be?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Mom, what will I be?”."
     },
     {
       "id": 84,
       "question": "Isn’t it/ easy to/ English/ learn/ well?/",
       "options": [],
       "answer": "Isn’t it easy to learn English well?",
-      "explanation": "Câu đúng: \"Isn’t it easy to learn English well?\" → Loại câu: Câu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Isn’t” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Isn’t it easy to learn English well?”."
     },
     {
       "id": 85,
       "question": "Is there/ any/ water/ moon?/ on the/",
       "options": [],
       "answer": "Is there any water on the moon?",
-      "explanation": "Câu đúng: \"Is there any water on the moon?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is there any water on the moon?”."
     },
     {
       "id": 86,
       "question": "Don’t/ without/ take/ my books/ asking./",
       "options": [],
       "answer": "Don’t take my books without asking.",
-      "explanation": "Câu đúng: \"Don’t take my books without asking.\""
+      "explanation": "Câu mệnh lệnh phủ định: “Don’t” đứng đầu, ngay sau là động từ nguyên mẫu “take”, rồi đến phần còn lại “my books without asking”. Câu hoàn chỉnh: “Don’t take my books without asking.”."
     },
     {
       "id": 87,
@@ -623,28 +623,28 @@
       "question": "The dentist/ kindly./ smiled/ him/ at/",
       "options": [],
       "answer": "The dentist smiled at him kindly.",
-      "explanation": "Câu đúng: \"The dentist smiled at him kindly.\""
+      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
     },
     {
       "id": 90,
       "question": "at night./ drinks/ Tom/ milk/ usually/",
       "options": [],
       "answer": "Tom usually drinks milk at night.",
-      "explanation": "Câu đúng: \"Tom usually drinks milk at night.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"at night.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Tom” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “drinks”, cuối cùng là phần bổ sung “milk at night”. Câu hoàn chỉnh: “Tom usually drinks milk at night.”."
     },
     {
       "id": 91,
       "question": "Remember/ your/ numbers./ to check/ flight/",
       "options": [],
       "answer": "Remember to check your flight numbers.",
-      "explanation": "Câu đúng: \"Remember to check your flight numbers.\""
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Remember” đứng ngay đầu câu, theo sau là “to check your flight numbers”. Câu hoàn chỉnh: “Remember to check your flight numbers.”."
     },
     {
       "id": 92,
       "question": "She/ yesterday./ fruit/ ate/ a lot of/",
       "options": [],
       "answer": "She ate a lot of fruit yesterday.",
-      "explanation": "Câu đúng: \"She ate a lot of fruit yesterday.\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"yesterday\"."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “ate”, cuối cùng là phần bổ sung “a lot of fruit yesterday”. Câu hoàn chỉnh: “She ate a lot of fruit yesterday.”."
     },
     {
       "id": 93,
@@ -658,7 +658,7 @@
       "question": "usually/ Trinh/ for/ cooks/ dinner/ her family./",
       "options": [],
       "answer": "Trinh usually cooks dinner for her family.",
-      "explanation": "Câu đúng: \"Trinh usually cooks dinner for her family.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"usually\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Trinh” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “cooks”, cuối cùng là phần bổ sung “dinner for her family”. Câu hoàn chỉnh: “Trinh usually cooks dinner for her family.”."
     },
     {
       "id": 95,
@@ -679,7 +679,7 @@
       "question": "does/ How much/ produce?/ milk/ his cows/",
       "options": [],
       "answer": "How much milk does his cows produce?",
-      "explanation": "Câu đúng: \"How much milk does his cows produce?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"does\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “his cows” và phần còn lại. Câu hoàn chỉnh: “How much milk does his cows produce?”."
     },
     {
       "id": 98,
@@ -700,7 +700,7 @@
       "question": "sailing/ They sometimes/ in/ the fall./ go/",
       "options": [],
       "answer": "They sometimes go sailing in the fall.",
-      "explanation": "Câu đúng: \"They sometimes go sailing in the fall.\" → Thì: Hiện tại đơn (S + sometimes + V). Dấu hiệu: tần suất \"sometimes\". | Lưu ý trật tự: \"sailing\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, trạng từ tần suất “sometimes” đứng trước động từ “go”, cuối cùng là phần bổ sung “sailing in the fall”. Câu hoàn chỉnh: “They sometimes go sailing in the fall.”."
     },
     {
       "id": 101,
@@ -714,49 +714,49 @@
       "question": "Let’s go/ to our/ speaking/ English/ club./",
       "options": [],
       "answer": "Let’s go to our English speaking club.",
-      "explanation": "Câu đúng: \"Let’s go to our English speaking club.\" → Loại câu: Câu mệnh lệnh / câu khuyên."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “go”, rồi mới đến phần còn lại “to our English speaking club”. Câu hoàn chỉnh: “Let’s go to our English speaking club.”."
     },
     {
       "id": 103,
       "question": "comedies at/ often/ She/ watches/ weekends./",
       "options": [],
       "answer": "She often watches comedies at weekends.",
-      "explanation": "Câu đúng: \"She often watches comedies at weekends.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"often/sometimes\". | Lưu ý trật tự: \"comedies at\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, trạng từ tần suất “often” đứng trước động từ “watches”, cuối cùng là phần bổ sung “comedies at weekends”. Câu hoàn chỉnh: “She often watches comedies at weekends.”."
     },
     {
       "id": 104,
       "question": "Sammy and Blake/ hard/ work/ weekdays./ all/",
       "options": [],
       "answer": "Sammy and Blake work hard all weekdays.",
-      "explanation": "Câu đúng: \"Sammy and Blake work hard all weekdays.\""
+      "explanation": "Câu kể: chủ ngữ “Sammy and Blake” đứng đầu, tiếp theo là động từ “work”, cuối cùng là phần bổ sung “hard all weekdays”. Câu hoàn chỉnh: “Sammy and Blake work hard all weekdays.”."
     },
     {
       "id": 105,
       "question": "with a/ playing/ butterfly./ is/ My cat/",
       "options": [],
       "answer": "My cat is playing with a butterfly.",
-      "explanation": "Câu đúng: \"My cat is playing with a butterfly.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"with a\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My cat” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “playing with a butterfly”. Câu hoàn chỉnh: “My cat is playing with a butterfly.”."
     },
     {
       "id": 106,
       "question": "ashamed/ you/ What do/ feel/ of?/",
       "options": [],
       "answer": "What do you feel ashamed of?",
-      "explanation": "Câu đúng: \"What do you feel ashamed of?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"ashamed\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you feel ashamed of”. Câu hoàn chỉnh: “What do you feel ashamed of?”."
     },
     {
       "id": 107,
       "question": "Fansipan/ mountain/ is the/ highest/ in Indochina./",
       "options": [],
       "answer": "Fansipan is the highest mountain in Indochina.",
-      "explanation": "Câu đúng: \"Fansipan is the highest mountain in Indochina.\" → So sánh nhất: \"the most + adj\" hoặc \"the + adj-est\"."
+      "explanation": "Câu kể: chủ ngữ “Fansipan” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the highest mountain in Indochina”. Câu hoàn chỉnh: “Fansipan is the highest mountain in Indochina.”."
     },
     {
       "id": 108,
       "question": "me/ cost/ Six bananas/ dollars./ six/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu kể: chủ ngữ “Six” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
+      "explanation": "Câu kể: chủ ngữ “Six bananas” đứng đầu, tiếp theo là động từ “cost”, cuối cùng là phần bổ sung “me six dollars”. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 109,
@@ -770,21 +770,21 @@
       "question": "Her bookshelf is/ of/ English/ books./ full/",
       "options": [],
       "answer": "Her bookshelf is full of English books.",
-      "explanation": "Câu đúng: \"Her bookshelf is full of English books.\""
+      "explanation": "Câu kể: chủ ngữ “Her bookshelf” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “full of English books”. Câu hoàn chỉnh: “Her bookshelf is full of English books.”."
     },
     {
       "id": 111,
       "question": "She/ visit Bangkok/ two years/ didn’t/ ago./",
       "options": [],
       "answer": "She didn’t visit Bangkok two years ago.",
-      "explanation": "Câu đúng: \"She didn’t visit Bangkok two years ago.\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"... ago\"."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là “didn’t”, cuối cùng là phần còn lại “visit Bangkok two years ago”. Câu hoàn chỉnh: “She didn’t visit Bangkok two years ago.”."
     },
     {
       "id": 112,
       "question": "for/ Trinh usually/ dinner/ her family./ cooks/",
       "options": [],
       "answer": "Trinh usually cooks dinner for her family.",
-      "explanation": "Câu đúng: \"Trinh usually cooks dinner for her family.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"for\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Trinh” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “cooks”, cuối cùng là phần bổ sung “dinner for her family”. Câu hoàn chỉnh: “Trinh usually cooks dinner for her family.”."
     },
     {
       "id": 113,
@@ -798,7 +798,7 @@
       "question": "his cows/ milk/ does/ How much/ produce?/",
       "options": [],
       "answer": "How much milk does his cows produce?",
-      "explanation": "Câu đúng: \"How much milk does his cows produce?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"his cows\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “his cows” và phần còn lại. Câu hoàn chỉnh: “How much milk does his cows produce?”."
     },
     {
       "id": 115,
@@ -826,14 +826,14 @@
       "question": "well?/ easy to/ learn/ Isn’t it/ English/",
       "options": [],
       "answer": "Isn’t it easy to learn English well?",
-      "explanation": "Câu đúng: \"Isn’t it easy to learn English well?\" → Loại câu: Câu hỏi. | Lưu ý trật tự: \"well?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Isn’t” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Isn’t it easy to learn English well?”."
     },
     {
       "id": 119,
       "question": "dinner/ usually/ cooks/ her family./ Trinh/ for/",
       "options": [],
       "answer": "Trinh usually cooks dinner for her family.",
-      "explanation": "Câu đúng: \"Trinh usually cooks dinner for her family.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"dinner\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Trinh” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “cooks”, cuối cùng là phần bổ sung “dinner for her family”. Câu hoàn chỉnh: “Trinh usually cooks dinner for her family.”."
     },
     {
       "id": 120,
@@ -847,21 +847,21 @@
       "question": "dinner/ cooks/ her family./ Trinh usually/ for/",
       "options": [],
       "answer": "Trinh usually cooks dinner for her family.",
-      "explanation": "Câu đúng: \"Trinh usually cooks dinner for her family.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"dinner\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Trinh” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “cooks”, cuối cùng là phần bổ sung “dinner for her family”. Câu hoàn chỉnh: “Trinh usually cooks dinner for her family.”."
     },
     {
       "id": 122,
       "question": "learning/ interested/ Are you/ Geography?/ in/",
       "options": [],
       "answer": "Are you interested in learning Geography?",
-      "explanation": "Câu đúng: \"Are you interested in learning Geography?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"learning\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you interested in learning Geography?”."
     },
     {
       "id": 123,
       "question": "daily?/ Do you/ email/ your/ check/",
       "options": [],
       "answer": "Do you check your email daily?",
-      "explanation": "Câu đúng: \"Do you check your email daily?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"daily?\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you check your email daily?”."
     },
     {
       "id": 124,
@@ -882,7 +882,7 @@
       "question": "doll/ What/ lovely/ a/ it is!/",
       "options": [],
       "answer": "What a lovely doll it is!",
-      "explanation": "Câu đúng: \"What a lovely doll it is!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"doll\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What a lovely doll it is!”."
     },
     {
       "id": 127,
@@ -896,7 +896,7 @@
       "question": "rulers/ these pens/ and/ yours?/ Are/",
       "options": [],
       "answer": "Are these pens and rulers yours?",
-      "explanation": "Câu đúng: \"Are these pens and rulers yours?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"rulers\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “these pens”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are these pens and rulers yours?”."
     },
     {
       "id": 129,
@@ -924,7 +924,7 @@
       "question": "didn’t/ ago./ She/ two years/ visit Bangkok/",
       "options": [],
       "answer": "She didn’t visit Bangkok two years ago.",
-      "explanation": "Câu đúng: \"She didn’t visit Bangkok two years ago.\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"... ago\". | Lưu ý trật tự: \"didn’t\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là “didn’t”, cuối cùng là phần còn lại “visit Bangkok two years ago”. Câu hoàn chỉnh: “She didn’t visit Bangkok two years ago.”."
     },
     {
       "id": 133,
@@ -945,42 +945,42 @@
       "question": "you/ What do/ Children’s/ Day?/ do on/",
       "options": [],
       "answer": "What do you do on Children’s Day?",
-      "explanation": "Câu đúng: \"What do you do on Children’s Day?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"you\" không phải từ đứng đầu câu."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you do on Children’s Day”. Câu hoàn chỉnh: “What do you do on Children’s Day?”."
     },
     {
       "id": 136,
       "question": "she has!/ What/ beautiful/ a/ hat/",
       "options": [],
       "answer": "What a beautiful hat she has!",
-      "explanation": "Câu đúng: \"What a beautiful hat she has!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"she has!\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “What a beautiful hat she” đứng đầu, tiếp theo là động từ “has”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “What a beautiful hat she has!”."
     },
     {
       "id": 137,
       "question": "prevent/ a cold?/ How can/ help/ you/",
       "options": [],
       "answer": "How can you help prevent a cold?",
-      "explanation": "Câu đúng: \"How can you help prevent a cold?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"prevent\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “can”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How can you help prevent a cold?”."
     },
     {
       "id": 138,
       "question": "She/ comedies at/ often/ watches/ weekends./",
       "options": [],
       "answer": "She often watches comedies at weekends.",
-      "explanation": "Câu đúng: \"She often watches comedies at weekends.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"often/sometimes\"."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, trạng từ tần suất “often” đứng trước động từ “watches”, cuối cùng là phần bổ sung “comedies at weekends”. Câu hoàn chỉnh: “She often watches comedies at weekends.”."
     },
     {
       "id": 139,
       "question": "late/ are/ you usually/ Why/ for school?/",
       "options": [],
       "answer": "Why are you usually late for school?",
-      "explanation": "Câu đúng: \"Why are you usually late for school?\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Loại câu: Câu hỏi WHY (hỏi về lý do). | Lưu ý trật tự: \"late\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why are you usually late for school?”."
     },
     {
       "id": 140,
       "question": "help/ What else/ can/ you, Sir?/ I/",
       "options": [],
       "answer": "What else can I help you, Sir?",
-      "explanation": "Câu đúng: \"What else can I help you, Sir?\" → Cấu trúc: Modal + V (nguyên mẫu, không thêm -s/-ed). | Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì). | Lưu ý trật tự: \"help\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “can”, rồi mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “What else can I help you, Sir?”."
     },
     {
       "id": 141,
@@ -994,7 +994,7 @@
       "question": "mother’s/ Her/ hobby is/ eggshells./ carving/",
       "options": [],
       "answer": "Her mother’s hobby is carving eggshells.",
-      "explanation": "Câu đúng: \"Her mother’s hobby is carving eggshells.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"mother’s\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Her mother’s hobby” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “carving eggshells”. Câu hoàn chỉnh: “Her mother’s hobby is carving eggshells.”."
     },
     {
       "id": 143,
@@ -1008,28 +1008,28 @@
       "question": "right now./ phone/ Jill isn’t/ on/ the/",
       "options": [],
       "answer": "Jill isn’t on the phone right now.",
-      "explanation": "Câu đúng: \"Jill isn’t on the phone right now.\" → Thì: Hiện tại tiếp diễn (am/is/are + V-ing). Dấu hiệu: \"now/at the moment\". | Lưu ý trật tự: \"right now.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Jill” đứng đầu, tiếp theo là “isn’t”, cuối cùng là phần còn lại “on the phone right now”. Câu hoàn chỉnh: “Jill isn’t on the phone right now.”."
     },
     {
       "id": 145,
       "question": "Her dream/ to/ a teacher./ is/ become/",
       "options": [],
       "answer": "Her dream is to become a teacher.",
-      "explanation": "Câu đúng: \"Her dream is to become a teacher.\""
+      "explanation": "Câu kể: chủ ngữ “Her dream” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “to become a teacher”. Câu hoàn chỉnh: “Her dream is to become a teacher.”."
     },
     {
       "id": 146,
       "question": "usually/ Tom/ at night./ milk/ drinks/",
       "options": [],
       "answer": "Tom usually drinks milk at night.",
-      "explanation": "Câu đúng: \"Tom usually drinks milk at night.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"usually\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Tom” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “drinks”, cuối cùng là phần bổ sung “milk at night”. Câu hoàn chỉnh: “Tom usually drinks milk at night.”."
     },
     {
       "id": 147,
       "question": "Mary/ on Sunday./ school/ still/ goes to/",
       "options": [],
       "answer": "Mary still goes to school on Sunday.",
-      "explanation": "Câu đúng: \"Mary still goes to school on Sunday.\""
+      "explanation": "Câu kể: chủ ngữ “Mary” đứng đầu, trạng từ tần suất “still” đứng trước động từ “goes”, cuối cùng là phần bổ sung “to school on Sunday”. Câu hoàn chỉnh: “Mary still goes to school on Sunday.”."
     },
     {
       "id": 148,
@@ -1064,7 +1064,7 @@
       "question": "at weekend./ usually/ He/ fishing/ goes/",
       "options": [],
       "answer": "He usually goes fishing at weekend.",
-      "explanation": "Câu đúng: \"He usually goes fishing at weekend.\" → Thì: Hiện tại đơn (S + always/usually/often + V). Dấu hiệu: tần suất \"always/usually/often\". | Lưu ý trật tự: \"at weekend.\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “goes”, cuối cùng là phần bổ sung “fishing at weekend”. Câu hoàn chỉnh: “He usually goes fishing at weekend.”."
     },
     {
       "id": 153,
@@ -1078,7 +1078,7 @@
       "question": "Disneyland/ is popular/ children./ with/ young/",
       "options": [],
       "answer": "Disneyland is popular with young children.",
-      "explanation": "Câu đúng: \"Disneyland is popular with young children.\""
+      "explanation": "Câu kể: chủ ngữ “Disneyland” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “popular with young children”. Câu hoàn chỉnh: “Disneyland is popular with young children.”."
     },
     {
       "id": 155,
@@ -1106,7 +1106,7 @@
       "question": "What do/ ashamed/ of?/ you/ feel/",
       "options": [],
       "answer": "What do you feel ashamed of?",
-      "explanation": "Câu đúng: \"What do you feel ashamed of?\" → Loại câu: Câu hỏi WHAT (hỏi về vật/điều gì)."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you feel ashamed of”. Câu hoàn chỉnh: “What do you feel ashamed of?”."
     },
     {
       "id": 159,
@@ -1155,14 +1155,14 @@
       "question": "cost/ dollars./ Six bananas/ me/ six/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu kể: chủ ngữ “Six” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
+      "explanation": "Câu kể: chủ ngữ “Six bananas” đứng đầu, tiếp theo là động từ “cost”, cuối cùng là phần bổ sung “me six dollars”. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 166,
       "question": "Look/ at/ the girl/ there./ over/",
       "options": [],
       "answer": "Look at the girl over there.",
-      "explanation": "Câu đúng: \"Look at the girl over there.\""
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Look” đứng ngay đầu câu, theo sau là “at the girl over there”. Câu hoàn chỉnh: “Look at the girl over there.”."
     },
     {
       "id": 167,
@@ -1183,7 +1183,7 @@
       "question": "at the/ yesterday?/ Were you/ festival/ school/",
       "options": [],
       "answer": "Were you at the school festival yesterday?",
-      "explanation": "Câu đúng: \"Were you at the school festival yesterday?\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"yesterday\". | Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"at the\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Were” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Were you at the school festival yesterday?”."
     },
     {
       "id": 170,
@@ -1239,14 +1239,14 @@
       "question": "getting/ technology./ easier/ thanks to/ Life is/",
       "options": [],
       "answer": "Life is getting easier thanks to technology.",
-      "explanation": "Câu đúng: \"Life is getting easier thanks to technology.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"getting\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Life” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “getting easier thanks to technology”. Câu hoàn chỉnh: “Life is getting easier thanks to technology.”."
     },
     {
       "id": 178,
       "question": "it is!/ a/ What/ doll/ lovely/",
       "options": [],
       "answer": "What a lovely doll it is!",
-      "explanation": "Câu đúng: \"What a lovely doll it is!\" → Cấu trúc: \"What + a/an + adj + N!\" (câu cảm thán). | Loại câu: Câu cảm thán. | Lưu ý trật tự: \"it is!\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What a lovely doll it is!”."
     },
     {
       "id": 179,
@@ -1281,7 +1281,7 @@
       "question": "fixing/ chair./ father is/ My/ the/",
       "options": [],
       "answer": "My father is fixing the chair.",
-      "explanation": "Câu đúng: \"My father is fixing the chair.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"fixing\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “fixing the chair”. Câu hoàn chỉnh: “My father is fixing the chair.”."
     },
     {
       "id": 184,
@@ -1302,21 +1302,21 @@
       "question": "Six bananas/ dollars./ cost/ me/ six/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu đúng: \"Six bananas cost me six dollars.\""
+      "explanation": "Câu kể: chủ ngữ “Six bananas” đứng đầu, tiếp theo là động từ “cost”, cuối cùng là phần bổ sung “me six dollars”. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 187,
       "question": "Are/ rulers/ yours?/ these pens/ and/",
       "options": [],
       "answer": "Are these pens and rulers yours?",
-      "explanation": "Câu đúng: \"Are these pens and rulers yours?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “these pens”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are these pens and rulers yours?”."
     },
     {
       "id": 188,
       "question": "think/ Do you/ we/ need/ our umbrellas?/",
       "options": [],
       "answer": "Do you think we need our umbrellas?",
-      "explanation": "Câu đúng: \"Do you think we need our umbrellas?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu). | Lưu ý trật tự: \"think\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you think we need our umbrellas?”."
     },
     {
       "id": 189,
@@ -1337,14 +1337,14 @@
       "question": "to class/ Why didn’t/ yesterday?/ you come/",
       "options": [],
       "answer": "Why didn’t you come to class yesterday?",
-      "explanation": "Câu đúng: \"Why didn’t you come to class yesterday?\" → Thì: Quá khứ đơn (V-ed / V bất quy tắc). Dấu hiệu: \"yesterday\". | Loại câu: Câu hỏi WHY (hỏi về lý do). | Lưu ý trật tự: \"to class\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “didn’t”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why didn’t you come to class yesterday?”."
     },
     {
       "id": 192,
       "question": "Are/ there/ any/ on the tree?/ birds/",
       "options": [],
       "answer": "Are there any birds on the tree?",
-      "explanation": "Câu đúng: \"Are there any birds on the tree?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any birds on the tree?”."
     },
     {
       "id": 193,
@@ -1358,35 +1358,35 @@
       "question": "easier/ thanks to/ technology./ getting/ Life is/",
       "options": [],
       "answer": "Life is getting easier thanks to technology.",
-      "explanation": "Câu đúng: \"Life is getting easier thanks to technology.\" → Cấu trúc: \"am/is/are + V-ing\" = đang làm gì. | Lưu ý trật tự: \"easier\" không phải từ đứng đầu câu."
+      "explanation": "Câu kể: chủ ngữ “Life” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “getting easier thanks to technology”. Câu hoàn chỉnh: “Life is getting easier thanks to technology.”."
     },
     {
       "id": 195,
       "question": "does/ his cows/ How much/ produce?/ milk/",
       "options": [],
       "answer": "How much milk does his cows produce?",
-      "explanation": "Câu đúng: \"How much milk does his cows produce?\" → Cấu trúc: \"How + adj/adv + ...?\" (Hỏi mức độ, cách thức). | Loại câu: Câu hỏi HOW (hỏi về cách thức/mức độ). | Lưu ý trật tự: \"does\" không phải từ đứng đầu câu."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “his cows” và phần còn lại. Câu hoàn chỉnh: “How much milk does his cows produce?”."
     },
     {
       "id": 196,
       "question": "Let’s make/ grounds/ more/ attractive./ our school/",
       "options": [],
       "answer": "Let’s make our school grounds more attractive.",
-      "explanation": "Câu đúng: \"Let’s make our school grounds more attractive.\" → Loại câu: Câu mệnh lệnh / câu khuyên."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “make”, rồi mới đến phần còn lại “our school grounds more attractive”. Câu hoàn chỉnh: “Let’s make our school grounds more attractive.”."
     },
     {
       "id": 197,
       "question": "Are/ there/ on the tree?/ birds/ any/",
       "options": [],
       "answer": "Are there any birds on the tree?",
-      "explanation": "Câu đúng: \"Are there any birds on the tree?\" → Loại câu: Câu hỏi Yes/No (trợ động từ đứng đầu)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any birds on the tree?”."
     },
     {
       "id": 198,
       "question": "Look/ there./ at/ the girl/ over/",
       "options": [],
       "answer": "Look at the girl over there.",
-      "explanation": "Câu đúng: \"Look at the girl over there.\""
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Look” đứng ngay đầu câu, theo sau là “at the girl over there”. Câu hoàn chỉnh: “Look at the girl over there.”."
     },
     {
       "id": 199,
@@ -1400,7 +1400,7 @@
       "question": "My/ Janet/ is a singer./ sister/ younger/",
       "options": [],
       "answer": "My younger sister Janet is a singer.",
-      "explanation": "Câu đúng: \"My younger sister Janet is a singer.\""
+      "explanation": "Câu kể: chủ ngữ “My younger sister Janet” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a singer”. Câu hoàn chỉnh: “My younger sister Janet is a singer.”."
     }
   ],
   "part_B": [],

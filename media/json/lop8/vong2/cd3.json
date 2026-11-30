@@ -99,7 +99,7 @@
       "question": "What about / out / going / some coffee now?/ for /",
       "options": [],
       "answer": "What about going out for some coffee now?",
-      "explanation": "Đáp án “What about going out for some coffee now?” phản hồi phù hợp với lời đề nghị hoặc gợi ý trong câu hỏi. Nó thể hiện sự đồng tình hoặc đưa ra phản hồi tự nhiên cho hoạt động được đề xuất."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What about going out for some coffee now?”."
     },
     {
       "id": 13,
@@ -127,7 +127,7 @@
       "question": "wandering / We spent/ the street./ around / much time /",
       "options": [],
       "answer": "We spent much time wandering around the street.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We spent much time wandering around the street.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “spent”, cuối cùng là phần bổ sung “much time wandering around the street”. Câu hoàn chỉnh: “We spent much time wandering around the street.”."
     },
     {
       "id": 17,
@@ -176,7 +176,7 @@
       "question": "to hospital./ the injured man/ so as to take/ for an ambulance/ Trang phoned/",
       "options": [],
       "answer": "Trang phoned for an ambulance so as to take the injured man to hospital.",
-      "explanation": "Đáp án “Trang phoned for an ambulance so as to take the injured man to hospital” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể gồm hai vế nối bằng “so”: vế đầu “Trang phoned for an ambulance”, vế sau “as to take the injured man to hospital”. Câu hoàn chỉnh: “Trang phoned for an ambulance so as to take the injured man to hospital.”."
     },
     {
       "id": 24,
@@ -197,14 +197,14 @@
       "question": "more than/ Mount Rushmore/ is big enough/ to be seen/ 100 kilometers away./",
       "options": [],
       "answer": "Mount Rushmore is big enough to be seen more than 100 kilometers away.",
-      "explanation": "Đáp án “Mount Rushmore is big enough to be seen more than 100 kilometers away” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Mount Rushmore” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “big enough to be seen more than 100 kilometers away”. Câu hoàn chỉnh: “Mount Rushmore is big enough to be seen more than 100 kilometers away.”."
     },
     {
       "id": 27,
       "question": "happened yesterday./ It won’t/ what/ I’m sorry about/ happen again./",
       "options": [],
       "answer": "I’m sorry about what happened yesterday. It won’t happen again.",
-      "explanation": "It won’t happen again. Đáp án “I’m sorry about what happened yesterday. It won’t happen again” phù hợp với tình huống xin lỗi/thu hút sự chú ý. Câu đáp này thể hiện thái độ lịch sự và đúng mục đích giao tiếp."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I’m sorry about what happened yesterday” đứng trước; câu sau: chủ ngữ “It” đứng đầu, tiếp theo là “won’t”, cuối cùng là phần còn lại “happen again”. Câu hoàn chỉnh: “I’m sorry about what happened yesterday. It won’t happen again.”."
     },
     {
       "id": 28,
@@ -218,7 +218,7 @@
       "question": "when I came/ Mr. James/ a picture/ to meet him./ was painting/",
       "options": [],
       "answer": "Mr. James was painting a picture when I came to meet him.",
-      "explanation": "Câu kể: chủ ngữ “Mr. James” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “painting a picture when I came to meet him”. Câu hoàn chỉnh: “Mr. James was painting a picture when I came to meet him.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “James” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “painting a picture when I came to meet him”. Câu hoàn chỉnh: “Mr. James was painting a picture when I came to meet him.”."
     },
     {
       "id": 30,
@@ -288,7 +288,7 @@
       "question": "can’t play in/ because it’s raining./ Today the boys/ and the girls/ the schoolyard/",
       "options": [],
       "answer": "Today the boys and the girls can’t play in the schoolyard because it’s raining.",
-      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “Today the boys and the girls can’t play in the schoolyard”, vế sau “it’s raining”. Câu hoàn chỉnh: “Today the boys and the girls can’t play in the schoolyard because it’s raining.”."
+      "explanation": "Câu kể: chủ ngữ “Today the boys and the girls” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “’t play in the schoolyard because it’s raining”. Câu hoàn chỉnh: “Today the boys and the girls can’t play in the schoolyard because it’s raining.”."
     },
     {
       "id": 40,
@@ -323,7 +323,7 @@
       "question": "asked me/ thought of/ My parents/ the new house./ what I/",
       "options": [],
       "answer": "My parents asked me what I thought of the new house.",
-      "explanation": "Câu kể: chủ ngữ “My parents” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
+      "explanation": "Câu kể: chủ ngữ “My parents asked me what I” đứng đầu, tiếp theo là động từ “thought”, cuối cùng là phần bổ sung “of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
     },
     {
       "id": 45,
@@ -365,7 +365,7 @@
       "question": "food for everyone/ The problem of/ and worse./ is getting worse/ in the world/",
       "options": [],
       "answer": "The problem of food for everyone in the world is getting worse and worse.",
-      "explanation": "Đáp án “The problem of food for everyone in the world is getting worse and worse” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “The problem of food for everyone in the world” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “getting worse and worse”. Câu hoàn chỉnh: “The problem of food for everyone in the world is getting worse and worse.”."
     },
     {
       "id": 51,
@@ -386,7 +386,7 @@
       "question": "men share housework/ and the/ with women?/ How much do/ care of children/",
       "options": [],
       "answer": "How much do men share housework and the care of children with women?",
-      "explanation": "Đáp án “How much do men share housework and the care of children with women?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “men” và phần còn lại. Câu hoàn chỉnh: “How much do men share housework and the care of children with women?”."
     },
     {
       "id": 54,
@@ -400,14 +400,14 @@
       "question": "Revere Hotel/ Atlantic Hotel./ Facilities in/ than those in/ are better/",
       "options": [],
       "answer": "Facilities in Revere Hotel are better than those in Atlantic Hotel.",
-      "explanation": "Đáp án “Facilities in Revere Hotel are better than those in Atlantic Hotel” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Facilities in Revere Hotel” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “better than those in Atlantic Hotel”. Câu hoàn chỉnh: “Facilities in Revere Hotel are better than those in Atlantic Hotel.”."
     },
     {
       "id": 56,
       "question": "and students/ All the teachers/ in the English language festival./ were in beautiful school uniforms/",
       "options": [],
       "answer": "All the teachers and students were in beautiful school uniforms in the English language festival.",
-      "explanation": "Câu kể: chủ ngữ “All the” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “All the teachers and students were in beautiful school uniforms in the English language festival.”."
+      "explanation": "Câu kể: chủ ngữ “All the teachers and students” đứng đầu (chủ ngữ số nhiều nên dùng “were”), tiếp theo là “were”, cuối cùng là phần còn lại “in beautiful school uniforms in the English language festival”. Câu hoàn chỉnh: “All the teachers and students were in beautiful school uniforms in the English language festival.”."
     },
     {
       "id": 57,
@@ -428,14 +428,14 @@
       "question": "around Ba Be Lake./ was about wildlife/ The natural program/ last night/ shown on TV/",
       "options": [],
       "answer": "The natural program shown on TV last night was about wildlife around Ba Be Lake.",
-      "explanation": "Đáp án “The natural program shown on TV last night was about wildlife around Ba Be Lake” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “The natural program shown on TV last night” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “about wildlife around Ba Be Lake”. Câu hoàn chỉnh: “The natural program shown on TV last night was about wildlife around Ba Be Lake.”."
     },
     {
       "id": 60,
       "question": "time you knew/ for your parents./ how to care/ now high/ It is/",
       "options": [],
       "answer": "It is now high time you knew how to care for your parents.",
-      "explanation": "Đáp án “It is now high time you knew how to care for your parents” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “now high time you knew how to care for your parents”. Câu hoàn chỉnh: “It is now high time you knew how to care for your parents.”."
     },
     {
       "id": 61,
@@ -498,7 +498,7 @@
       "question": "buy a motorcycle./ I’m going to/ I’m tired of/ riding on/ overcrowded buses./",
       "options": [],
       "answer": "I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “going to buy a motorcycle. I’m tired of riding on overcrowded buses”. Câu hoàn chỉnh: “I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I’m going to buy a motorcycle” đứng trước; câu sau: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “tired of riding on overcrowded buses”. Câu hoàn chỉnh: “I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.”."
     },
     {
       "id": 70,
@@ -526,7 +526,7 @@
       "question": "the windows/ Open/ wide so/ more light./ as to let in/",
       "options": [],
       "answer": "Open the windows wide so as to let in more light.",
-      "explanation": "Đáp án “Open the windows wide so as to let in more light” đúng vì theo sau cấu trúc này phải dùng đúng dạng động từ. Đây là điểm ngữ pháp nâng cao cần nhận diện theo cụm cố định."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Open” đứng ngay đầu câu, theo sau là “the windows wide so as to let in more light”. Câu hoàn chỉnh: “Open the windows wide so as to let in more light.”."
     },
     {
       "id": 74,
@@ -547,7 +547,7 @@
       "question": "what I/ asked me/ the new house./ thought of/ My parents/",
       "options": [],
       "answer": "My parents asked me what I thought of the new house.",
-      "explanation": "Câu kể: chủ ngữ “My parents” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
+      "explanation": "Câu kể: chủ ngữ “My parents asked me what I” đứng đầu, tiếp theo là động từ “thought”, cuối cùng là phần bổ sung “of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
     },
     {
       "id": 77,
@@ -568,7 +568,7 @@
       "question": "to lift that / case./ impossible / It is / for me /",
       "options": [],
       "answer": "It is impossible for me to lift that case.",
-      "explanation": "Đáp án “It is impossible for me to lift that case” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “impossible for me to lift that case”. Câu hoàn chỉnh: “It is impossible for me to lift that case.”."
     },
     {
       "id": 80,
@@ -582,7 +582,7 @@
       "question": "often reads / a week./ three or more / Melogy / books /",
       "options": [],
       "answer": "Melogy often reads three or more books a week.",
-      "explanation": "Đáp án “Melogy often reads three or more books a week” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Melogy” đứng đầu, trạng từ tần suất “often” đứng trước động từ “reads”, cuối cùng là phần bổ sung “three or more books a week”. Câu hoàn chỉnh: “Melogy often reads three or more books a week.”."
     },
     {
       "id": 82,
@@ -603,7 +603,7 @@
       "question": "come to / Jim has / decided to / for his holiday./ Ann’s place /",
       "options": [],
       "answer": "Jim has decided to come to Ann’s place for his holiday.",
-      "explanation": "Đáp án “Jim has decided to come to Ann’s place for his holiday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “Jim” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “decided to come to Ann’s place for his holiday”. Câu hoàn chỉnh: “Jim has decided to come to Ann’s place for his holiday.”."
     },
     {
       "id": 85,
@@ -624,14 +624,14 @@
       "question": "Revere Hotel/ Atlantic Hotel./ than those in/ are better/ Facilities in/",
       "options": [],
       "answer": "Facilities in Revere Hotel are better than those in Atlantic Hotel.",
-      "explanation": "Đáp án “Facilities in Revere Hotel are better than those in Atlantic Hotel” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Facilities in Revere Hotel” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “better than those in Atlantic Hotel”. Câu hoàn chỉnh: “Facilities in Revere Hotel are better than those in Atlantic Hotel.”."
     },
     {
       "id": 88,
       "question": "from/ My mum made/ this sweater/ wool thread./ for me/",
       "options": [],
       "answer": "My mum made this sweater for me from wool thread.",
-      "explanation": "Đáp án “My mum made this sweater for me from wool thread” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “My mum” đứng đầu, tiếp theo là động từ “made”, cuối cùng là phần bổ sung “this sweater for me from wool thread”. Câu hoàn chỉnh: “My mum made this sweater for me from wool thread.”."
     },
     {
       "id": 89,
@@ -645,7 +645,7 @@
       "question": "going to/ Are you/ with Tom/ San Francisco/ tomorrow morning?/",
       "options": [],
       "answer": "Are you going to San Francisco with Tom tomorrow morning?",
-      "explanation": "Đáp án “Are you going to San Francisco with Tom tomorrow morning?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you going to San Francisco with Tom tomorrow morning?”."
     },
     {
       "id": 91,
@@ -694,21 +694,21 @@
       "question": "in Britain / 106,000 books / every year./ published / There are /",
       "options": [],
       "answer": "There are 106,000 books published in Britain every year.",
-      "explanation": "Đáp án “There are 106,000 books published in Britain every year” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “106,000 books published in Britain every year” mà câu nói tới. Câu hoàn chỉnh: “There are 106,000 books published in Britain every year.”."
     },
     {
       "id": 98,
       "question": "2 hours/ It takes me/ Qui Nhon to Hanoi / yesterday./ to fly from /",
       "options": [],
       "answer": "It takes me 2 hours to fly from Qui Nhon to Hanoi yesterday.",
-      "explanation": "Đáp án “It takes me 2 hours to fly from Qui Nhon to Hanoi yesterday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là động từ “takes”, cuối cùng là phần bổ sung “me 2 hours to fly from Qui Nhon to Hanoi yesterday”. Câu hoàn chỉnh: “It takes me 2 hours to fly from Qui Nhon to Hanoi yesterday.”."
     },
     {
       "id": 99,
       "question": "for their animals/ and use the dung/ their fields./ Farmers grow food/ for fertilizing/",
       "options": [],
       "answer": "Farmers grow food for their animals and use the dung for fertilizing their fields.",
-      "explanation": "Đáp án “Farmers grow food for their animals and use the dung for fertilizing their fields” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “Farmers” đứng đầu, tiếp theo là động từ “grow”, cuối cùng là phần bổ sung “food for their animals and use the dung for fertilizing their fields”. Câu hoàn chỉnh: “Farmers grow food for their animals and use the dung for fertilizing their fields.”."
     },
     {
       "id": 100,
@@ -729,7 +729,7 @@
       "question": "How much do/ men share housework/ care of children/ with women?/ and the/",
       "options": [],
       "answer": "How much do men share housework and the care of children with women?",
-      "explanation": "Đáp án “How much do men share housework and the care of children with women?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “men” và phần còn lại. Câu hoàn chỉnh: “How much do men share housework and the care of children with women?”."
     },
     {
       "id": 103,
@@ -743,7 +743,7 @@
       "question": "This lifestyle kept / healthy and / us / in / shape./",
       "options": [],
       "answer": "This lifestyle kept us healthy and in shape.",
-      "explanation": "Câu kể: chủ ngữ “This lifestyle” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “This lifestyle kept us healthy and in shape.”."
+      "explanation": "Câu kể: chủ ngữ “This lifestyle” đứng đầu, tiếp theo là động từ “kept”, cuối cùng là phần bổ sung “us healthy and in shape”. Câu hoàn chỉnh: “This lifestyle kept us healthy and in shape.”."
     },
     {
       "id": 105,
@@ -771,7 +771,7 @@
       "question": "2 billion people / More than / blindness./ have / a vision impairment or /",
       "options": [],
       "answer": "More than 2 billion people have a vision impairment or blindness.",
-      "explanation": "Đáp án “More than 2 billion people have a vision impairment or blindness” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “More than 2 billion people” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “a vision impairment or blindness”. Câu hoàn chỉnh: “More than 2 billion people have a vision impairment or blindness.”."
     },
     {
       "id": 109,
@@ -799,21 +799,21 @@
       "question": "for needed information./ many hours/ to surf the Net/ It took/ Jane/",
       "options": [],
       "answer": "It took Jane many hours to surf the Net for needed information.",
-      "explanation": "Đáp án “It took Jane many hours to surf the Net for needed information” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là động từ “took”, cuối cùng là phần bổ sung “Jane many hours to surf the Net for needed information”. Câu hoàn chỉnh: “It took Jane many hours to surf the Net for needed information.”."
     },
     {
       "id": 113,
       "question": "She was very/ her husband/ came back home/ worried when/ late yesterday./",
       "options": [],
       "answer": "She was very worried when her husband came back home late yesterday.",
-      "explanation": "Đáp án “She was very worried when her husband came back home late yesterday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “very worried when her husband came back home late yesterday”. Câu hoàn chỉnh: “She was very worried when her husband came back home late yesterday.”."
     },
     {
       "id": 114,
       "question": "and use the dung/ for their animals/ Farmers grow food/ their fields./ for fertilizing/",
       "options": [],
       "answer": "Farmers grow food for their animals and use the dung for fertilizing their fields.",
-      "explanation": "Đáp án “Farmers grow food for their animals and use the dung for fertilizing their fields” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “Farmers” đứng đầu, tiếp theo là động từ “grow”, cuối cùng là phần bổ sung “food for their animals and use the dung for fertilizing their fields”. Câu hoàn chỉnh: “Farmers grow food for their animals and use the dung for fertilizing their fields.”."
     },
     {
       "id": 115,
@@ -834,7 +834,7 @@
       "question": "be used up./ natural resources/ will never/ still believe that/ Many people/",
       "options": [],
       "answer": "Many people still believe that natural resources will never be used up.",
-      "explanation": "Đáp án “Many people still believe that natural resources will never be used up” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “Many”…, động từ chính của câu là “will”, sau đó mới đến phần còn lại “never be used up”. Câu hoàn chỉnh: “Many people still believe that natural resources will never be used up.”."
     },
     {
       "id": 118,
@@ -848,14 +848,14 @@
       "question": "Better/ health care/ have led to/ and agriculture/ rapid population growth./",
       "options": [],
       "answer": "Better health care and agriculture have led to rapid population growth.",
-      "explanation": "Câu kể: chủ ngữ “Better health care and agriculture” đứng đầu, tiếp theo là động từ “have”, cuối cùng là phần bổ sung “led to rapid population growth”. Câu hoàn chỉnh: “Better health care and agriculture have led to rapid population growth.”."
+      "explanation": "Câu kể: chủ ngữ “Better health care and agriculture” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “led to rapid population growth”. Câu hoàn chỉnh: “Better health care and agriculture have led to rapid population growth.”."
     },
     {
       "id": 120,
       "question": "last Monday./ I will/ never forget/ to me/ what happened/",
       "options": [],
       "answer": "I will never forget what happened to me last Monday.",
-      "explanation": "Đáp án “I will never forget what happened to me last Monday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “never forget what happened to me last Monday”. Câu hoàn chỉnh: “I will never forget what happened to me last Monday.”."
     },
     {
       "id": 121,
@@ -890,14 +890,14 @@
       "question": "don’t / much/ so / Please / make / noise./",
       "options": [],
       "answer": "Please don’t make so much noise.",
-      "explanation": "Đáp án “Please don’t make so much noise” đúng vì theo sau cấu trúc này phải dùng đúng dạng động từ. Đây là điểm ngữ pháp nâng cao cần nhận diện theo cụm cố định."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “don’t make so much noise”. Câu hoàn chỉnh: “Please don’t make so much noise.”."
     },
     {
       "id": 126,
       "question": "is quieter and/ more peaceful than/ the city life./ Life in/ the countryside/",
       "options": [],
       "answer": "Life in the countryside is quieter and more peaceful than the city life.",
-      "explanation": "Đáp án “Life in the countryside is quieter and more peaceful than the city life” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Life in the countryside” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “quieter and more peaceful than the city life”. Câu hoàn chỉnh: “Life in the countryside is quieter and more peaceful than the city life.”."
     },
     {
       "id": 127,
@@ -932,7 +932,7 @@
       "question": "to buy more./ used to / Music and / encourage shoppers / lighting are /",
       "options": [],
       "answer": "Music and lighting are used to encourage shoppers to buy more.",
-      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “Music”…, động từ chính là “buy”, sau đó mới đến phần bổ sung “more”. Câu hoàn chỉnh: “Music and lighting are used to encourage shoppers to buy more.”."
+      "explanation": "Câu kể: chủ ngữ “Music and lighting” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “used to encourage shoppers to buy more”. Câu hoàn chỉnh: “Music and lighting are used to encourage shoppers to buy more.”."
     },
     {
       "id": 132,
@@ -946,7 +946,7 @@
       "question": "save forests./ People are/ gas for cooking/ so as to/ advised to use/",
       "options": [],
       "answer": "People are advised to use gas for cooking so as to save forests.",
-      "explanation": "Đáp án “People are advised to use gas for cooking so as to save forests” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “People” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “advised to use gas for cooking so as to save forests”. Câu hoàn chỉnh: “People are advised to use gas for cooking so as to save forests.”."
     },
     {
       "id": 134,
@@ -967,21 +967,21 @@
       "question": "for / My father / suggested / a walk./ going out/",
       "options": [],
       "answer": "My father suggested going out for a walk.",
-      "explanation": "Đáp án “My father suggested going out for a walk” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “My father suggested going out for a” đứng đầu, tiếp theo là động từ “walk”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “My father suggested going out for a walk.”."
     },
     {
       "id": 137,
       "question": "yesterday./ I forgot/ to send/ to Mai/ a birthday card/",
       "options": [],
       "answer": "I forgot to send a birthday card to Mai yesterday.",
-      "explanation": "Đáp án “I forgot to send a birthday card to Mai yesterday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “I forgot to” đứng đầu, tiếp theo là động từ “send”, cuối cùng là phần bổ sung “a birthday card to Mai yesterday”. Câu hoàn chỉnh: “I forgot to send a birthday card to Mai yesterday.”."
     },
     {
       "id": 138,
       "question": "or by bus?/ you like/ to go/ by car/ Would/",
       "options": [],
       "answer": "Would you like to go by car or by bus?",
-      "explanation": "Đáp án “Would you like to go by car or by bus?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like to go by car or by bus?”."
     },
     {
       "id": 139,
@@ -995,7 +995,7 @@
       "question": "the countryside/ is quieter and/ Life in/ more peaceful than/ the city life./",
       "options": [],
       "answer": "Life in the countryside is quieter and more peaceful than the city life.",
-      "explanation": "Đáp án “Life in the countryside is quieter and more peaceful than the city life” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Life in the countryside” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “quieter and more peaceful than the city life”. Câu hoàn chỉnh: “Life in the countryside is quieter and more peaceful than the city life.”."
     },
     {
       "id": 141,
@@ -1009,21 +1009,21 @@
       "question": "suggested/ turning off/ Mrs. Hoa/ going out./ the lights before/",
       "options": [],
       "answer": "Mrs. Hoa suggested turning off the lights before going out.",
-      "explanation": "Câu kể gồm hai vế nối bằng “before”: vế đầu “Mrs. Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: câu kể gồm hai vế nối bằng “before”: vế đầu “Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
     },
     {
       "id": 143,
       "question": "I appreciate/ a difficult decision/ to make./ that it's/ for you/",
       "options": [],
       "answer": "I appreciate that it's a difficult decision for you to make.",
-      "explanation": "Đáp án “I appreciate that it's a difficult decision for you to make” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “I”…, động từ chính là “make”, sau đó mới đến phần bổ sung “”. Câu hoàn chỉnh: “I appreciate that it's a difficult decision for you to make.”."
     },
     {
       "id": 144,
       "question": "impossible / for me / to lift that / It is / case./",
       "options": [],
       "answer": "It is impossible for me to lift that case.",
-      "explanation": "Đáp án “It is impossible for me to lift that case” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “impossible for me to lift that case”. Câu hoàn chỉnh: “It is impossible for me to lift that case.”."
     },
     {
       "id": 145,
@@ -1037,7 +1037,7 @@
       "question": "from sunrise/ to sunset./ Everyday/ they get up early/ and work untiringly/",
       "options": [],
       "answer": "Everyday they get up early and work untiringly from sunrise to sunset.",
-      "explanation": "Đáp án “Everyday they get up early and work untiringly from sunrise to sunset” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “Everyday they” đứng đầu, tiếp theo là động từ “get”, cuối cùng là phần bổ sung “up early and work untiringly from sunrise to sunset”. Câu hoàn chỉnh: “Everyday they get up early and work untiringly from sunrise to sunset.”."
     },
     {
       "id": 147,
@@ -1065,7 +1065,7 @@
       "question": "more light./ wide so/ Open/ as to let in/ the windows/",
       "options": [],
       "answer": "Open the windows wide so as to let in more light.",
-      "explanation": "Đáp án “Open the windows wide so as to let in more light” đúng vì theo sau cấu trúc này phải dùng đúng dạng động từ. Đây là điểm ngữ pháp nâng cao cần nhận diện theo cụm cố định."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Open” đứng ngay đầu câu, theo sau là “the windows wide so as to let in more light”. Câu hoàn chỉnh: “Open the windows wide so as to let in more light.”."
     },
     {
       "id": 151,
@@ -1079,7 +1079,7 @@
       "question": "Mrs. Hoa/ going out./ turning off/ the lights before/ suggested/",
       "options": [],
       "answer": "Mrs. Hoa suggested turning off the lights before going out.",
-      "explanation": "Câu kể gồm hai vế nối bằng “before”: vế đầu “Mrs. Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: câu kể gồm hai vế nối bằng “before”: vế đầu “Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
     },
     {
       "id": 153,
@@ -1093,7 +1093,7 @@
       "question": "now high/ how to care/ for your parents./ time you knew/ It is/",
       "options": [],
       "answer": "It is now high time you knew how to care for your parents.",
-      "explanation": "Đáp án “It is now high time you knew how to care for your parents” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “now high time you knew how to care for your parents”. Câu hoàn chỉnh: “It is now high time you knew how to care for your parents.”."
     },
     {
       "id": 155,
@@ -1107,14 +1107,14 @@
       "question": "a terrible scare./ attack, but/ it gave him/ serious heart/ It wasn't a/",
       "options": [],
       "answer": "It wasn't a serious heart attack, but it gave him a terrible scare.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “It wasn't a serious heart attack” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “but” và phần còn lại. Câu hoàn chỉnh: “It wasn't a serious heart attack, but it gave him a terrible scare.”."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là “wasn't”, cuối cùng là phần còn lại “a serious heart attack, but it gave him a terrible scare”. Câu hoàn chỉnh: “It wasn't a serious heart attack, but it gave him a terrible scare.”."
     },
     {
       "id": 157,
       "question": "yesterday./ I forgot/ a birthday card/ to send/ to Mai/",
       "options": [],
       "answer": "I forgot to send a birthday card to Mai yesterday.",
-      "explanation": "Đáp án “I forgot to send a birthday card to Mai yesterday” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “I forgot to” đứng đầu, tiếp theo là động từ “send”, cuối cùng là phần bổ sung “a birthday card to Mai yesterday”. Câu hoàn chỉnh: “I forgot to send a birthday card to Mai yesterday.”."
     },
     {
       "id": 158,
@@ -1191,7 +1191,7 @@
       "question": "your holiday / When did / back from / you come / in Hong Kong?/",
       "options": [],
       "answer": "When did you come back from your holiday in Hong Kong?",
-      "explanation": "Đáp án “When did you come back from your holiday in Hong Kong?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “When did you come back from your holiday in Hong Kong?”."
     },
     {
       "id": 169,
@@ -1205,7 +1205,7 @@
       "question": "then went / last year and / I finished / school / to university./",
       "options": [],
       "answer": "I finished school last year and then went to university.",
-      "explanation": "Đáp án “I finished school last year and then went to university” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể gồm hai vế nối bằng “and then”: vế đầu “I finished school last year”, vế sau “went to university”. Câu hoàn chỉnh: “I finished school last year and then went to university.”."
     },
     {
       "id": 171,
@@ -1219,7 +1219,7 @@
       "question": "historical building./ to headmaster/ The woman talking/ about protecting/ will make a speech/",
       "options": [],
       "answer": "The woman talking to headmaster will make a speech about protecting historical building.",
-      "explanation": "Đáp án “The woman talking to headmaster will make a speech about protecting historical building” đúng vì theo sau cấu trúc này phải dùng đúng dạng động từ. Đây là điểm ngữ pháp nâng cao cần nhận diện theo cụm cố định."
+      "explanation": "Câu kể: chủ ngữ “The woman talking to headmaster” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “make a speech about protecting historical building”. Câu hoàn chỉnh: “The woman talking to headmaster will make a speech about protecting historical building.”."
     },
     {
       "id": 173,
@@ -1240,35 +1240,35 @@
       "question": "some gardening/ I did/ The last time/ ago./ was three months/",
       "options": [],
       "answer": "The last time I did some gardening was three months ago.",
-      "explanation": "Đáp án “The last time I did some gardening was three months ago” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “The last time I” đứng đầu, tiếp theo là “did”, cuối cùng là phần còn lại “some gardening was three months ago”. Câu hoàn chỉnh: “The last time I did some gardening was three months ago.”."
     },
     {
       "id": 176,
       "question": "a week./ books / Melogy / three or more / often reads /",
       "options": [],
       "answer": "Melogy often reads three or more books a week.",
-      "explanation": "Đáp án “Melogy often reads three or more books a week” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Melogy” đứng đầu, trạng từ tần suất “often” đứng trước động từ “reads”, cuối cùng là phần bổ sung “three or more books a week”. Câu hoàn chỉnh: “Melogy often reads three or more books a week.”."
     },
     {
       "id": 177,
       "question": "published / There are / 106,000 books / in Britain / every year./",
       "options": [],
       "answer": "There are 106,000 books published in Britain every year.",
-      "explanation": "Đáp án “There are 106,000 books published in Britain every year” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “106,000 books published in Britain every year” mà câu nói tới. Câu hoàn chỉnh: “There are 106,000 books published in Britain every year.”."
     },
     {
       "id": 178,
       "question": "the last time / was / you / saw a dentist?/ When /",
       "options": [],
       "answer": "When was the last time you saw a dentist?",
-      "explanation": "Đáp án “When was the last time you saw a dentist?” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “was”, rồi mới đến chủ ngữ “the last” và phần còn lại. Câu hoàn chỉnh: “When was the last time you saw a dentist?”."
     },
     {
       "id": 179,
       "question": "learning / make / for students?/ even more difficult / Will computers /",
       "options": [],
       "answer": "Will computers make learning even more difficult for students?",
-      "explanation": "Đáp án “Will computers make learning even more difficult for students?” đúng vì theo sau cấu trúc này phải dùng đúng dạng động từ. Đây là điểm ngữ pháp nâng cao cần nhận diện theo cụm cố định."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “computers”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will computers make learning even more difficult for students?”."
     },
     {
       "id": 180,
@@ -1282,14 +1282,14 @@
       "question": "Mr. Nam/ the next month./ he would/ go to Nha Trang/ said/",
       "options": [],
       "answer": "Mr. Nam said he would go to Nha Trang the next month.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Nam said he” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “go to Nha Trang the next month”. Câu hoàn chỉnh: “Mr. Nam said he would go to Nha Trang the next month.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Nam said he” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “go to Nha Trang the next month”. Câu hoàn chỉnh: “Mr. Nam said he would go to Nha Trang the next month.”."
     },
     {
       "id": 182,
       "question": "much sweet things/ for your teeth./ it’s not good/ You shouldn’t eat too/ because/",
       "options": [],
       "answer": "You shouldn’t eat too much sweet things because it’s not good for your teeth.",
-      "explanation": "Đáp án “You shouldn’t eat too much sweet things because it’s not good for your teeth” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “shouldn’t”), tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too much sweet things because it’s not good for your teeth”. Câu hoàn chỉnh: “You shouldn’t eat too much sweet things because it’s not good for your teeth.”."
     },
     {
       "id": 183,
@@ -1324,28 +1324,28 @@
       "question": "and helps/ Energy conservation/ reduces your/ fuel bills/ the environment./",
       "options": [],
       "answer": "Energy conservation reduces your fuel bills and helps the environment.",
-      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “Energy”…, động từ chính là “helps”, sau đó mới đến phần bổ sung “the environment”. Câu hoàn chỉnh: “Energy conservation reduces your fuel bills and helps the environment.”."
+      "explanation": "Câu kể: chủ ngữ “Energy conservation” đứng đầu, tiếp theo là động từ “reduces”, cuối cùng là phần bổ sung “your fuel bills and helps the environment”. Câu hoàn chỉnh: “Energy conservation reduces your fuel bills and helps the environment.”."
     },
     {
       "id": 188,
       "question": "Atlantic Hotel./ Revere Hotel/ than those in/ Facilities in/ are better/",
       "options": [],
       "answer": "Facilities in Revere Hotel are better than those in Atlantic Hotel.",
-      "explanation": "Đáp án “Facilities in Revere Hotel are better than those in Atlantic Hotel” hoàn thành đúng cấu trúc so sánh. Cần chọn dạng từ phù hợp sau “than” hoặc trong mẫu “as … as”."
+      "explanation": "Câu kể: chủ ngữ “Facilities in Revere Hotel” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “better than those in Atlantic Hotel”. Câu hoàn chỉnh: “Facilities in Revere Hotel are better than those in Atlantic Hotel.”."
     },
     {
       "id": 189,
       "question": "for their animals/ for fertilizing/ Farmers grow food/ their fields./ and use the dung/",
       "options": [],
       "answer": "Farmers grow food for their animals and use the dung for fertilizing their fields.",
-      "explanation": "Đáp án “Farmers grow food for their animals and use the dung for fertilizing their fields” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “Farmers” đứng đầu, tiếp theo là động từ “grow”, cuối cùng là phần bổ sung “food for their animals and use the dung for fertilizing their fields”. Câu hoàn chỉnh: “Farmers grow food for their animals and use the dung for fertilizing their fields.”."
     },
     {
       "id": 190,
       "question": "was pouring/ We flew over/ the volcano/ and saw lava/ out./",
       "options": [],
       "answer": "We flew over the volcano and saw lava was pouring out.",
-      "explanation": "Câu kể: chủ ngữ “We flew over the volcano and” đứng đầu, tiếp theo là động từ “saw”, cuối cùng là phần bổ sung “lava was pouring out”. Câu hoàn chỉnh: “We flew over the volcano and saw lava was pouring out.”."
+      "explanation": "Câu kể: chủ ngữ “We flew over the volcano and saw lava” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “pouring out”. Câu hoàn chỉnh: “We flew over the volcano and saw lava was pouring out.”."
     },
     {
       "id": 191,
@@ -1359,7 +1359,7 @@
       "question": "next week./ our factory/ The secretary/ will arrange/ for you to visit/",
       "options": [],
       "answer": "The secretary will arrange for you to visit our factory next week.",
-      "explanation": "Đáp án “The secretary will arrange for you to visit our factory next week” là dạng thì đúng; dấu hiệu thời gian trong câu cho biết hành động liên hệ với hiện tại hay chỉ xảy ra trong quá khứ."
+      "explanation": "Câu kể: chủ ngữ “The secretary” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “arrange for you to visit our factory next week”. Câu hoàn chỉnh: “The secretary will arrange for you to visit our factory next week.”."
     },
     {
       "id": 193,
@@ -1373,7 +1373,7 @@
       "question": "feel more/ comfortable./ you will/ Relax for/ some minutes and/",
       "options": [],
       "answer": "Relax for some minutes and you will feel more comfortable.",
-      "explanation": "Câu kể: chủ ngữ “Relax for some minutes and you will” đứng đầu, tiếp theo là động từ “feel”, cuối cùng là phần bổ sung “more comfortable”. Câu hoàn chỉnh: “Relax for some minutes and you will feel more comfortable.”."
+      "explanation": "Câu kể: chủ ngữ “Relax for some minutes and you” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “feel more comfortable”. Câu hoàn chỉnh: “Relax for some minutes and you will feel more comfortable.”."
     },
     {
       "id": 195,
@@ -1408,7 +1408,7 @@
       "question": "tickets from / Can you / office?/ get the / the college /",
       "options": [],
       "answer": "Can you get the tickets from the college office?",
-      "explanation": "Đáp án “Can you get the tickets from the college office?” trả lời đúng trọng tâm của câu hỏi trong tình huống giao tiếp này. Nội dung và cách diễn đạt phù hợp với thông tin mà người hỏi cần biết."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you get the tickets from the college office?”."
     },
     {
       "id": 200,

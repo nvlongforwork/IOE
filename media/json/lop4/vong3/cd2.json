@@ -1097,7 +1097,7 @@
       "question": "My sister / playing / is / the teddy bear. / with /",
       "options": [],
       "answer": "My sister is playing with the teddy bear.",
-      "explanation": "Hiện tại tiếp diễn: S + is + V-ing + with + tân ngữ."
+      "explanation": "Câu kể: chủ ngữ “My sister” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “playing with the teddy bear”. Câu hoàn chỉnh: “My sister is playing with the teddy bear.”."
     },
     {
       "id": 122,
@@ -1125,28 +1125,28 @@
       "question": "is an / There / schoolyard. / old tree / in my /",
       "options": [],
       "answer": "There is an old tree in my schoolyard.",
-      "explanation": "\"There is an old tree…\" – dùng \"an\" trước nguyên âm."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “is”, rồi mới đến danh từ “an old tree in my schoolyard” mà câu nói tới. Câu hoàn chỉnh: “There is an old tree in my schoolyard.”."
     },
     {
       "id": 126,
       "question": "on Sundays. / He / go / doesn't / to school /",
       "options": [],
       "answer": "He doesn't go to school on Sundays.",
-      "explanation": "Câu phủ định hiện tại đơn với chủ ngữ số ít: doesn't go."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “doesn't”, cuối cùng là phần còn lại “go to school on Sundays”. Câu hoàn chỉnh: “He doesn't go to school on Sundays.”."
     },
     {
       "id": 127,
       "question": "American. / she is / so / Grace comes from / USA /",
       "options": [],
       "answer": "Grace comes from USA so she is American.",
-      "explanation": "\"so\" = vì vậy: đến từ Mỹ nên là người Mỹ."
+      "explanation": "Câu kể gồm hai vế nối bằng “so”: vế đầu “Grace comes from USA”, vế sau “she is American”. Câu hoàn chỉnh: “Grace comes from USA so she is American.”."
     },
     {
       "id": 128,
       "question": "a jacket / when / cold. / it’s / I wear /",
       "options": [],
       "answer": "I wear a jacket when it’s cold.",
-      "explanation": "\"when + mệnh đề\" chỉ thời gian: khi trời lạnh."
+      "explanation": "Câu kể gồm hai vế nối bằng “when”: vế đầu “I wear a jacket”, vế sau “it’s cold”. Câu hoàn chỉnh: “I wear a jacket when it’s cold.”."
     },
     {
       "id": 129,
@@ -1160,14 +1160,14 @@
       "question": "friends in / my new / These / class 4B. / are /",
       "options": [],
       "answer": "These are my new friends in class 4B.",
-      "explanation": "\"These are + danh từ số nhiều + in + lớp.\""
+      "explanation": "Câu kể: chủ ngữ “These” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “my new friends in class 4B”. Câu hoàn chỉnh: “These are my new friends in class 4B.”."
     },
     {
       "id": 131,
       "question": "A small / in / fish / is swimming / a bowl. /",
       "options": [],
       "answer": "A small fish is swimming in a bowl.",
-      "explanation": "Hiện tại tiếp diễn: A small fish is swimming…"
+      "explanation": "Câu kể: chủ ngữ “A small fish” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “swimming in a bowl”. Câu hoàn chỉnh: “A small fish is swimming in a bowl.”."
     },
     {
       "id": 132,
@@ -1188,14 +1188,14 @@
       "question": "for dinner. / doesn't / My mother / eat / much /",
       "options": [],
       "answer": "My mother doesn't eat much for dinner.",
-      "explanation": "Câu phủ định: doesn't eat much (much + danh từ không đếm được)."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, tiếp theo là “doesn't”, cuối cùng là phần còn lại “eat much for dinner”. Câu hoàn chỉnh: “My mother doesn't eat much for dinner.”."
     },
     {
       "id": 135,
       "question": "cost? / chocolate / box of / How much / does a /",
       "options": [],
       "answer": "How much does a box of chocolate cost?",
-      "explanation": "\"How much does + S + cost?\" = … giá bao nhiêu?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “a box” và phần còn lại. Câu hoàn chỉnh: “How much does a box of chocolate cost?”."
     },
     {
       "id": 136,
@@ -1209,14 +1209,14 @@
       "question": "the date, / please. / Listen / and write /",
       "options": [],
       "answer": "Listen and write the date, please.",
-      "explanation": "Hai câu mệnh lệnh nối bằng \"and\" + please."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Listen” đứng ngay đầu câu, theo sau là “and write the date, please”. Câu hoàn chỉnh: “Listen and write the date, please.”."
     },
     {
       "id": 138,
       "question": "everyday. / English and / Maths / I study /",
       "options": [],
       "answer": "I study English and Maths everyday.",
-      "explanation": "S + V + tân ngữ + trạng ngữ tần suất."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “study”, cuối cùng là phần bổ sung “English and Maths everyday”. Câu hoàn chỉnh: “I study English and Maths everyday.”."
     },
     {
       "id": 139,
@@ -1237,7 +1237,7 @@
       "question": "is bigger. / but / my house / His house / is nice /",
       "options": [],
       "answer": "His house is nice but my house is bigger.",
-      "explanation": "So sánh hơn: bigger; \"but\" nối hai vế đối lập."
+      "explanation": "Câu kể: chủ ngữ “His house” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “nice but my house is bigger”. Câu hoàn chỉnh: “His house is nice but my house is bigger.”."
     },
     {
       "id": 142,
@@ -1265,35 +1265,35 @@
       "question": "swimming pool? / Why / in the / don’t / we swim /",
       "options": [],
       "answer": "Why don’t we swim in the swimming pool?",
-      "explanation": "\"Why don't we + V?\" = Sao chúng ta không…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don’t”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Why don’t we swim in the swimming pool?”."
     },
     {
       "id": 146,
       "question": "children / chess. / are / The / playing /",
       "options": [],
       "answer": "The children are playing chess.",
-      "explanation": "Hiện tại tiếp diễn số nhiều: The children are playing chess."
+      "explanation": "Câu kể: chủ ngữ “The children” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “playing chess”. Câu hoàn chỉnh: “The children are playing chess.”."
     },
     {
       "id": 147,
       "question": "at / to school / the weekend. / I do / not go /",
       "options": [],
       "answer": "I do not go to school at the weekend.",
-      "explanation": "Câu phủ định: I do not go to school at the weekend."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “not go to school at the weekend”. Câu hoàn chỉnh: “I do not go to school at the weekend.”."
     },
     {
       "id": 148,
       "question": "and / the bed. / is between / the desk / The ball /",
       "options": [],
       "answer": "The ball is between the desk and the bed.",
-      "explanation": "\"between A and B\" = ở giữa hai vật."
+      "explanation": "Câu kể: chủ ngữ “The ball” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “between the desk and the bed”. Câu hoàn chỉnh: “The ball is between the desk and the bed.”."
     },
     {
       "id": 149,
       "question": "times a / How many / badminton? / you play / week do /",
       "options": [],
       "answer": "How many times a week do you play badminton?",
-      "explanation": "\"How many times a week…?\" = Mấy lần một tuần…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many times a week do you play badminton?”."
     },
     {
       "id": 150,
@@ -1307,14 +1307,14 @@
       "question": "meet / the movie theatre. / in front / Let's / of /",
       "options": [],
       "answer": "Let's meet in front of the movie theatre.",
-      "explanation": "\"Let's meet in front of + nơi chốn.\""
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “meet”, rồi mới đến phần còn lại “in front of the movie theatre”. Câu hoàn chỉnh: “Let's meet in front of the movie theatre.”."
     },
     {
       "id": 152,
       "question": "bike. / sister cannot / ride a / What a / pity! My /",
       "options": [],
       "answer": "What a pity! My sister cannot ride a bike.",
-      "explanation": "\"What a pity!\" = Thật đáng tiếc! + câu với \"cannot\"."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What a pity!” đứng trước; câu sau: chủ ngữ “My sister cannot” đứng đầu, tiếp theo là động từ “ride”, cuối cùng là phần bổ sung “a bike”. Câu hoàn chỉnh: “What a pity! My sister cannot ride a bike.”."
     },
     {
       "id": 153,
@@ -1335,21 +1335,21 @@
       "question": "Can you / to the / the way / tell me / hospital? /",
       "options": [],
       "answer": "Can you tell me the way to the hospital?",
-      "explanation": "\"tell me the way to + nơi chốn\" = chỉ đường đến…"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you tell me the way to the hospital?”."
     },
     {
       "id": 156,
       "question": "difficult. / Vietnamese / think / is / I /",
       "options": [],
       "answer": "I think Vietnamese is difficult.",
-      "explanation": "\"I think + mệnh đề\" = Tôi nghĩ rằng…"
+      "explanation": "Câu kể: chủ ngữ “I think Vietnamese” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “difficult”. Câu hoàn chỉnh: “I think Vietnamese is difficult.”."
     },
     {
       "id": 157,
       "question": "chicken. / favorite / food / is / My /",
       "options": [],
       "answer": "My favorite food is chicken.",
-      "explanation": "\"My favorite food is + món ăn.\""
+      "explanation": "Câu kể: chủ ngữ “My favorite food” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “chicken”. Câu hoàn chỉnh: “My favorite food is chicken.”."
     },
     {
       "id": 158,
@@ -1370,7 +1370,7 @@
       "question": "at break / time. / sports and games / play / They often /",
       "options": [],
       "answer": "They often play sports and games at break time.",
-      "explanation": "Trạng từ \"often\" + hai tân ngữ nối bằng \"and\"."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, trạng từ tần suất “often” đứng trước động từ “play”, cuối cùng là phần bổ sung “sports and games at break time”. Câu hoàn chỉnh: “They often play sports and games at break time.”."
     },
     {
       "id": 161,
@@ -1391,14 +1391,14 @@
       "question": "You can / buy a / his shop. / birthday cake / at /",
       "options": [],
       "answer": "You can buy a birthday cake at his shop.",
-      "explanation": "\"You can buy + tân ngữ + at + nơi chốn.\""
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “can”), tiếp theo là “can”, cuối cùng là phần còn lại “buy a birthday cake at his shop”. Câu hoàn chỉnh: “You can buy a birthday cake at his shop.”."
     },
     {
       "id": 164,
       "question": "on / the sofa. / My dad / is taking / a nap /",
       "options": [],
       "answer": "My dad is taking a nap on the sofa.",
-      "explanation": "\"take a nap\" = chợp mắt; hiện tại tiếp diễn \"is taking\"."
+      "explanation": "Câu kể: chủ ngữ “My dad” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “taking a nap on the sofa”. Câu hoàn chỉnh: “My dad is taking a nap on the sofa.”."
     },
     {
       "id": 165,
@@ -1412,42 +1412,42 @@
       "question": "and friendly. / My teacher / very beautiful / looks /",
       "options": [],
       "answer": "My teacher looks very beautiful and friendly.",
-      "explanation": "\"look + tính từ\" = trông có vẻ; \"and\" nối hai tính từ."
+      "explanation": "Câu kể: chủ ngữ “My teacher” đứng đầu, tiếp theo là động từ “looks”, cuối cùng là phần bổ sung “very beautiful and friendly”. Câu hoàn chỉnh: “My teacher looks very beautiful and friendly.”."
     },
     {
       "id": 167,
       "question": "is / What / the capital of / Vietnam, Mai? /",
       "options": [],
       "answer": "What is the capital of Vietnam, Mai?",
-      "explanation": "\"the capital of + tên nước\" = thủ đô của…"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the capital of Vietnam, Mai”. Câu hoàn chỉnh: “What is the capital of Vietnam, Mai?”."
     },
     {
       "id": 168,
       "question": "was not / Yesterday I / at home. I / was at / school. /",
       "options": [],
       "answer": "Yesterday I was not at home. I was at school.",
-      "explanation": "Quá khứ với \"be\": was not at home / was at school."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Yesterday I was not at home” đứng trước; câu sau: chủ ngữ “I” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “at school”. Câu hoàn chỉnh: “Yesterday I was not at home. I was at school.”."
     },
     {
       "id": 169,
       "question": "don’t go / to school / Linda / Mary and / on Sundays. /",
       "options": [],
       "answer": "Mary and Linda don’t go to school on Sundays.",
-      "explanation": "Câu phủ định số nhiều: don't go to school on Sundays."
+      "explanation": "Câu kể: chủ ngữ “Mary and Linda” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “go to school on Sundays”. Câu hoàn chỉnh: “Mary and Linda don’t go to school on Sundays.”."
     },
     {
       "id": 170,
       "question": "Primary School. / Ngo Quyen / a new pupil / Phong is / at /",
       "options": [],
       "answer": "Phong is a new pupil at Ngo Quyen Primary School.",
-      "explanation": "S + be + a new pupil + at + tên trường."
+      "explanation": "Câu kể: chủ ngữ “Phong” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a new pupil at Ngo Quyen Primary School”. Câu hoàn chỉnh: “Phong is a new pupil at Ngo Quyen Primary School.”."
     },
     {
       "id": 171,
       "question": "never late. / walk to / they are / school and / They always /",
       "options": [],
       "answer": "They always walk to school and they are never late.",
-      "explanation": "\"always\" và \"never\" là trạng từ tần suất, đứng trước động từ thường/sau \"be\"."
+      "explanation": "Câu kể: chủ ngữ “They always walk to school and they” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never late”. Câu hoàn chỉnh: “They always walk to school and they are never late.”."
     },
     {
       "id": 172,
@@ -1461,28 +1461,28 @@
       "question": "white / We are going / the house / to paint / this winter. /",
       "options": [],
       "answer": "We are going to paint the house white this winter.",
-      "explanation": "Tương lai gần: are going to paint + tân ngữ + tính từ chỉ màu."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to paint the house white this winter”. Câu hoàn chỉnh: “We are going to paint the house white this winter.”."
     },
     {
       "id": 174,
       "question": "are / different countries. / dolls / from / My /",
       "options": [],
       "answer": "My dolls are from different countries.",
-      "explanation": "\"be from + nơi chốn\": My dolls are from different countries."
+      "explanation": "Câu kể: chủ ngữ “My dolls” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “from different countries”. Câu hoàn chỉnh: “My dolls are from different countries.”."
     },
     {
       "id": 175,
       "question": "is / Quang Binh / central / Vietnam. / in /",
       "options": [],
       "answer": "Quang Binh is in central Vietnam.",
-      "explanation": "\"in central Vietnam\" = ở miền Trung Việt Nam."
+      "explanation": "Câu kể: chủ ngữ “Quang Binh” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in central Vietnam”. Câu hoàn chỉnh: “Quang Binh is in central Vietnam.”."
     },
     {
       "id": 176,
       "question": "Sydney, / Australia. / Her school / is / in /",
       "options": [],
       "answer": "Her school is in Sydney, Australia.",
-      "explanation": "S + be + in + thành phố + , + nước."
+      "explanation": "Câu kể: chủ ngữ “Her school” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in Sydney, Australia”. Câu hoàn chỉnh: “Her school is in Sydney, Australia.”."
     },
     {
       "id": 177,
@@ -1496,14 +1496,14 @@
       "question": "is / favourite / Xuan Mai / singer. / my /",
       "options": [],
       "answer": "Xuan Mai is my favourite singer.",
-      "explanation": "S + be + sở hữu + favourite + danh từ."
+      "explanation": "Câu kể: chủ ngữ “Xuan Mai” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my favourite singer”. Câu hoàn chỉnh: “Xuan Mai is my favourite singer.”."
     },
     {
       "id": 179,
       "question": "is / hobby / music magazines. / My / reading /",
       "options": [],
       "answer": "My hobby is reading music magazines.",
-      "explanation": "\"My hobby is + V-ing\" = Sở thích của tôi là…"
+      "explanation": "Câu kể: chủ ngữ “My hobby” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “reading music magazines”. Câu hoàn chỉnh: “My hobby is reading music magazines.”."
     },
     {
       "id": 180,
@@ -1517,7 +1517,7 @@
       "question": "is / a popular / man / singer. / This /",
       "options": [],
       "answer": "This man is a popular singer.",
-      "explanation": "\"This man is a popular singer.\" – S + be + a + tính từ + danh từ."
+      "explanation": "Câu kể: chủ ngữ “This man” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a popular singer”. Câu hoàn chỉnh: “This man is a popular singer.”."
     },
     {
       "id": 182,
@@ -1531,14 +1531,14 @@
       "question": "summer. / sunny / It is / always / in /",
       "options": [],
       "answer": "It is always sunny in summer.",
-      "explanation": "\"It is always sunny in summer.\" – \"It\" dùng để nói về thời tiết."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “always sunny in summer”. Câu hoàn chỉnh: “It is always sunny in summer.”."
     },
     {
       "id": 184,
       "question": "for / Swimming / good / our health. / is /",
       "options": [],
       "answer": "Swimming is good for our health.",
-      "explanation": "\"be good for + danh từ\" = tốt cho…; \"Swimming\" (V-ing) làm chủ ngữ."
+      "explanation": "Câu kể: chủ ngữ “Swimming” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “good for our health”. Câu hoàn chỉnh: “Swimming is good for our health.”."
     },
     {
       "id": 185,
@@ -1552,21 +1552,21 @@
       "question": "standing / is / behind / the chair. / The boy /",
       "options": [],
       "answer": "The boy is standing behind the chair.",
-      "explanation": "\"behind\" = phía sau; hiện tại tiếp diễn \"is standing\"."
+      "explanation": "Câu kể: chủ ngữ “The boy” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “standing behind the chair”. Câu hoàn chỉnh: “The boy is standing behind the chair.”."
     },
     {
       "id": 187,
       "question": "My / is good / sister / younger / at singing. /",
       "options": [],
       "answer": "My younger sister is good at singing.",
-      "explanation": "\"be good at + V-ing\" = giỏi về việc gì."
+      "explanation": "Câu kể: chủ ngữ “My younger sister” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “good at singing”. Câu hoàn chỉnh: “My younger sister is good at singing.”."
     },
     {
       "id": 188,
       "question": "What / in summer? / the weather / is / like /",
       "options": [],
       "answer": "What is the weather like in summer?",
-      "explanation": "\"What is the weather like in + mùa?\" = Thời tiết mùa… thế nào?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the weather like in summer”. Câu hoàn chỉnh: “What is the weather like in summer?”."
     },
     {
       "id": 189,
@@ -1580,14 +1580,14 @@
       "question": "they are / because / smart. / I like / dolphins /",
       "options": [],
       "answer": "I like dolphins because they are smart.",
-      "explanation": "\"because\" nêu lý do thích cá heo."
+      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “I like dolphins”, vế sau “they are smart”. Câu hoàn chỉnh: “I like dolphins because they are smart.”."
     },
     {
       "id": 191,
       "question": "is / grandpa. He / is my / This / Malaysian. /",
       "options": [],
       "answer": "This is my grandpa. He is Malaysian.",
-      "explanation": "Câu giới thiệu + \"He is + quốc tịch\"."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is my grandpa” đứng trước; câu sau: chủ ngữ “He” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Malaysian”. Câu hoàn chỉnh: “This is my grandpa. He is Malaysian.”."
     },
     {
       "id": 192,
@@ -1608,7 +1608,7 @@
       "question": "Japan is / I / think / beautiful country. / a /",
       "options": [],
       "answer": "I think Japan is a beautiful country.",
-      "explanation": "\"I think + mệnh đề\" = Tôi nghĩ rằng…"
+      "explanation": "Câu kể: chủ ngữ “I think Japan” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a beautiful country”. Câu hoàn chỉnh: “I think Japan is a beautiful country.”."
     },
     {
       "id": 195,
@@ -1643,7 +1643,7 @@
       "question": "5B and / in class / he enjoys / Bao is / school very much. /",
       "options": [],
       "answer": "Bao is in class 5B and he enjoys school very much.",
-      "explanation": "\"and\" nối hai mệnh đề: ở lớp 5B và rất thích đi học."
+      "explanation": "Câu kể: chủ ngữ “Bao” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in class 5B and he enjoys school very much”. Câu hoàn chỉnh: “Bao is in class 5B and he enjoys school very much.”."
     },
     {
       "id": 200,

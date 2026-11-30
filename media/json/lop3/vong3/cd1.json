@@ -483,21 +483,21 @@
       "question": "box?/ pencil/ your/ Is/ that/",
       "options": [],
       "answer": "Is that your pencil box?",
-      "explanation": "Trong câu “Is that your pencil box?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that your”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that your pencil box?”."
     },
     {
       "id": 70,
       "question": "small./ isn’t/ It’s big./ The house/",
       "options": [],
       "answer": "The house isn’t small. It’s big.",
-      "explanation": "Câu kể: chủ ngữ “The house” đứng đầu, tiếp theo là “isn’t”, cuối cùng là phần còn lại “small. It’s big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “The house isn’t small” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
     },
     {
       "id": 71,
       "question": "teacher./ Mr. Loc/ is/ my/",
       "options": [],
       "answer": "Mr. Loc is my teacher.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
     },
     {
       "id": 72,
@@ -546,7 +546,7 @@
       "question": "See/ Goodbye./ you/ later./",
       "options": [],
       "answer": "Goodbye. See you later.",
-      "explanation": "Câu kể: chủ ngữ “Goodbye” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Goodbye. See you later.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Goodbye” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “See” đứng ngay đầu câu, theo sau là “you later”. Câu hoàn chỉnh: “Goodbye. See you later.”."
     },
     {
       "id": 79,
@@ -581,35 +581,35 @@
       "question": "Lan?/ that/ Miss/ Is/",
       "options": [],
       "answer": "Is that Miss Lan?",
-      "explanation": "Trong câu “Is that Miss Lan?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that Miss”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that Miss Lan?”."
     },
     {
       "id": 84,
       "question": "you/ later./ Bye./ See/",
       "options": [],
       "answer": "Bye. See you later.",
-      "explanation": "Câu kể: chủ ngữ “Bye” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Bye. See you later.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Bye” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “See” đứng ngay đầu câu, theo sau là “you later”. Câu hoàn chỉnh: “Bye. See you later.”."
     },
     {
       "id": 85,
       "question": "the table./ on/ There/ three crayons/ are/",
       "options": [],
       "answer": "There are three crayons on the table.",
-      "explanation": "Câu “There are three crayons on the table” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “three crayons on the table” mà câu nói tới. Câu hoàn chỉnh: “There are three crayons on the table.”."
     },
     {
       "id": 86,
       "question": "cats/ that box?/ are there/ in/ How many/",
       "options": [],
       "answer": "How many cats are there in that box?",
-      "explanation": "Trong câu “How many cats are there in that box?”, đặt từ hỏi “How” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many cats are there in that box?”."
     },
     {
       "id": 87,
       "question": "kite?/ What/ colour/ that/ is/",
       "options": [],
       "answer": "What colour is that kite?",
-      "explanation": "Trong câu “What colour is that kite?”, đặt từ hỏi “What” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “that kite” và phần còn lại. Câu hoàn chỉnh: “What colour is that kite?”."
     },
     {
       "id": 88,
@@ -623,35 +623,35 @@
       "question": "are/ What/ they?/ colour/",
       "options": [],
       "answer": "What colour are they?",
-      "explanation": "Trong câu “What colour are they?”, đặt từ hỏi “What” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “they” và phần còn lại. Câu hoàn chỉnh: “What colour are they?”."
     },
     {
       "id": 90,
       "question": "students!/ Good/ evening,/",
       "options": [],
       "answer": "Good evening, students!",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Good evening” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “students!” và phần còn lại. Câu hoàn chỉnh: “Good evening, students!”."
+      "explanation": "Lời chào “Good evening” đứng đầu, sau dấu phẩy mới đến phần còn lại “students”. Câu hoàn chỉnh: “Good evening, students!”."
     },
     {
       "id": 91,
       "question": "the/ large?/ Is/ playground/",
       "options": [],
       "answer": "Is the playground large?",
-      "explanation": "Trong câu “Is the playground large?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the playground”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the playground large?”."
     },
     {
       "id": 92,
       "question": "your/ Write/ here./ name/",
       "options": [],
       "answer": "Write your name here.",
-      "explanation": "Trong câu “Write your name here”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Write”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Write” đứng ngay đầu câu, theo sau là “your name here”. Câu hoàn chỉnh: “Write your name here.”."
     },
     {
       "id": 93,
       "question": "there?/ How/ many/ are/ cats/",
       "options": [],
       "answer": "How many cats are there?",
-      "explanation": "Trong câu “How many cats are there?”, đặt từ hỏi “How” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many cats are there?”."
     },
     {
       "id": 94,
@@ -679,21 +679,21 @@
       "question": "cats/ in/ are there/ that box?/ How many/",
       "options": [],
       "answer": "How many cats are there in that box?",
-      "explanation": "Trong câu “How many cats are there in that box?”, đặt từ hỏi “How” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many cats are there in that box?”."
     },
     {
       "id": 98,
       "question": "a/ Can/ she/ book?/ read/",
       "options": [],
       "answer": "Can she read a book?",
-      "explanation": "Trong câu “Can she read a book?”, đưa “Can” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can she read a book?”."
     },
     {
       "id": 99,
       "question": "come/ I/ May/ in?/",
       "options": [],
       "answer": "May I come in?",
-      "explanation": "Trong câu “May I come in?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I come in?”."
     },
     {
       "id": 100,
@@ -721,21 +721,21 @@
       "question": "that/ bag?/ your/ Is/",
       "options": [],
       "answer": "Is that your bag?",
-      "explanation": "Trong câu “Is that your bag?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that your”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that your bag?”."
     },
     {
       "id": 104,
       "question": "your/ sister?/ How/ old/ is/",
       "options": [],
       "answer": "How old is your sister?",
-      "explanation": "Trong câu “How old is your sister?”, đặt từ hỏi “How” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your sister” và phần còn lại. Câu hoàn chỉnh: “How old is your sister?”."
     },
     {
       "id": 105,
       "question": "your/ big?/ Is/ school/",
       "options": [],
       "answer": "Is your school big?",
-      "explanation": "Trong câu “Is your school big?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “your school”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is your school big?”."
     },
     {
       "id": 106,
@@ -749,14 +749,14 @@
       "question": "Her eyes/ aren't/ brown. They/ are/ blue./",
       "options": [],
       "answer": "Her eyes aren't brown. They are blue.",
-      "explanation": "Câu kể: chủ ngữ “Her eyes aren't brown. They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “blue”. Câu hoàn chỉnh: “Her eyes aren't brown. They are blue.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Her eyes aren't brown” đứng trước; câu sau: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “blue”. Câu hoàn chỉnh: “Her eyes aren't brown. They are blue.”."
     },
     {
       "id": 108,
       "question": "colour/ it?/ What/ is/",
       "options": [],
       "answer": "What colour is it?",
-      "explanation": "Trong câu “What colour is it?”, đặt từ hỏi “What” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “What colour is it?”."
     },
     {
       "id": 109,
@@ -777,7 +777,7 @@
       "question": "like/ you/ ice-cream?/ an/ Would/",
       "options": [],
       "answer": "Would you like an ice-cream?",
-      "explanation": "Trong câu “Would you like an ice-cream?”, đưa “Would” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like an ice-cream?”."
     },
     {
       "id": 112,
@@ -791,7 +791,7 @@
       "question": "his/ large?/ Is/ classroom/",
       "options": [],
       "answer": "Is his classroom large?",
-      "explanation": "Trong câu “Is his classroom large?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “his classroom”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is his classroom large?”."
     },
     {
       "id": 114,
@@ -826,7 +826,7 @@
       "question": "are/ skirts?/ your/ What colour/",
       "options": [],
       "answer": "What colour are your skirts?",
-      "explanation": "Trong câu “What colour are your skirts?”, đặt từ hỏi “What” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “your skirts” và phần còn lại. Câu hoàn chỉnh: “What colour are your skirts?”."
     },
     {
       "id": 119,

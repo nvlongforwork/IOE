@@ -278,7 +278,7 @@
       "question": "a/ Mr. Smith/ Does/ new raincoat?/ want/",
       "options": [],
       "answer": "Does Mr. Smith want a new raincoat?",
-      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Mr”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Mr. Smith want a new raincoat?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 100."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Does Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Does Mr. Smith want a new raincoat?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 100."
     },
     {
       "id": 30,
@@ -292,7 +292,7 @@
       "question": "erasers/ in/ There are/ ten/ my bag./",
       "options": [],
       "answer": "There are ten erasers in my bag.",
-      "explanation": "Kết cấu “There are + danh từ số nhiều” dùng để nói có nhiều người/vật. Dạng số nhiều và động từ “are” phải khớp nhau trong câu này. Câu đúng là: “There are ten erasers in my bag.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 127."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “ten erasers in my bag” mà câu nói tới. Câu hoàn chỉnh: “There are ten erasers in my bag.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 127."
     },
     {
       "id": 32,
@@ -435,7 +435,7 @@
       "question": "visit our dentist/ How many/ times/ every year?/ should we/",
       "options": [],
       "answer": "How many times should we visit our dentist every year?",
-      "explanation": "“How many” hỏi số lượng danh từ đếm được, vì vậy “times” phải ở dạng số nhiều. Không dùng dạng số ít sau *how many*. Câu đúng là: “How many times should we visit our dentist every year?”. Nguồn đối chiếu: đề IOE gốc số 2, câu 185."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “should”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “How many times should we visit our dentist every year?”. Nguồn đối chiếu: đề IOE gốc số 2, câu 185."
     },
     {
       "id": 51,
@@ -803,7 +803,7 @@
       "question": "times a day/ do you/ your teeth?/ brush/ How many/",
       "options": [],
       "answer": "How many times a day do you brush your teeth?",
-      "explanation": "“How many” hỏi số lượng danh từ đếm được, vì vậy “times” phải ở dạng số nhiều. Không dùng dạng số ít sau *how many*. Câu đúng là: “How many times a day do you brush your teeth?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 182."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many times a day do you brush your teeth?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 182."
     },
     {
       "id": 100,
@@ -1060,7 +1060,7 @@
       "question": "in the holidays./ have to/ do any homework/ I don't/",
       "options": [],
       "answer": "I don't have to do any homework in the holidays.",
-      "explanation": "Câu kể: chủ ngữ “I don't” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “to do any homework in the holidays”. Câu hoàn chỉnh: “I don't have to do any homework in the holidays.”. Nguồn đối chiếu: đề IOE gốc số 18, câu 59."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don't”, cuối cùng là phần còn lại “have to do any homework in the holidays”. Câu hoàn chỉnh: “I don't have to do any homework in the holidays.”. Nguồn đối chiếu: đề IOE gốc số 18, câu 59."
     },
     {
       "id": 136,
@@ -1130,7 +1130,7 @@
       "question": "playing/ with her friends./ lots of time/ Tanya/ spent/",
       "options": [],
       "answer": "Tanya spent lots of time playing with her friends.",
-      "explanation": "Câu kể: chủ ngữ “Tanya” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Tanya spent lots of time playing with her friends.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 34."
+      "explanation": "Câu kể: chủ ngữ “Tanya” đứng đầu, tiếp theo là động từ “spent”, cuối cùng là phần bổ sung “lots of time playing with her friends”. Câu hoàn chỉnh: “Tanya spent lots of time playing with her friends.”. Nguồn đối chiếu: đề IOE gốc số 21, câu 34."
     },
     {
       "id": 146,
@@ -1151,7 +1151,7 @@
       "question": "and fishing?/ sitting in a boat/ Mr. Grim/ interested in/ Why is/",
       "options": [],
       "answer": "Why is Mr. Grim interested in sitting in a boat and fishing?",
-      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Mr” và phần còn lại. Câu hoàn chỉnh: “Why is Mr. Grim interested in sitting in a boat and fishing?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 128."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Why is Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Why is Mr. Grim interested in sitting in a boat and fishing?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 128."
     },
     {
       "id": 149,

@@ -1337,21 +1337,21 @@
       "question": "the year. / December is / the last month / of /",
       "options": [],
       "answer": "December is the last month of the year.",
-      "explanation": "S + be + the + số thứ tự + danh từ: December is the last month of the year."
+      "explanation": "Câu kể: chủ ngữ “December” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the last month of the year”. Câu hoàn chỉnh: “December is the last month of the year.”."
     },
     {
       "id": 142,
       "question": "is / insect. / an / Bee /",
       "options": [],
       "answer": "Bee is an insect.",
-      "explanation": "S + be + a/an + danh từ. \"insect\" bắt đầu bằng nguyên âm nên dùng \"an\": Bee is an insect."
+      "explanation": "Câu kể: chủ ngữ “Bee” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “an insect”. Câu hoàn chỉnh: “Bee is an insect.”."
     },
     {
       "id": 143,
       "question": "This / is / classroom. / our /",
       "options": [],
       "answer": "This is our classroom.",
-      "explanation": "Cấu trúc giới thiệu: This is + tính từ sở hữu + danh từ."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “our classroom”. Câu hoàn chỉnh: “This is our classroom.”."
     },
     {
       "id": 144,
@@ -1372,42 +1372,42 @@
       "question": "England. / Sally / comes / from /",
       "options": [],
       "answer": "Sally comes from England.",
-      "explanation": "S + come(s) from + tên nước: Sally comes from England."
+      "explanation": "Câu kể: chủ ngữ “Sally” đứng đầu, tiếp theo là động từ “comes”, cuối cùng là phần bổ sung “from England”. Câu hoàn chỉnh: “Sally comes from England.”."
     },
     {
       "id": 147,
       "question": "much. / fast food / likes / My brother / very /",
       "options": [],
       "answer": "My brother likes fast food very much.",
-      "explanation": "S + like(s) + tân ngữ + very much (rất thích)."
+      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “fast food very much”. Câu hoàn chỉnh: “My brother likes fast food very much.”."
     },
     {
       "id": 148,
       "question": "do you / time / to bed? / go / What /",
       "options": [],
       "answer": "What time do you go to bed?",
-      "explanation": "Hỏi giờ giấc thói quen: What time + do + you + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What time do you go to bed?”."
     },
     {
       "id": 149,
       "question": "the / My balls / pink box. / are / in /",
       "options": [],
       "answer": "My balls are in the pink box.",
-      "explanation": "S (số nhiều) + are + cụm giới từ chỉ nơi chốn."
+      "explanation": "Câu kể: chủ ngữ “My balls” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “in the pink box”. Câu hoàn chỉnh: “My balls are in the pink box.”."
     },
     {
       "id": 150,
       "question": "today. / the / fifth of / It’s / November /",
       "options": [],
       "answer": "It’s the fifth of November today.",
-      "explanation": "Cấu trúc nói ngày tháng: It's + the + số thứ tự + of + tháng + today."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “the fifth of November today”. Câu hoàn chỉnh: “It’s the fifth of November today.”."
     },
     {
       "id": 151,
       "question": "Friday. / on / I don’t / Arts / have /",
       "options": [],
       "answer": "I don’t have Arts on Friday.",
-      "explanation": "Câu phủ định hiện tại đơn: S + don't + V + tân ngữ + on + thứ."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “have Arts on Friday”. Câu hoàn chỉnh: “I don’t have Arts on Friday.”."
     },
     {
       "id": 152,
@@ -1421,7 +1421,7 @@
       "question": "and open / your / now / Stand up / book. /",
       "options": [],
       "answer": "Stand up now and open your book.",
-      "explanation": "Hai câu mệnh lệnh nối bằng \"and\": Stand up now and open your book."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Stand” đứng ngay đầu câu, theo sau là “up now and open your book”. Câu hoàn chỉnh: “Stand up now and open your book.”."
     },
     {
       "id": 154,
@@ -1435,7 +1435,7 @@
       "question": "close / Their house / is / a river. / to /",
       "options": [],
       "answer": "Their house is close to a river.",
-      "explanation": "\"close to\" = gần. Cấu trúc: S + be + close to + nơi chốn."
+      "explanation": "Câu kể: chủ ngữ “Their house” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “close to a river”. Câu hoàn chỉnh: “Their house is close to a river.”."
     },
     {
       "id": 156,
@@ -1456,28 +1456,28 @@
       "question": "Hello, / Ho Chi Minh City. / from / Nam. I’m /",
       "options": [],
       "answer": "Hello, Nam. I’m from Ho Chi Minh City.",
-      "explanation": "Câu giới thiệu bản thân: I'm from + tên thành phố."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Hello, Nam” đứng trước; câu sau: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “from Ho Chi Minh City”. Câu hoàn chỉnh: “Hello, Nam. I’m from Ho Chi Minh City.”."
     },
     {
       "id": 159,
       "question": "Tim’s / These / are / slippers. /",
       "options": [],
       "answer": "These are Tim’s slippers.",
-      "explanation": "\"These\" (số nhiều) + are + sở hữu cách ('s): These are Tim's slippers."
+      "explanation": "Câu kể: chủ ngữ “These” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “Tim’s slippers”. Câu hoàn chỉnh: “These are Tim’s slippers.”."
     },
     {
       "id": 160,
       "question": "week. / go to / days a / We / school five /",
       "options": [],
       "answer": "We go to school five days a week.",
-      "explanation": "Cấu trúc tần suất: S + V + số lần/ngày + a week."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “go”, cuối cùng là phần bổ sung “to school five days a week”. Câu hoàn chỉnh: “We go to school five days a week.”."
     },
     {
       "id": 161,
       "question": "Monday / is the / of / first day / the week. /",
       "options": [],
       "answer": "Monday is the first day of the week.",
-      "explanation": "S + be + the + số thứ tự + danh từ: Monday is the first day of the week."
+      "explanation": "Câu kể: chủ ngữ “Monday” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the first day of the week”. Câu hoàn chỉnh: “Monday is the first day of the week.”."
     },
     {
       "id": 162,
@@ -1491,14 +1491,14 @@
       "question": "school bag. / There / in my / are / four pens /",
       "options": [],
       "answer": "There are four pens in my school bag.",
-      "explanation": "\"There are + số lượng + danh từ số nhiều + nơi chốn.\""
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “four pens in my school bag” mà câu nói tới. Câu hoàn chỉnh: “There are four pens in my school bag.”."
     },
     {
       "id": 164,
       "question": "many / There are / birds / in the sky / now. /",
       "options": [],
       "answer": "There are many birds in the sky now.",
-      "explanation": "\"There are many + danh từ số nhiều + in the sky + now.\""
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many birds in the sky now” mà câu nói tới. Câu hoàn chỉnh: “There are many birds in the sky now.”."
     },
     {
       "id": 165,
@@ -1519,14 +1519,14 @@
       "question": "Do you / hide-and-seek? / like / to / play /",
       "options": [],
       "answer": "Do you like to play hide-and-seek?",
-      "explanation": "Do + you + like + to + V? = Bạn có thích làm gì không?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like to play hide-and-seek?”."
     },
     {
       "id": 168,
       "question": "family. / a / photo / of / That is / my /",
       "options": [],
       "answer": "That is a photo of my family.",
-      "explanation": "\"a photo of…\" = bức ảnh về/của… : That is a photo of my family."
+      "explanation": "Câu kể: chủ ngữ “That” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a photo of my family”. Câu hoàn chỉnh: “That is a photo of my family.”."
     },
     {
       "id": 169,
@@ -1540,14 +1540,14 @@
       "question": "playing / hide-and-seek. / are / They /",
       "options": [],
       "answer": "They are playing hide-and-seek.",
-      "explanation": "Thì hiện tại tiếp diễn: They + are + V-ing."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “playing hide-and-seek”. Câu hoàn chỉnh: “They are playing hide-and-seek.”."
     },
     {
       "id": 171,
       "question": "The poster / the shelf. / is / above /",
       "options": [],
       "answer": "The poster is above the shelf.",
-      "explanation": "\"above\" = phía trên. S + be + above + tân ngữ."
+      "explanation": "Câu kể: chủ ngữ “The poster” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “above the shelf”. Câu hoàn chỉnh: “The poster is above the shelf.”."
     },
     {
       "id": 172,
@@ -1568,42 +1568,42 @@
       "question": "What / that / book? / colour / is /",
       "options": [],
       "answer": "What colour is that book?",
-      "explanation": "Hỏi màu sắc của vật số ít: What colour + is + that + danh từ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “that book” và phần còn lại. Câu hoàn chỉnh: “What colour is that book?”."
     },
     {
       "id": 175,
       "question": "I / like / much. / very / English /",
       "options": [],
       "answer": "I like English very much.",
-      "explanation": "S + like + tân ngữ + very much."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “English very much”. Câu hoàn chỉnh: “I like English very much.”."
     },
     {
       "id": 176,
       "question": "Saturdays. / cycle / on / I / often /",
       "options": [],
       "answer": "I often cycle on Saturdays.",
-      "explanation": "Trạng từ tần suất \"often\" đứng trước động từ thường: I often cycle on Saturdays."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I often cycle on Saturdays.”."
     },
     {
       "id": 177,
       "question": "This / banana / you. / for / is /",
       "options": [],
       "answer": "This banana is for you.",
-      "explanation": "Cấu trúc: This + danh từ + is for + tân ngữ."
+      "explanation": "Câu kể: chủ ngữ “This banana” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “for you”. Câu hoàn chỉnh: “This banana is for you.”."
     },
     {
       "id": 178,
       "question": "the meals. / wash up / Nam helps / his mother / after /",
       "options": [],
       "answer": "Nam helps his mother wash up after the meals.",
-      "explanation": "\"help somebody + V nguyên thể\" = giúp ai làm gì: helps his mother wash up."
+      "explanation": "Câu kể gồm hai vế nối bằng “after”: vế đầu “Nam helps his mother wash up”, vế sau “the meals”. Câu hoàn chỉnh: “Nam helps his mother wash up after the meals.”."
     },
     {
       "id": 179,
       "question": "birthday? / your / date / is / What /",
       "options": [],
       "answer": "What date is your birthday?",
-      "explanation": "Hỏi ngày sinh nhật: What date + is + your birthday?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your birthday” và phần còn lại. Câu hoàn chỉnh: “What date is your birthday?”."
     },
     {
       "id": 180,
@@ -1617,35 +1617,35 @@
       "question": "your pencil case? / How many / pens / are there / in /",
       "options": [],
       "answer": "How many pens are there in your pencil case?",
-      "explanation": "Hỏi số lượng: How many + danh từ số nhiều + are there + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many pens are there in your pencil case?”."
     },
     {
       "id": 182,
       "question": "painting / house. / They / are / their /",
       "options": [],
       "answer": "They are painting their house.",
-      "explanation": "Thì hiện tại tiếp diễn: They are painting their house."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “painting their house”. Câu hoàn chỉnh: “They are painting their house.”."
     },
     {
       "id": 183,
       "question": "read a poem. / She / and / can / do a sum /",
       "options": [],
       "answer": "She can do a sum and read a poem.",
-      "explanation": "\"can + V nguyên thể\" nối hai hành động bằng \"and\": can do a sum and read a poem."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “do a sum and read a poem”. Câu hoàn chỉnh: “She can do a sum and read a poem.”."
     },
     {
       "id": 184,
       "question": "looks / today. / very / She / pretty /",
       "options": [],
       "answer": "She looks very pretty today.",
-      "explanation": "\"look + tính từ\" = trông có vẻ: She looks very pretty today."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “looks”, cuối cùng là phần bổ sung “very pretty today”. Câu hoàn chỉnh: “She looks very pretty today.”."
     },
     {
       "id": 185,
       "question": "film? / What / favourite / your / is /",
       "options": [],
       "answer": "What is your favourite film?",
-      "explanation": "Hỏi sở thích: What is your favourite + danh từ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your favourite film”. Câu hoàn chỉnh: “What is your favourite film?”."
     },
     {
       "id": 186,
@@ -1659,21 +1659,21 @@
       "question": "like / Do / chess? / you / playing /",
       "options": [],
       "answer": "Do you like playing chess?",
-      "explanation": "Do + you + like + V-ing? = Bạn có thích làm gì không?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like playing chess?”."
     },
     {
       "id": 188,
       "question": "English / I / today. / have / Yes. /",
       "options": [],
       "answer": "Yes. I have English today.",
-      "explanation": "Câu trả lời ngắn khẳng định + thông tin: Yes. I have English today."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Yes” đứng trước; câu sau: chủ ngữ “I” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “English today”. Câu hoàn chỉnh: “Yes. I have English today.”."
     },
     {
       "id": 189,
       "question": "have / any / free time / these days. / I don’t /",
       "options": [],
       "answer": "I don’t have any free time these days.",
-      "explanation": "Câu phủ định với \"any\": I don't have any free time these days."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don’t”, cuối cùng là phần còn lại “have any free time these days”. Câu hoàn chỉnh: “I don’t have any free time these days.”."
     },
     {
       "id": 190,

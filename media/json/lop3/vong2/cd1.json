@@ -490,14 +490,14 @@
       "question": "How/ today?/ is/ your/ mother/",
       "options": [],
       "answer": "How is your mother today?",
-      "explanation": "Trong câu “How is your mother today?”, đặt từ hỏi “How” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your mother” và phần còn lại. Câu hoàn chỉnh: “How is your mother today?”."
     },
     {
       "id": 71,
       "question": "large?/ playground/ Is/ your/",
       "options": [],
       "answer": "Is your playground large?",
-      "explanation": "Trong câu “Is your playground large?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “your playground”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is your playground large?”."
     },
     {
       "id": 72,
@@ -511,7 +511,7 @@
       "question": "late!/ be/ Don't/",
       "options": [],
       "answer": "Don't be late!",
-      "explanation": "Trong câu “Don't be late!”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Don't”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh phủ định: “Don't” đứng đầu, ngay sau là động từ nguyên mẫu “be”, rồi đến phần còn lại “late”. Câu hoàn chỉnh: “Don't be late!”."
     },
     {
       "id": 74,
@@ -560,7 +560,7 @@
       "question": "Good/ morning,/ teacher!/",
       "options": [],
       "answer": "Good morning, teacher!",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Good morning” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “teacher!” và phần còn lại. Câu hoàn chỉnh: “Good morning, teacher!”."
+      "explanation": "Lời chào “Good morning” đứng đầu, sau dấu phẩy mới đến phần còn lại “teacher”. Câu hoàn chỉnh: “Good morning, teacher!”."
     },
     {
       "id": 81,
@@ -581,21 +581,21 @@
       "question": "is/ teacher./ my/ Mr. Loc/",
       "options": [],
       "answer": "Mr. Loc is my teacher.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
     },
     {
       "id": 84,
       "question": "you/ How/ do/ your name?/ spell/",
       "options": [],
       "answer": "How do you spell your name?",
-      "explanation": "Trong câu “How do you spell your name?”, đặt từ hỏi “How” ở đầu, rồi đến “do”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How do you spell your name?”."
     },
     {
       "id": 85,
       "question": "I/ come/ May/ in?/",
       "options": [],
       "answer": "May I come in?",
-      "explanation": "Trong câu “May I come in?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I come in?”."
     },
     {
       "id": 86,
@@ -616,21 +616,21 @@
       "question": "gym. It's/ a/ This/ is/ new./",
       "options": [],
       "answer": "This is a gym. It's new.",
-      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a gym. It's new”. Câu hoàn chỉnh: “This is a gym. It's new.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is a gym” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “new”. Câu hoàn chỉnh: “This is a gym. It's new.”."
     },
     {
       "id": 89,
       "question": "your/ Is/ teacher?/ he/",
       "options": [],
       "answer": "Is he your teacher?",
-      "explanation": "Trong câu “Is he your teacher?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is he your teacher?”."
     },
     {
       "id": 90,
       "question": "the/ Who/ new/ pupil?/ is/",
       "options": [],
       "answer": "Who is the new pupil?",
-      "explanation": "Trong câu “Who is the new pupil?”, đặt từ hỏi “Who” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the new pupil”. Câu hoàn chỉnh: “Who is the new pupil?”."
     },
     {
       "id": 91,
@@ -679,7 +679,7 @@
       "question": "I have/ May/ a glass of juice?/",
       "options": [],
       "answer": "May I have a glass of juice?",
-      "explanation": "Trong câu “May I have a glass of juice?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I have a glass of juice?”."
     },
     {
       "id": 98,
@@ -700,7 +700,7 @@
       "question": "What/ your/ is/ name?/",
       "options": [],
       "answer": "What is your name?",
-      "explanation": "Trong câu “What is your name?”, đặt từ hỏi “What” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your name”. Câu hoàn chỉnh: “What is your name?”."
     },
     {
       "id": 101,
@@ -749,21 +749,21 @@
       "question": "school?/ What’s/ the/ your/ name of/",
       "options": [],
       "answer": "What’s the name of your school?",
-      "explanation": "Trong câu “What’s the name of your school?”, đặt từ hỏi “What” ở đầu, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What’s the name of your school?”."
     },
     {
       "id": 108,
       "question": "hot/ in/ Is/ summer?/ it/",
       "options": [],
       "answer": "Is it hot in summer?",
-      "explanation": "Trong câu “Is it hot in summer?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is it hot in summer?”."
     },
     {
       "id": 109,
       "question": "It’s big./ The house/ isn’t/ small./",
       "options": [],
       "answer": "The house isn’t small. It’s big.",
-      "explanation": "Câu kể: chủ ngữ “The house” đứng đầu, tiếp theo là “isn’t”, cuối cùng là phần còn lại “small. It’s big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “The house isn’t small” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
     },
     {
       "id": 110,
@@ -777,7 +777,7 @@
       "question": "in?/ come/ I/ May/",
       "options": [],
       "answer": "May I come in?",
-      "explanation": "Trong câu “May I come in?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I come in?”."
     },
     {
       "id": 112,
@@ -798,28 +798,28 @@
       "question": "pen. It’s not/ This is/ my/ your pen./",
       "options": [],
       "answer": "This is my pen. It’s not your pen.",
-      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my pen. It’s not your pen”. Câu hoàn chỉnh: “This is my pen. It’s not your pen.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is my pen” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not your pen”. Câu hoàn chỉnh: “This is my pen. It’s not your pen.”."
     },
     {
       "id": 115,
       "question": "on/ run/ the/ Don't/ street./",
       "options": [],
       "answer": "Don't run on the street.",
-      "explanation": "Trong câu “Don't run on the street”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Don't”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh phủ định: “Don't” đứng đầu, ngay sau là động từ nguyên mẫu “run”, rồi đến phần còn lại “on the street”. Câu hoàn chỉnh: “Don't run on the street.”."
     },
     {
       "id": 116,
       "question": "Bye./ See/ tomorrow./ you/",
       "options": [],
       "answer": "Bye. See you tomorrow.",
-      "explanation": "Câu kể: chủ ngữ “Bye” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Bye. See you tomorrow.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Bye” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “See” đứng ngay đầu câu, theo sau là “you tomorrow”. Câu hoàn chỉnh: “Bye. See you tomorrow.”."
     },
     {
       "id": 117,
       "question": "it/ ?/ is/ What/",
       "options": [],
       "answer": "What is it ?",
-      "explanation": "Trong câu “What is it?”, đặt từ hỏi “What” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “it”. Câu hoàn chỉnh: “What is it ?”."
     },
     {
       "id": 118,

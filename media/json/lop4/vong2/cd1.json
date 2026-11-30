@@ -1344,14 +1344,14 @@
       "question": "swimming? Yes, / Nam like / Does / he does. /",
       "options": [],
       "answer": "Does Nam like swimming? Yes, he does.",
-      "explanation": "Câu kể: chủ ngữ “Does Nam” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “swimming? Yes, he does”. Câu hoàn chỉnh: “Does Nam like swimming? Yes, he does.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Does Nam like swimming?” đứng trước; câu sau: câu trả lời ngắn: “Yes” đứng đầu, sau dấu phẩy mới đến “he does”. Câu hoàn chỉnh: “Does Nam like swimming? Yes, he does.”."
     },
     {
       "id": 143,
       "question": "My / friend / likes / fast food and candies. /",
       "options": [],
       "answer": "My friend likes fast food and candies.",
-      "explanation": "S + like(s) + tân ngữ nối bằng \"and\"."
+      "explanation": "Câu kể: chủ ngữ “My friend” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “fast food and candies”. Câu hoàn chỉnh: “My friend likes fast food and candies.”."
     },
     {
       "id": 144,
@@ -1365,21 +1365,21 @@
       "question": "you like / mineral / Would / some / water? /",
       "options": [],
       "answer": "Would you like some mineral water?",
-      "explanation": "Lời mời lịch sự: Would you like some + danh từ không đếm được?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like some mineral water?”."
     },
     {
       "id": 146,
       "question": "parents at / his / Nam / home. / helps /",
       "options": [],
       "answer": "Nam helps his parents at home.",
-      "explanation": "S + V(s) + tân ngữ + nơi chốn: Nam helps his parents at home."
+      "explanation": "Câu kể: chủ ngữ “Nam” đứng đầu, tiếp theo là động từ “helps”, cuối cùng là phần bổ sung “his parents at home”. Câu hoàn chỉnh: “Nam helps his parents at home.”."
     },
     {
       "id": 147,
       "question": "My dad / short / but / is / handsome. /",
       "options": [],
       "answer": "My dad is short but handsome.",
-      "explanation": "S + be + tính từ + but + tính từ: My dad is short but handsome."
+      "explanation": "Câu kể: chủ ngữ “My dad” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “short but handsome”. Câu hoàn chỉnh: “My dad is short but handsome.”."
     },
     {
       "id": 148,
@@ -1400,7 +1400,7 @@
       "question": "Jane / the shop. / in / likes / everything /",
       "options": [],
       "answer": "Jane likes everything in the shop.",
-      "explanation": "S + like(s) + tân ngữ + cụm giới từ."
+      "explanation": "Câu kể: chủ ngữ “Jane” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “everything in the shop”. Câu hoàn chỉnh: “Jane likes everything in the shop.”."
     },
     {
       "id": 151,
@@ -1435,14 +1435,14 @@
       "question": "is / pool / small. / very / The swimming /",
       "options": [],
       "answer": "The swimming pool is very small.",
-      "explanation": "S + be + trạng từ mức độ + tính từ."
+      "explanation": "Câu kể: chủ ngữ “The swimming pool” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “very small”. Câu hoàn chỉnh: “The swimming pool is very small.”."
     },
     {
       "id": 156,
       "question": "last name / is Hoa. / your last / What is / name? – My /",
       "options": [],
       "answer": "What is your last name? – My last name is Hoa.",
-      "explanation": "\"last name\" = họ. Câu hỏi và câu trả lời tương ứng."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What is your last name?” đứng trước; câu sau: chủ ngữ “– My last name” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Hoa”. Câu hoàn chỉnh: “What is your last name? – My last name is Hoa.”."
     },
     {
       "id": 157,
@@ -1456,21 +1456,21 @@
       "question": "in the park. / He is / to walk / the dog / going /",
       "options": [],
       "answer": "He is going to walk the dog in the park.",
-      "explanation": "Tương lai gần: S + is going to + V nguyên thể."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “going to walk the dog in the park”. Câu hoàn chỉnh: “He is going to walk the dog in the park.”."
     },
     {
       "id": 159,
       "question": "This / beautiful. / so / new doll / is /",
       "options": [],
       "answer": "This new doll is so beautiful.",
-      "explanation": "S + be + so + tính từ: This new doll is so beautiful."
+      "explanation": "Câu kể: chủ ngữ “This new doll” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “so beautiful”. Câu hoàn chỉnh: “This new doll is so beautiful.”."
     },
     {
       "id": 160,
       "question": "a song / now. / is / Mary / singing /",
       "options": [],
       "answer": "Mary is singing a song now.",
-      "explanation": "Hiện tại tiếp diễn: S + is + V-ing + now."
+      "explanation": "Câu kể: chủ ngữ “Mary” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “singing a song now”. Câu hoàn chỉnh: “Mary is singing a song now.”."
     },
     {
       "id": 161,
@@ -1484,14 +1484,14 @@
       "question": "My mother / not / doctor. / is / a /",
       "options": [],
       "answer": "My mother is not a doctor.",
-      "explanation": "Câu phủ định với \"be\": My mother is not a doctor."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “not a doctor”. Câu hoàn chỉnh: “My mother is not a doctor.”."
     },
     {
       "id": 163,
       "question": "today. / in / Hue / It’s / cloudy /",
       "options": [],
       "answer": "It’s cloudy in Hue today.",
-      "explanation": "Nói thời tiết: It's + tính từ + nơi chốn + today."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “cloudy in Hue today”. Câu hoàn chỉnh: “It’s cloudy in Hue today.”."
     },
     {
       "id": 164,
@@ -1505,28 +1505,28 @@
       "question": "Japanese song? / ready to / Are you / sing a /",
       "options": [],
       "answer": "Are you ready to sing a Japanese song?",
-      "explanation": "\"be ready to + V\" = sẵn sàng làm gì."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you ready to sing a Japanese song?”."
     },
     {
       "id": 166,
       "question": "has / Fridays. / brother / My / P.E on /",
       "options": [],
       "answer": "My brother has P.E on Fridays.",
-      "explanation": "S + has + môn học + on + thứ (số nhiều)."
+      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “P.E on Fridays”. Câu hoàn chỉnh: “My brother has P.E on Fridays.”."
     },
     {
       "id": 167,
       "question": "to school / go / by bike. / I / usually /",
       "options": [],
       "answer": "I usually go to school by bike.",
-      "explanation": "\"by bike\" = bằng xe đạp; trạng từ \"usually\" đứng trước động từ."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “go”, cuối cùng là phần bổ sung “to school by bike”. Câu hoàn chỉnh: “I usually go to school by bike.”."
     },
     {
       "id": 168,
       "question": "are in / that / My toys / box. / square /",
       "options": [],
       "answer": "My toys are in that square box.",
-      "explanation": "S (số nhiều) + are + in + tân ngữ chỉ nơi chốn."
+      "explanation": "Câu kể: chủ ngữ “My toys” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “in that square box”. Câu hoàn chỉnh: “My toys are in that square box.”."
     },
     {
       "id": 169,
@@ -1540,35 +1540,35 @@
       "question": "and I / shopping. / going / like / My mother /",
       "options": [],
       "answer": "My mother and I like going shopping.",
-      "explanation": "\"like + V-ing\": like going shopping (thích đi mua sắm)."
+      "explanation": "Câu kể: chủ ngữ “My mother and I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “going shopping”. Câu hoàn chỉnh: “My mother and I like going shopping.”."
     },
     {
       "id": 171,
       "question": "dogs and / one / He has / two / goldfish. /",
       "options": [],
       "answer": "He has two dogs and one goldfish.",
-      "explanation": "S + has + tân ngữ + and + tân ngữ."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “two dogs and one goldfish”. Câu hoàn chỉnh: “He has two dogs and one goldfish.”."
     },
     {
       "id": 172,
       "question": "table tennis / His father / well. / can / play /",
       "options": [],
       "answer": "His father can play table tennis well.",
-      "explanation": "S + can + V nguyên thể + trạng từ \"well\"."
+      "explanation": "Câu kể: chủ ngữ “His father” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “play table tennis well”. Câu hoàn chỉnh: “His father can play table tennis well.”."
     },
     {
       "id": 173,
       "question": "the / in Hue? / weather / What’s / like /",
       "options": [],
       "answer": "What’s the weather like in Hue?",
-      "explanation": "Hỏi thời tiết: What's the weather like in + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What’s the weather like in Hue?”."
     },
     {
       "id": 174,
       "question": "play / My brother / likes to / computer / games. /",
       "options": [],
       "answer": "My brother likes to play computer games.",
-      "explanation": "\"like to + V\": likes to play computer games."
+      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “to play computer games”. Câu hoàn chỉnh: “My brother likes to play computer games.”."
     },
     {
       "id": 175,
@@ -1603,42 +1603,42 @@
       "question": "have a / Let’s / go to the beach / good time. / and /",
       "options": [],
       "answer": "Let’s go to the beach and have a good time.",
-      "explanation": "\"Let's + V nguyên thể\" nối hai hành động bằng \"and\"."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “go”, rồi mới đến phần còn lại “to the beach and have a good time”. Câu hoàn chỉnh: “Let’s go to the beach and have a good time.”."
     },
     {
       "id": 180,
       "question": "have / at twelve / o’clock. / lunch / I /",
       "options": [],
       "answer": "I have lunch at twelve o’clock.",
-      "explanation": "S + have + bữa ăn + at + giờ."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “lunch at twelve o’clock”. Câu hoàn chỉnh: “I have lunch at twelve o’clock.”."
     },
     {
       "id": 181,
       "question": "My brother / has / a car / but he doesn’t / like it. /",
       "options": [],
       "answer": "My brother has a car but he doesn’t like it.",
-      "explanation": "Hai mệnh đề trái ngược nối bằng \"but\": has a car but doesn't like it."
+      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “a car but he doesn’t like it”. Câu hoàn chỉnh: “My brother has a car but he doesn’t like it.”."
     },
     {
       "id": 182,
       "question": "over / The dog / jumping / the fence. / is /",
       "options": [],
       "answer": "The dog is jumping over the fence.",
-      "explanation": "Hiện tại tiếp diễn + giới từ \"over\" (nhảy qua hàng rào)."
+      "explanation": "Câu kể: chủ ngữ “The dog” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “jumping over the fence”. Câu hoàn chỉnh: “The dog is jumping over the fence.”."
     },
     {
       "id": 183,
       "question": "The streets / very busy. / are / of / Hanoi /",
       "options": [],
       "answer": "The streets of Hanoi are very busy.",
-      "explanation": "S (số nhiều) + are + trạng từ mức độ + tính từ."
+      "explanation": "Câu kể: chủ ngữ “The streets of Hanoi” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “very busy”. Câu hoàn chỉnh: “The streets of Hanoi are very busy.”."
     },
     {
       "id": 184,
       "question": "or a glass / Would you / orange juice / like some / of water? /",
       "options": [],
       "answer": "Would you like some orange juice or a glass of water?",
-      "explanation": "Lời mời có lựa chọn: Would you like … or …?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like some orange juice or a glass of water?”."
     },
     {
       "id": 185,
@@ -1652,7 +1652,7 @@
       "question": "a Vietnamese / He / artist. / is /",
       "options": [],
       "answer": "He is a Vietnamese artist.",
-      "explanation": "S + be + a + quốc tịch + nghề nghiệp: a Vietnamese artist."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a Vietnamese artist”. Câu hoàn chỉnh: “He is a Vietnamese artist.”."
     },
     {
       "id": 187,
@@ -1673,14 +1673,14 @@
       "question": "make / model. / My little brother / a plane / can /",
       "options": [],
       "answer": "My little brother can make a plane model.",
-      "explanation": "S + can + V nguyên thể + tân ngữ: can make a plane model."
+      "explanation": "Câu kể: chủ ngữ “My little brother” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “make a plane model”. Câu hoàn chỉnh: “My little brother can make a plane model.”."
     },
     {
       "id": 190,
       "question": "My mother’s / is on / birthday / February. / 14th, /",
       "options": [],
       "answer": "My mother’s birthday is on 14th, February.",
-      "explanation": "Sinh nhật + on + ngày tháng: on 14th, February."
+      "explanation": "Câu kể: chủ ngữ “My mother’s birthday” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “on 14th, February”. Câu hoàn chỉnh: “My mother’s birthday is on 14th, February.”."
     },
     {
       "id": 191,

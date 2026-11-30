@@ -455,7 +455,7 @@
       "question": "Does/ like/ drinking/ coffee?/ Santa Claus/",
       "options": [],
       "answer": "Does Santa Claus like drinking coffee?",
-      "explanation": "Trong câu “Does Santa Claus like drinking coffee?”, đưa “Does” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Santa”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Santa Claus like drinking coffee?”."
     },
     {
       "id": 66,
@@ -469,28 +469,28 @@
       "question": "days/ a week./ in/ seven/ There are/",
       "options": [],
       "answer": "There are seven days in a week.",
-      "explanation": "Câu “There are seven days in a week” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “seven days in a week” mà câu nói tới. Câu hoàn chỉnh: “There are seven days in a week.”."
     },
     {
       "id": 68,
       "question": "eight/ pictures/ There are/ the classroom./ in/",
       "options": [],
       "answer": "There are eight pictures in the classroom.",
-      "explanation": "Câu “There are eight pictures in the classroom” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “eight pictures in the classroom” mà câu nói tới. Câu hoàn chỉnh: “There are eight pictures in the classroom.”."
     },
     {
       "id": 69,
       "question": "flowers/ There are/ in our/ school./ many/",
       "options": [],
       "answer": "There are many flowers in our school.",
-      "explanation": "Câu “There are many flowers in our school” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many flowers in our school” mà câu nói tới. Câu hoàn chỉnh: “There are many flowers in our school.”."
     },
     {
       "id": 70,
       "question": "What/ are/ on/ the shelf?/ those/",
       "options": [],
       "answer": "What are those on the shelf?",
-      "explanation": "Trong câu “What are those on the shelf?”, đặt từ hỏi “What” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “those on the shelf”. Câu hoàn chỉnh: “What are those on the shelf?”."
     },
     {
       "id": 71,
@@ -504,7 +504,7 @@
       "question": "There are/ lake./ in the/ many/ fish/",
       "options": [],
       "answer": "There are many fish in the lake.",
-      "explanation": "Câu “There are many fish in the lake” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many fish in the lake” mà câu nói tới. Câu hoàn chỉnh: “There are many fish in the lake.”."
     },
     {
       "id": 73,
@@ -518,14 +518,14 @@
       "question": "Peter/ subject/ What/ like best?/ does/",
       "options": [],
       "answer": "What subject does Peter like best?",
-      "explanation": "Trong câu “What subject does Peter like best?”, đặt từ hỏi “What” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Peter” và phần còn lại. Câu hoàn chỉnh: “What subject does Peter like best?”."
     },
     {
       "id": 75,
       "question": "your name,/ Loan?/ do you/ spell/ How/",
       "options": [],
       "answer": "How do you spell your name, Loan?",
-      "explanation": "Trong câu “How do you spell your name, Loan?”, đặt từ hỏi “How” ở đầu, rồi đến “do”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How do you spell your name, Loan?”."
     },
     {
       "id": 76,
@@ -539,14 +539,14 @@
       "question": "those/ are/ table?/ What/ the/ on/",
       "options": [],
       "answer": "What are those on the table?",
-      "explanation": "Trong câu “What are those on the table?”, đặt từ hỏi “What” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “those on the table”. Câu hoàn chỉnh: “What are those on the table?”."
     },
     {
       "id": 78,
       "question": "don’t/ your bedroom?/ Why/ you/ like/",
       "options": [],
       "answer": "Why don’t you like your bedroom?",
-      "explanation": "Trong câu “Why don’t you like your bedroom?”, đặt từ hỏi “Why” ở đầu, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don’t”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why don’t you like your bedroom?”."
     },
     {
       "id": 79,
@@ -560,14 +560,14 @@
       "question": "Do you/ like/ listening/ to/ music?/",
       "options": [],
       "answer": "Do you like listening to music?",
-      "explanation": "Trong câu “Do you like listening to music?”, đưa “Do” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like listening to music?”."
     },
     {
       "id": 81,
       "question": "does/ What/ Khai/ after work?/ do/",
       "options": [],
       "answer": "What does Khai do after work?",
-      "explanation": "Trong câu “What does Khai do after work?”, đặt từ hỏi “What” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “Khai do after work”. Câu hoàn chỉnh: “What does Khai do after work?”."
     },
     {
       "id": 82,
@@ -588,14 +588,14 @@
       "question": "like/ play/ Do you/ hide-and-seek?/ to/",
       "options": [],
       "answer": "Do you like to play hide-and-seek?",
-      "explanation": "Trong câu “Do you like to play hide-and-seek?”, đưa “Do” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like to play hide-and-seek?”."
     },
     {
       "id": 85,
       "question": "and Sarah/ playing/ are/ board games./ Linda/",
       "options": [],
       "answer": "Linda and Sarah are playing board games.",
-      "explanation": "Câu kể: chủ ngữ “Linda” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Linda and Sarah are playing board games.”."
+      "explanation": "Câu kể: chủ ngữ “Linda and Sarah” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “playing board games”. Câu hoàn chỉnh: “Linda and Sarah are playing board games.”."
     },
     {
       "id": 86,
@@ -609,7 +609,7 @@
       "question": "“Tom and Jerry”?/ you/ like/ Do/",
       "options": [],
       "answer": "Do you like “Tom and Jerry”?",
-      "explanation": "Trong câu “Do you like “Tom and Jerry”?”, đưa “Do” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like “Tom and Jerry”?”."
     },
     {
       "id": 88,
@@ -658,7 +658,7 @@
       "question": "like/ English?/ Alice/ does/ Why/",
       "options": [],
       "answer": "Why does Alice like English?",
-      "explanation": "Trong câu “Why does Alice like English?”, đặt từ hỏi “Why” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Alice” và phần còn lại. Câu hoàn chỉnh: “Why does Alice like English?”."
     },
     {
       "id": 95,
@@ -679,14 +679,14 @@
       "question": "does/ up?/ When/ get/ Hoang/",
       "options": [],
       "answer": "When does Hoang get up?",
-      "explanation": "Trong câu “When does Hoang get up?”, đặt từ hỏi “When” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Hoang” và phần còn lại. Câu hoàn chỉnh: “When does Hoang get up?”."
     },
     {
       "id": 98,
       "question": "Why/ bears?/ does/ Nam/ like/",
       "options": [],
       "answer": "Why does Nam like bears?",
-      "explanation": "Trong câu “Why does Nam like bears?”, đặt từ hỏi “Why” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Nam” và phần còn lại. Câu hoàn chỉnh: “Why does Nam like bears?”."
     },
     {
       "id": 99,
@@ -700,14 +700,14 @@
       "question": "English?/ Alice/ Why/ does/ like/",
       "options": [],
       "answer": "Why does Alice like English?",
-      "explanation": "Trong câu “Why does Alice like English?”, đặt từ hỏi “Why” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Alice” và phần còn lại. Câu hoàn chỉnh: “Why does Alice like English?”."
     },
     {
       "id": 101,
       "question": "chairs and a table/ are/ There/ eight/ in my dining room./",
       "options": [],
       "answer": "There are eight chairs and a table in my dining room.",
-      "explanation": "Câu “There are eight chairs and a table in my dining room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “eight chairs and a table in my dining room” mà câu nói tới. Câu hoàn chỉnh: “There are eight chairs and a table in my dining room.”."
     },
     {
       "id": 102,
@@ -721,21 +721,21 @@
       "question": "and/ in the living room./ There are/ one table/ five chairs/",
       "options": [],
       "answer": "There are five chairs and one table in the living room.",
-      "explanation": "Câu “There are five chairs and one table in the living room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “five chairs and one table in the living room” mà câu nói tới. Câu hoàn chỉnh: “There are five chairs and one table in the living room.”."
     },
     {
       "id": 104,
       "question": "eight/ are/ There/ in my dining room./ chairs and a table/",
       "options": [],
       "answer": "There are eight chairs and a table in my dining room.",
-      "explanation": "Câu “There are eight chairs and a table in my dining room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “eight chairs and a table in my dining room” mà câu nói tới. Câu hoàn chỉnh: “There are eight chairs and a table in my dining room.”."
     },
     {
       "id": 105,
       "question": "five chairs/ There are/ one table/ and/ in the living room./",
       "options": [],
       "answer": "There are five chairs and one table in the living room.",
-      "explanation": "Câu “There are five chairs and one table in the living room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “five chairs and one table in the living room” mà câu nói tới. Câu hoàn chỉnh: “There are five chairs and one table in the living room.”."
     },
     {
       "id": 106,
@@ -768,7 +768,7 @@
       "question": "four paintings/ and a big poster/ on/ There are/ the wall./",
       "options": [],
       "answer": "There are four paintings and a big poster on the wall.",
-      "explanation": "Câu “There are four paintings and a big poster on the wall” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “four paintings and a big poster on the wall” mà câu nói tới. Câu hoàn chỉnh: “There are four paintings and a big poster on the wall.”."
     },
     {
       "id": 110,
@@ -782,14 +782,14 @@
       "question": "Why does/ usually/ go to/ Jimmy/ the zoo?/",
       "options": [],
       "answer": "Why does Jimmy usually go to the zoo?",
-      "explanation": "Trong câu “Why does Jimmy usually go to the zoo?”, đặt từ hỏi “Why” ở đầu, rồi đến “does”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Jimmy” và phần còn lại. Câu hoàn chỉnh: “Why does Jimmy usually go to the zoo?”."
     },
     {
       "id": 112,
       "question": "in my dining room./ chairs and a table/ There/ are/ eight/",
       "options": [],
       "answer": "There are eight chairs and a table in my dining room.",
-      "explanation": "Câu “There are eight chairs and a table in my dining room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “eight chairs and a table in my dining room” mà câu nói tới. Câu hoàn chỉnh: “There are eight chairs and a table in my dining room.”."
     },
     {
       "id": 113,
@@ -808,7 +808,7 @@
       "question": "brother/ and sister?/ are/ Where/ your/",
       "options": [],
       "answer": "Where are your brother and sister?",
-      "explanation": "Trong câu “Where are your brother and sister?”, đặt từ hỏi “Where” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “your brother” và phần còn lại. Câu hoàn chỉnh: “Where are your brother and sister?”."
     },
     {
       "id": 115,
@@ -863,7 +863,7 @@
       "question": "chairs and a table/ There/ in my dining room./ eight/ are/",
       "options": [],
       "answer": "There are eight chairs and a table in my dining room.",
-      "explanation": "Câu “There are eight chairs and a table in my dining room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “eight chairs and a table in my dining room” mà câu nói tới. Câu hoàn chỉnh: “There are eight chairs and a table in my dining room.”."
     },
     {
       "id": 120,
@@ -882,7 +882,7 @@
       "question": "There are/ and/ five chairs/ one table/ in the living room./",
       "options": [],
       "answer": "There are five chairs and one table in the living room.",
-      "explanation": "Câu “There are five chairs and one table in the living room” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “five chairs and one table in the living room” mà câu nói tới. Câu hoàn chỉnh: “There are five chairs and one table in the living room.”."
     },
     {
       "id": 122,

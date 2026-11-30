@@ -7,7 +7,7 @@
       "question": "near London./ New York from/ flew to/ Gatwick Airport/ We/",
       "options": [],
       "answer": "We flew to New York from Gatwick Airport near London.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We flew to New York from Gatwick Airport near London.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “flew”, cuối cùng là phần bổ sung “to New York from Gatwick Airport near London”. Câu hoàn chỉnh: “We flew to New York from Gatwick Airport near London.”."
     },
     {
       "id": 2,
@@ -21,7 +21,7 @@
       "question": "Eating and talking/ recess in many countries./ with friends are/ ways of relaxing at/ the most common/",
       "options": [],
       "answer": "Eating and talking with friends are the most common ways of relaxing at recess in many countries.",
-      "explanation": "Câu kể: chủ ngữ “Eating” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Eating and talking with friends are the most common ways of relaxing at recess in many countries.”."
+      "explanation": "Câu kể: chủ ngữ “Eating and talking with friends” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “the most common ways of relaxing at recess in many countries”. Câu hoàn chỉnh: “Eating and talking with friends are the most common ways of relaxing at recess in many countries.”."
     },
     {
       "id": 4,
@@ -70,7 +70,7 @@
       "question": "healthy and / in / This lifestyle kept / us / shape./",
       "options": [],
       "answer": "This lifestyle kept us healthy and in shape.",
-      "explanation": "Câu kể: chủ ngữ “This lifestyle” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “This lifestyle kept us healthy and in shape.”."
+      "explanation": "Câu kể: chủ ngữ “This lifestyle” đứng đầu, tiếp theo là động từ “kept”, cuối cùng là phần bổ sung “us healthy and in shape”. Câu hoàn chỉnh: “This lifestyle kept us healthy and in shape.”."
     },
     {
       "id": 11,
@@ -301,7 +301,7 @@
       "question": "going to/ the library/ morning./ on Saturday/ I suggest/",
       "options": [],
       "answer": "I suggest going to the library on Saturday morning.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I suggest going to the library on Saturday morning.”."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “suggest”, cuối cùng là phần bổ sung “going to the library on Saturday morning”. Câu hoàn chỉnh: “I suggest going to the library on Saturday morning.”."
     },
     {
       "id": 44,
@@ -434,7 +434,7 @@
       "question": "a day does / Mr. David work in / For how / many hours / the factory?/",
       "options": [],
       "answer": "For how many hours a day does Mr. David work in the factory?",
-      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “For how many hours a day does Mr. David work in the factory?”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “For how many hours a day does Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “For how many hours a day does Mr. David work in the factory?”."
     },
     {
       "id": 63,
@@ -735,7 +735,7 @@
       "question": "restaurant./ at 7 o’clock/ I suggest leaving/ and having dinner/ at a roadside/",
       "options": [],
       "answer": "I suggest leaving at 7 o’clock and having dinner at a roadside restaurant.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I suggest leaving at 7 o’clock and having dinner at a roadside restaurant.”."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “suggest”, cuối cùng là phần bổ sung “leaving at 7 o’clock and having dinner at a roadside restaurant”. Câu hoàn chỉnh: “I suggest leaving at 7 o’clock and having dinner at a roadside restaurant.”."
     },
     {
       "id": 106,
@@ -763,7 +763,7 @@
       "question": "much time / around / wandering / the street./ We spent/",
       "options": [],
       "answer": "We spent much time wandering around the street.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We spent much time wandering around the street.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “spent”, cuối cùng là phần bổ sung “much time wandering around the street”. Câu hoàn chỉnh: “We spent much time wandering around the street.”."
     },
     {
       "id": 110,
@@ -791,7 +791,7 @@
       "question": "near London./ flew to/ We/ New York from/ Gatwick Airport/",
       "options": [],
       "answer": "We flew to New York from Gatwick Airport near London.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We flew to New York from Gatwick Airport near London.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “flew”, cuối cùng là phần bổ sung “to New York from Gatwick Airport near London”. Câu hoàn chỉnh: “We flew to New York from Gatwick Airport near London.”."
     },
     {
       "id": 114,
@@ -819,7 +819,7 @@
       "question": "for herself./ Lien spent/ two days/ the new dress/ making/",
       "options": [],
       "answer": "Lien spent two days making the new dress for herself.",
-      "explanation": "Câu kể: chủ ngữ “Lien” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Lien spent two days making the new dress for herself.”."
+      "explanation": "Câu kể: chủ ngữ “Lien” đứng đầu, tiếp theo là động từ “spent”, cuối cùng là phần bổ sung “two days making the new dress for herself”. Câu hoàn chỉnh: “Lien spent two days making the new dress for herself.”."
     },
     {
       "id": 118,
@@ -882,7 +882,7 @@
       "question": "encourage shoppers / used to / Music and / to buy more./ lighting are /",
       "options": [],
       "answer": "Music and lighting are used to encourage shoppers to buy more.",
-      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “Music”…, động từ chính là “buy”, sau đó mới đến phần bổ sung “more”. Câu hoàn chỉnh: “Music and lighting are used to encourage shoppers to buy more.”."
+      "explanation": "Câu kể: chủ ngữ “Music and lighting” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “used to encourage shoppers to buy more”. Câu hoàn chỉnh: “Music and lighting are used to encourage shoppers to buy more.”."
     },
     {
       "id": 127,
@@ -1120,7 +1120,7 @@
       "question": "Mr. David work in / a day does / the factory?/ For how / many hours /",
       "options": [],
       "answer": "For how many hours a day does Mr. David work in the factory?",
-      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “For how many hours a day does Mr. David work in the factory?”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “For how many hours a day does Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “For how many hours a day does Mr. David work in the factory?”."
     },
     {
       "id": 161,
@@ -1246,7 +1246,7 @@
       "question": "I hope/ What/ a nuisance!/ him again./ we won’t meet/",
       "options": [],
       "answer": "What a nuisance! I hope we won’t meet him again.",
-      "explanation": "Câu kể: chủ ngữ “What a nuisance! I hope we” đứng đầu, tiếp theo là “won’t”, cuối cùng là phần còn lại “meet him again”. Câu hoàn chỉnh: “What a nuisance! I hope we won’t meet him again.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What a nuisance!” đứng trước; câu sau: chủ ngữ “I hope we” đứng đầu, tiếp theo là “won’t”, cuối cùng là phần còn lại “meet him again”. Câu hoàn chỉnh: “What a nuisance! I hope we won’t meet him again.”."
     },
     {
       "id": 179,

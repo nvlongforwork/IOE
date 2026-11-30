@@ -356,7 +356,7 @@
       "question": "Sắp xếp: were in/ this/ My Mom and Dad/ afternoon./ the shop/",
       "options": [],
       "answer": "My Mom and Dad were in the shop this afternoon.",
-      "explanation": "Câu kể: chủ ngữ “My Mom” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My Mom and Dad were in the shop this afternoon.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 20."
+      "explanation": "Câu kể: chủ ngữ “My Mom and Dad” đứng đầu (chủ ngữ số nhiều nên dùng “were”), tiếp theo là “were”, cuối cùng là phần còn lại “in the shop this afternoon”. Câu hoàn chỉnh: “My Mom and Dad were in the shop this afternoon.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 20."
     },
     {
       "id": 34,
@@ -536,7 +536,7 @@
       "question": "Sắp xếp: sting you./ shouldn't play/ You/ because it may/ with the bee/",
       "options": [],
       "answer": "You shouldn't play with the bee because it may sting you.",
-      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “You shouldn't play with the bee”, vế sau “it may sting you”. Câu hoàn chỉnh: “You shouldn't play with the bee because it may sting you.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 128."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “shouldn't”), tiếp theo là “shouldn't”, cuối cùng là phần còn lại “play with the bee because it may sting you”. Câu hoàn chỉnh: “You shouldn't play with the bee because it may sting you.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 128."
     },
     {
       "id": 54,
@@ -1545,7 +1545,7 @@
       "question": "Sắp xếp: some more/ It will be/ very cold./ Put on/ warm clothes./",
       "options": [],
       "answer": "It will be very cold. Put on some more warm clothes.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “be very cold. Put on some more warm clothes”. Câu hoàn chỉnh: “It will be very cold. Put on some more warm clothes.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 106."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “It will be very cold” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Put” đứng ngay đầu câu, theo sau là “on some more warm clothes”. Câu hoàn chỉnh: “It will be very cold. Put on some more warm clothes.”. Nguồn đối chiếu: đề IOE gốc số 49, câu 106."
     },
     {
       "id": 171,
@@ -1628,7 +1628,7 @@
       "question": "Sắp xếp: all famous songs./ pop music. She/ can sing/ Linh enjoys/ listening to/",
       "options": [],
       "answer": "Linh enjoys listening to pop music. She can sing all famous songs.",
-      "explanation": "Câu kể: chủ ngữ “Linh enjoys listening to pop music. She” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “sing all famous songs”. Câu hoàn chỉnh: “Linh enjoys listening to pop music. She can sing all famous songs.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 87."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Linh enjoys listening to pop music” đứng trước; câu sau: chủ ngữ “She” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “sing all famous songs”. Câu hoàn chỉnh: “Linh enjoys listening to pop music. She can sing all famous songs.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 87."
     },
     {
       "id": 180,
@@ -1753,7 +1753,7 @@
       "question": "Sắp xếp: are going to/ My sister and I/ play tennis in/ on Saturday morning./ a school sports event/",
       "options": [],
       "answer": "My sister and I are going to play tennis in a school sports event on Saturday morning.",
-      "explanation": "Câu kể: chủ ngữ “My sister and I are going to” đứng đầu, tiếp theo là động từ “play”, cuối cùng là phần bổ sung “tennis in a school sports event on Saturday morning”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a school sports event on Saturday morning.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 141."
+      "explanation": "Câu kể: chủ ngữ “My sister and I” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to play tennis in a school sports event on Saturday morning”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a school sports event on Saturday morning.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 141."
     },
     {
       "id": 195,

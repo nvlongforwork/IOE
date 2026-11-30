@@ -42,7 +42,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: repaint our/ My father/ Tet./ and I will/ house before/",
       "options": [],
       "answer": "My father and I will repaint our house before Tet.",
-      "explanation": "Câu kể gồm hai vế nối bằng “before”: vế đầu “My father and I will repaint our house”, vế sau “Tet”. Câu hoàn chỉnh: “My father and I will repaint our house before Tet.”."
+      "explanation": "Câu kể: chủ ngữ “My father and I” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “repaint our house before Tet”. Câu hoàn chỉnh: “My father and I will repaint our house before Tet.”."
     },
     {
       "id": 7,
@@ -70,56 +70,56 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: tell me/ to the river/ the nearest way/ Could you/ please?/",
       "options": [],
       "answer": "Could you tell me the nearest way to the river please?",
-      "explanation": "Câu hoàn chỉnh: “Could you tell me the nearest way to the river please?”. Đây là câu hỏi; cần giữ trật tự hỏi phù hợp và đặt dấu hỏi ở cuối câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Could” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Could you tell me the nearest way to the river please?”."
     },
     {
       "id": 11,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: looks/ doesn’t/ it?/ It/ great,/",
       "options": [],
       "answer": "It looks great, doesn’t it?",
-      "explanation": "Câu hoàn chỉnh: “It looks great, doesn’t it?”. Đây là câu hỏi; cần giữ trật tự hỏi phù hợp và đặt dấu hỏi ở cuối câu."
+      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “It looks great, doesn’t it?”."
     },
     {
       "id": 12,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: for your/ holidays?/ every year/ to Sa Pa/ Do you go/",
       "options": [],
       "answer": "Do you go to Sa Pa every year for your holidays?",
-      "explanation": "Câu hoàn chỉnh: “Do you go to Sa Pa every year for your holidays?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you go to Sa Pa every year for your holidays?”."
     },
     {
       "id": 13,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a hat?/ and buy me/ the market/ Can you/ go to/",
       "options": [],
       "answer": "Can you go to the market and buy me a hat?",
-      "explanation": "Câu hoàn chỉnh: “Can you go to the market and buy me a hat?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you go to the market and buy me a hat?”."
     },
     {
       "id": 14,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a kilo of/ Does he/ beef and/ two oranges?/ need half/",
       "options": [],
       "answer": "Does he need half a kilo of beef and two oranges?",
-      "explanation": "Câu hoàn chỉnh: “Does he need half a kilo of beef and two oranges?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he need half a kilo of beef and two oranges?”."
     },
     {
       "id": 15,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: or banana?/ Which fruit/ like, apple/ do you/",
       "options": [],
       "answer": "Which fruit do you like, apple or banana?",
-      "explanation": "Câu hoàn chỉnh: “Which fruit do you like, apple or banana?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Which fruit do you like, apple or banana?”."
     },
     {
       "id": 16,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What time/ go/ home?/ does/ Mai/",
       "options": [],
       "answer": "What time does Mai go home?",
-      "explanation": "Câu hoàn chỉnh: “What time does Mai go home?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Mai” và phần còn lại. Câu hoàn chỉnh: “What time does Mai go home?”."
     },
     {
       "id": 17,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: go home?/ do/ you/ time/ What/",
       "options": [],
       "answer": "What time do you go home?",
-      "explanation": "Câu hoàn chỉnh: “What time do you go home?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What time do you go home?”."
     },
     {
       "id": 18,
@@ -133,42 +133,42 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ do/ every day?/ Nga/ does/",
       "options": [],
       "answer": "What does Nga do every day?",
-      "explanation": "Câu hoàn chỉnh: “What does Nga do every day?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “Nga do every day”. Câu hoàn chỉnh: “What does Nga do every day?”."
     },
     {
       "id": 20,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is/ your house?/ near/ What/ there/",
       "options": [],
       "answer": "What is there near your house?",
-      "explanation": "Câu hoàn chỉnh: “What is there near your house?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “there near your house”. Câu hoàn chỉnh: “What is there near your house?”."
     },
     {
       "id": 21,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: danger?/ in/ Why/ are/ wild animals/",
       "options": [],
       "answer": "Why are wild animals in danger?",
-      "explanation": "Câu hoàn chỉnh: “Why are wild animals in danger?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Why”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “wild” và phần còn lại. Câu hoàn chỉnh: “Why are wild animals in danger?”."
     },
     {
       "id": 22,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: now?/ do/ What/ your father/ does/",
       "options": [],
       "answer": "What does your father do now?",
-      "explanation": "Câu hoàn chỉnh: “What does your father do now?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your father do now”. Câu hoàn chỉnh: “What does your father do now?”."
     },
     {
       "id": 23,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Which/ in/ sport/ a ring?/ happens/",
       "options": [],
       "answer": "Which sport happens in a ring?",
-      "explanation": "Câu hoàn chỉnh: “Which sport happens in a ring?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “Which sport happens in a ring?”."
     },
     {
       "id": 24,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: to Hanoi?/ does/ travel/ he/ How/",
       "options": [],
       "answer": "How does he travel to Hanoi?",
-      "explanation": "Câu hoàn chỉnh: “How does he travel to Hanoi?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “he” và phần còn lại. Câu hoàn chỉnh: “How does he travel to Hanoi?”."
     },
     {
       "id": 25,
@@ -182,28 +182,28 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: work for?/ company/ Which/ he/ does/",
       "options": [],
       "answer": "Which company does he work for?",
-      "explanation": "Câu hoàn chỉnh: “Which company does he work for?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “he” và phần còn lại. Câu hoàn chỉnh: “Which company does he work for?”."
     },
     {
       "id": 27,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How/ is your/ little/ old/ sister?/",
       "options": [],
       "answer": "How old is your little sister?",
-      "explanation": "Câu hoàn chỉnh: “How old is your little sister?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your little” và phần còn lại. Câu hoàn chỉnh: “How old is your little sister?”."
     },
     {
       "id": 28,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: name?/ is/ Hoang’s/ middle/ What/",
       "options": [],
       "answer": "What is Hoang’s middle name?",
-      "explanation": "Câu hoàn chỉnh: “What is Hoang’s middle name?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “Hoang’s middle name”. Câu hoàn chỉnh: “What is Hoang’s middle name?”."
     },
     {
       "id": 29,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: the/ on/ are/ What books/ left?/",
       "options": [],
       "answer": "What books are on the left?",
-      "explanation": "Câu hoàn chỉnh: “What books are on the left?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “on” và phần còn lại. Câu hoàn chỉnh: “What books are on the left?”."
     },
     {
       "id": 30,
@@ -217,35 +217,35 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: summer holiday?/ long/ is/ How/ your/",
       "options": [],
       "answer": "How long is your summer holiday?",
-      "explanation": "Câu hoàn chỉnh: “How long is your summer holiday?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your summer” và phần còn lại. Câu hoàn chỉnh: “How long is your summer holiday?”."
     },
     {
       "id": 32,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: finish?/ do/ your/ What time/ classes/",
       "options": [],
       "answer": "What time do your classes finish?",
-      "explanation": "Câu hoàn chỉnh: “What time do your classes finish?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “your classes” và phần còn lại. Câu hoàn chỉnh: “What time do your classes finish?”."
     },
     {
       "id": 33,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How/ drink/ a hot/ now?/ about/",
       "options": [],
       "answer": "How about a hot drink now?",
-      "explanation": "Câu hoàn chỉnh: “How about a hot drink now?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “How about a hot drink now?”."
     },
     {
       "id": 34,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ telephone/ Cassie’s/ number?/ is/",
       "options": [],
       "answer": "What is Cassie’s telephone number?",
-      "explanation": "Câu hoàn chỉnh: “What is Cassie’s telephone number?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “Cassie’s telephone number”. Câu hoàn chỉnh: “What is Cassie’s telephone number?”."
     },
     {
       "id": 35,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is/ now?/ How/ old/ Miss Lien/",
       "options": [],
       "answer": "How old is Miss Lien now?",
-      "explanation": "Câu hoàn chỉnh: “How old is Miss Lien now?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Miss” và phần còn lại. Câu hoàn chỉnh: “How old is Miss Lien now?”."
     },
     {
       "id": 36,
@@ -259,21 +259,21 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: they do/ in their/ free time?/ What do/",
       "options": [],
       "answer": "What do they do in their free time?",
-      "explanation": "Câu hoàn chỉnh: “What do they do in their free time?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “they do in their free time”. Câu hoàn chỉnh: “What do they do in their free time?”."
     },
     {
       "id": 38,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: do/ Which/ you/ school/ go to?/",
       "options": [],
       "answer": "Which school do you go to?",
-      "explanation": "Câu hoàn chỉnh: “Which school do you go to?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Which school do you go to?”."
     },
     {
       "id": 39,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: play/ does Kim/ Who/ with?/ football/",
       "options": [],
       "answer": "Who does Kim play football with?",
-      "explanation": "Câu hoàn chỉnh: “Who does Kim play football with?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “Kim play football with”. Câu hoàn chỉnh: “Who does Kim play football with?”."
     },
     {
       "id": 40,
@@ -287,63 +287,63 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Maths exercises/ he is good/ well because/ at Maths./ He can do/",
       "options": [],
       "answer": "He can do Maths exercises well because he is good at Maths.",
-      "explanation": "Câu hoàn chỉnh: “He can do Maths exercises well because he is good at Maths”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “do Maths exercises well because he is good at Maths”. Câu hoàn chỉnh: “He can do Maths exercises well because he is good at Maths.”."
     },
     {
       "id": 42,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ is/ of Mount/ the height/ Everest?/",
       "options": [],
       "answer": "What is the height of Mount Everest?",
-      "explanation": "Câu hoàn chỉnh: “What is the height of Mount Everest?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the height of Mount Everest”. Câu hoàn chỉnh: “What is the height of Mount Everest?”."
     },
     {
       "id": 43,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ do you study/ in/ class?/ Geography/",
       "options": [],
       "answer": "What do you study in Geography class?",
-      "explanation": "Câu hoàn chỉnh: “What do you study in Geography class?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you study in Geography class”. Câu hoàn chỉnh: “What do you study in Geography class?”."
     },
     {
       "id": 44,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a bowl/ of noodle?/ How/ is/ much/",
       "options": [],
       "answer": "How much is a bowl of noodle?",
-      "explanation": "Câu hoàn chỉnh: “How much is a bowl of noodle?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “a bowl” và phần còn lại. Câu hoàn chỉnh: “How much is a bowl of noodle?”."
     },
     {
       "id": 45,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How/ last?/ long does/ match/ a football/",
       "options": [],
       "answer": "How long does a football match last?",
-      "explanation": "Câu hoàn chỉnh: “How long does a football match last?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “a football” và phần còn lại. Câu hoàn chỉnh: “How long does a football match last?”."
     },
     {
       "id": 46,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How much/ of lemon/ does a glass/ juice cost?/",
       "options": [],
       "answer": "How much does a glass of lemon juice cost?",
-      "explanation": "Câu hoàn chỉnh: “How much does a glass of lemon juice cost?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “a glass” và phần còn lại. Câu hoàn chỉnh: “How much does a glass of lemon juice cost?”."
     },
     {
       "id": 47,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: was/ What/ with you/ yesterday?/ the matter/",
       "options": [],
       "answer": "What was the matter with you yesterday?",
-      "explanation": "Câu hoàn chỉnh: “What was the matter with you yesterday?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “was”, rồi đến phần còn lại “the matter with you yesterday”. Câu hoàn chỉnh: “What was the matter with you yesterday?”."
     },
     {
       "id": 48,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is/ His sister/ he calls./ when/ out/",
       "options": [],
       "answer": "His sister is out when he calls.",
-      "explanation": "Câu hoàn chỉnh: “His sister is out when he calls”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “His sister” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “out when he calls”. Câu hoàn chỉnh: “His sister is out when he calls.”."
     },
     {
       "id": 49,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: parents/ your/ Where are/ at/ the moment?/",
       "options": [],
       "answer": "Where are your parents at the moment?",
-      "explanation": "Câu hoàn chỉnh: “Where are your parents at the moment?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Where”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “your parents” và phần còn lại. Câu hoàn chỉnh: “Where are your parents at the moment?”."
     },
     {
       "id": 50,
@@ -357,14 +357,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What do you/ of/ think/ playing/ sports?/",
       "options": [],
       "answer": "What do you think of playing sports?",
-      "explanation": "Câu hoàn chỉnh: “What do you think of playing sports?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you think of playing sports”. Câu hoàn chỉnh: “What do you think of playing sports?”."
     },
     {
       "id": 52,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Miss Ngan/ travel/ does/ to work?/ How/",
       "options": [],
       "answer": "How does Miss Ngan travel to work?",
-      "explanation": "Câu hoàn chỉnh: “How does Miss Ngan travel to work?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Miss” và phần còn lại. Câu hoàn chỉnh: “How does Miss Ngan travel to work?”."
     },
     {
       "id": 53,
@@ -385,28 +385,28 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: listen to/ she/ does/ music?/ How often/",
       "options": [],
       "answer": "How often does she listen to music?",
-      "explanation": "Câu hoàn chỉnh: “How often does she listen to music?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “she” và phần còn lại. Câu hoàn chỉnh: “How often does she listen to music?”."
     },
     {
       "id": 56,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What time/ up?/ usually get/ you/ do/",
       "options": [],
       "answer": "What time do you usually get up?",
-      "explanation": "Câu hoàn chỉnh: “What time do you usually get up?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What time do you usually get up?”."
     },
     {
       "id": 57,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: apples?/ What is/ the price/ these/ of/",
       "options": [],
       "answer": "What is the price of these apples?",
-      "explanation": "Câu hoàn chỉnh: “What is the price of these apples?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the price of these apples”. Câu hoàn chỉnh: “What is the price of these apples?”."
     },
     {
       "id": 58,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: like/ the artist/ Who is/ best?/ you/",
       "options": [],
       "answer": "Who is the artist you like best?",
-      "explanation": "Câu hoàn chỉnh: “Who is the artist you like best?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the artist you like best”. Câu hoàn chỉnh: “Who is the artist you like best?”."
     },
     {
       "id": 59,
@@ -420,35 +420,35 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a tube of/ need a bar/ toothpaste now?/ of soap and/ Do you/",
       "options": [],
       "answer": "Do you need a bar of soap and a tube of toothpaste now?",
-      "explanation": "Câu hoàn chỉnh: “Do you need a bar of soap and a tube of toothpaste now?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you need a bar of soap and a tube of toothpaste now?”."
     },
     {
       "id": 61,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Who is/ in/ the tallest/ your family?/ member/",
       "options": [],
       "answer": "Who is the tallest member in your family?",
-      "explanation": "Câu hoàn chỉnh: “Who is the tallest member in your family?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the tallest member in your family”. Câu hoàn chỉnh: “Who is the tallest member in your family?”."
     },
     {
       "id": 62,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How heavy/ at birth?/ a baby/ elephant/ is/",
       "options": [],
       "answer": "How heavy is a baby elephant at birth?",
-      "explanation": "Câu hoàn chỉnh: “How heavy is a baby elephant at birth?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “a baby” và phần còn lại. Câu hoàn chỉnh: “How heavy is a baby elephant at birth?”."
     },
     {
       "id": 63,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: this weekend?/ picnic/ for a/ How about/ going/",
       "options": [],
       "answer": "How about going for a picnic this weekend?",
-      "explanation": "Câu hoàn chỉnh: “How about going for a picnic this weekend?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “How about going for a picnic this weekend?”."
     },
     {
       "id": 64,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: here?/ from/ post office/ the nearest/ Where is/",
       "options": [],
       "answer": "Where is the nearest post office from here?",
-      "explanation": "Câu hoàn chỉnh: “Where is the nearest post office from here?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Where”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “the nearest” và phần còn lại. Câu hoàn chỉnh: “Where is the nearest post office from here?”."
     },
     {
       "id": 65,
@@ -462,112 +462,112 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: I get/ people smoke/ restaurants./ annoyed when/ in/",
       "options": [],
       "answer": "I get annoyed when people smoke in restaurants.",
-      "explanation": "Câu hoàn chỉnh: “I get annoyed when people smoke in restaurants”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể gồm hai vế nối bằng “when”: vế đầu “I get annoyed”, vế sau “people smoke in restaurants”. Câu hoàn chỉnh: “I get annoyed when people smoke in restaurants.”."
     },
     {
       "id": 67,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ the height/ is/ Bach Ma?/ of Mount/",
       "options": [],
       "answer": "What is the height of Mount Bach Ma?",
-      "explanation": "Câu hoàn chỉnh: “What is the height of Mount Bach Ma?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the height of Mount Bach Ma”. Câu hoàn chỉnh: “What is the height of Mount Bach Ma?”."
     },
     {
       "id": 68,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: people/ in/ How many/ are there/ your family?/",
       "options": [],
       "answer": "How many people are there in your family?",
-      "explanation": "Câu hoàn chỉnh: “How many people are there in your family?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many people are there in your family?”."
     },
     {
       "id": 69,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: are two/ juice?/ orange/ How much/ bottles of/",
       "options": [],
       "answer": "How much are two bottles of orange juice?",
-      "explanation": "Câu hoàn chỉnh: “How much are two bottles of orange juice?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “two bottles” và phần còn lại. Câu hoàn chỉnh: “How much are two bottles of orange juice?”."
     },
     {
       "id": 70,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: do in/ time?/ your free/ What do/ you/",
       "options": [],
       "answer": "What do you do in your free time?",
-      "explanation": "Câu hoàn chỉnh: “What do you do in your free time?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you do in your free time”. Câu hoàn chỉnh: “What do you do in your free time?”."
     },
     {
       "id": 71,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: your/ you do/ English?/ to improve/ What do/",
       "options": [],
       "answer": "What do you do to improve your English?",
-      "explanation": "Câu hoàn chỉnh: “What do you do to improve your English?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you do to improve your English”. Câu hoàn chỉnh: “What do you do to improve your English?”."
     },
     {
       "id": 72,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: have a picnic/ his friends/ near the lake./ are going to/ Minh and/",
       "options": [],
       "answer": "Minh and his friends are going to have a picnic near the lake.",
-      "explanation": "Câu kể: chủ ngữ “Minh and his friends are going to” đứng đầu, tiếp theo là động từ “have”, cuối cùng là phần bổ sung “a picnic near the lake”. Câu hoàn chỉnh: “Minh and his friends are going to have a picnic near the lake.”."
+      "explanation": "Câu kể: chủ ngữ “Minh and his friends” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to have a picnic near the lake”. Câu hoàn chỉnh: “Minh and his friends are going to have a picnic near the lake.”."
     },
     {
       "id": 73,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: going/ Where is Jane/ hang/ those pictures?/ to/",
       "options": [],
       "answer": "Where is Jane going to hang those pictures?",
-      "explanation": "Câu hoàn chỉnh: “Where is Jane going to hang those pictures?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Where”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Jane” và phần còn lại. Câu hoàn chỉnh: “Where is Jane going to hang those pictures?”."
     },
     {
       "id": 74,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Who is/ new teacher/ at/ Andre’s/ school?/",
       "options": [],
       "answer": "Who is Andre’s new teacher at school?",
-      "explanation": "Câu hoàn chỉnh: “Who is Andre’s new teacher at school?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “Andre’s new teacher at school”. Câu hoàn chỉnh: “Who is Andre’s new teacher at school?”."
     },
     {
       "id": 75,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How much/ does/ a bowl of/ cost?/ noodle/",
       "options": [],
       "answer": "How much does a bowl of noodle cost?",
-      "explanation": "Câu hoàn chỉnh: “How much does a bowl of noodle cost?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “a bowl” và phần còn lại. Câu hoàn chỉnh: “How much does a bowl of noodle cost?”."
     },
     {
       "id": 76,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How long/ the/ is/ Great Wall/ of China?/",
       "options": [],
       "answer": "How long is the Great Wall of China?",
-      "explanation": "Câu hoàn chỉnh: “How long is the Great Wall of China?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “the Great” và phần còn lại. Câu hoàn chỉnh: “How long is the Great Wall of China?”."
     },
     {
       "id": 77,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Olympic Games/ did the/ Where/ take place?/ 2018 Winter/",
       "options": [],
       "answer": "Where did the 2018 Winter Olympic Games take place?",
-      "explanation": "Câu hoàn chỉnh: “Where did the 2018 Winter Olympic Games take place?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Where”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “the 2018” và phần còn lại. Câu hoàn chỉnh: “Where did the 2018 Winter Olympic Games take place?”."
     },
     {
       "id": 78,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: because he rode/ so fast./ off his bike/ Jim fell/ and broke his arm/",
       "options": [],
       "answer": "Jim fell off his bike and broke his arm because he rode so fast.",
-      "explanation": "Câu hoàn chỉnh: “Jim fell off his bike and broke his arm because he rode so fast”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “Jim fell off his bike and broke his arm”, vế sau “he rode so fast”. Câu hoàn chỉnh: “Jim fell off his bike and broke his arm because he rode so fast.”."
     },
     {
       "id": 79,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: ever/ pizza?/ you/ Have/ eaten/",
       "options": [],
       "answer": "Have you ever eaten pizza?",
-      "explanation": "Câu hoàn chỉnh: “Have you ever eaten pizza?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you ever eaten pizza?”."
     },
     {
       "id": 80,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: you/ ever/ karaoke?/ sung/ Have/",
       "options": [],
       "answer": "Have you ever sung karaoke?",
-      "explanation": "Câu hoàn chỉnh: “Have you ever sung karaoke?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you ever sung karaoke?”."
     },
     {
       "id": 81,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: toothpaste?/ you/ have/ Do/ any/",
       "options": [],
       "answer": "Do you have any toothpaste?",
-      "explanation": "Câu hoàn chỉnh: “Do you have any toothpaste?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you have any toothpaste?”."
     },
     {
       "id": 82,
@@ -595,49 +595,49 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: when it/ is raining./ We can/ play/ outdoor games/",
       "options": [],
       "answer": "We can play outdoor games when it is raining.",
-      "explanation": "Câu hoàn chỉnh: “We can play outdoor games when it is raining”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “play outdoor games when it is raining”. Câu hoàn chỉnh: “We can play outdoor games when it is raining.”."
     },
     {
       "id": 86,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Do you/ the Long Bien Bridge?/ know/ designed/ who/",
       "options": [],
       "answer": "Do you know who designed the Long Bien Bridge?",
-      "explanation": "Câu hoàn chỉnh: “Do you know who designed the Long Bien Bridge?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you know who designed the Long Bien Bridge?”."
     },
     {
       "id": 87,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: of a box/ of/ chocolates?/ What is/ the price/",
       "options": [],
       "answer": "What is the price of a box of chocolates?",
-      "explanation": "Câu hoàn chỉnh: “What is the price of a box of chocolates?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the price of a box of chocolates”. Câu hoàn chỉnh: “What is the price of a box of chocolates?”."
     },
     {
       "id": 88,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: there in your/ How many/ rubbers/ school bag?/ are/",
       "options": [],
       "answer": "How many rubbers are there in your school bag?",
-      "explanation": "Câu hoàn chỉnh: “How many rubbers are there in your school bag?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many rubbers are there in your school bag?”."
     },
     {
       "id": 89,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: in the morning?/ five/ going at/ Where is/ Quang/",
       "options": [],
       "answer": "Where is Quang going at five in the morning?",
-      "explanation": "Câu hoàn chỉnh: “Where is Quang going at five in the morning?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Where”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Quang” và phần còn lại. Câu hoàn chỉnh: “Where is Quang going at five in the morning?”."
     },
     {
       "id": 90,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: tell me/ play table/ how to/ tennis?/ Can you/",
       "options": [],
       "answer": "Can you tell me how to play table tennis?",
-      "explanation": "Câu hoàn chỉnh: “Can you tell me how to play table tennis?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you tell me how to play table tennis?”."
     },
     {
       "id": 91,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Who does/ with?/ theater/ the movie/ she go to/",
       "options": [],
       "answer": "Who does she go to the movie theater with?",
-      "explanation": "Câu hoàn chỉnh: “Who does she go to the movie theater with?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “she go to the movie theater with”. Câu hoàn chỉnh: “Who does she go to the movie theater with?”."
     },
     {
       "id": 92,
@@ -665,91 +665,91 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: week do/ How many/ you play/ badminton?/ times a/",
       "options": [],
       "answer": "How many times a week do you play badminton?",
-      "explanation": "Câu hoàn chỉnh: “How many times a week do you play badminton?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many times a week do you play badminton?”."
     },
     {
       "id": 96,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: do you/ see/ go to/ How often/ the doctor?/",
       "options": [],
       "answer": "How often do you go to see the doctor?",
-      "explanation": "Câu hoàn chỉnh: “How often do you go to see the doctor?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you go to see the doctor?”."
     },
     {
       "id": 97,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: first/ walked on/ know who/ Do you/ the Moon?/",
       "options": [],
       "answer": "Do you know who first walked on the Moon?",
-      "explanation": "Câu hoàn chỉnh: “Do you know who first walked on the Moon?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you know who first walked on the Moon?”."
     },
     {
       "id": 98,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: in your/ doing/ spare time?/ What do you/ prefer/",
       "options": [],
       "answer": "What do you prefer doing in your spare time?",
-      "explanation": "Câu hoàn chỉnh: “What do you prefer doing in your spare time?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you prefer doing in your spare time”. Câu hoàn chỉnh: “What do you prefer doing in your spare time?”."
     },
     {
       "id": 99,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: When you/ you must/ the road,/ cross/ be careful./",
       "options": [],
       "answer": "When you cross the road, you must be careful.",
-      "explanation": "Câu hoàn chỉnh: “When you cross the road, you must be careful”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “When”: “When you cross the road”; sau dấu phẩy mới đến vế chính “you must be careful”. Câu hoàn chỉnh: “When you cross the road, you must be careful.”."
     },
     {
       "id": 100,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: hours/ How many/ do you watch/ TV?/ a day/",
       "options": [],
       "answer": "How many hours a day do you watch TV?",
-      "explanation": "Câu hoàn chỉnh: “How many hours a day do you watch TV?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many hours a day do you watch TV?”."
     },
     {
       "id": 101,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: orange cost?/ and an/ a cake/ do/ How much/",
       "options": [],
       "answer": "How much do a cake and an orange cost?",
-      "explanation": "Câu hoàn chỉnh: “How much do a cake and an orange cost?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “a cake” và phần còn lại. Câu hoàn chỉnh: “How much do a cake and an orange cost?”."
     },
     {
       "id": 102,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: festival in/ What is/ your country?/ important/ the most/",
       "options": [],
       "answer": "What is the most important festival in your country?",
-      "explanation": "Câu hoàn chỉnh: “What is the most important festival in your country?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the most important festival in your country”. Câu hoàn chỉnh: “What is the most important festival in your country?”."
     },
     {
       "id": 103,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: find/ in a library?/ How/ a book/ do you/",
       "options": [],
       "answer": "How do you find a book in a library?",
-      "explanation": "Câu hoàn chỉnh: “How do you find a book in a library?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How do you find a book in a library?”."
     },
     {
       "id": 104,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: on Friday?/ Math/ Lan/ Does/ have/",
       "options": [],
       "answer": "Does Lan have Math on Friday?",
-      "explanation": "Câu hoàn chỉnh: “Does Lan have Math on Friday?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Lan”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Lan have Math on Friday?”."
     },
     {
       "id": 105,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: be/ free/ tomorrow/ afternoon?/ Will you/",
       "options": [],
       "answer": "Will you be free tomorrow afternoon?",
-      "explanation": "Câu hoàn chỉnh: “Will you be free tomorrow afternoon?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will you be free tomorrow afternoon?”."
     },
     {
       "id": 106,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: been/ ever/ France?/ to/ Have you/",
       "options": [],
       "answer": "Have you ever been to France?",
-      "explanation": "Câu hoàn chỉnh: “Have you ever been to France?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you ever been to France?”."
     },
     {
       "id": 107,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: you/ your report/ finished/ Have/ yet?/",
       "options": [],
       "answer": "Have you finished your report yet?",
-      "explanation": "Câu hoàn chỉnh: “Have you finished your report yet?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you finished your report yet?”."
     },
     {
       "id": 108,
@@ -763,7 +763,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: they cross/ Children/ must be very/ careful when/ the roads./",
       "options": [],
       "answer": "Children must be very careful when they cross the roads.",
-      "explanation": "Câu hoàn chỉnh: “Children must be very careful when they cross the roads”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “Children” đứng đầu, tiếp theo là “must”, cuối cùng là phần còn lại “be very careful when they cross the roads”. Câu hoàn chỉnh: “Children must be very careful when they cross the roads.”."
     },
     {
       "id": 110,
@@ -784,126 +784,126 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: When we/ colorful tents./ we usually/ go camping,/ bring our/",
       "options": [],
       "answer": "When we go camping, we usually bring our colorful tents.",
-      "explanation": "Câu hoàn chỉnh: “When we go camping, we usually bring our colorful tents”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “When”: “When we go camping”; sau dấu phẩy mới đến vế chính “we usually bring our colorful tents”. Câu hoàn chỉnh: “When we go camping, we usually bring our colorful tents.”."
     },
     {
       "id": 113,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: work for?/ company/ do Mr. Kien/ Which/ and Mr. Long/",
       "options": [],
       "answer": "Which company do Mr. Kien and Mr. Long work for?",
-      "explanation": "Câu hoàn chỉnh: “Which company do Mr. Kien and Mr. Long work for?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Đáp án gồm 3 câu. Phần mở đầu “Which company do Mr. Kien and Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Which company do Mr. Kien and Mr. Long work for?”."
     },
     {
       "id": 114,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: she do with/ morning?/ What does/ her classmates/ on Sunday/",
       "options": [],
       "answer": "What does she do with her classmates on Sunday morning?",
-      "explanation": "Câu hoàn chỉnh: “What does she do with her classmates on Sunday morning?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “she do with her classmates on Sunday morning”. Câu hoàn chỉnh: “What does she do with her classmates on Sunday morning?”."
     },
     {
       "id": 115,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: old school?/ different/ How/ is/ her new school from her/",
       "options": [],
       "answer": "How different is her new school from her old school?",
-      "explanation": "Câu hoàn chỉnh: “How different is her new school from her old school?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “her new” và phần còn lại. Câu hoàn chỉnh: “How different is her new school from her old school?”."
     },
     {
       "id": 116,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: you make/ How many/ in the last/ exercise?/ mistakes did/",
       "options": [],
       "answer": "How many mistakes did you make in the last exercise?",
-      "explanation": "Câu hoàn chỉnh: “How many mistakes did you make in the last exercise?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many mistakes did you make in the last exercise?”."
     },
     {
       "id": 117,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: you/ a movie?/ Would/ to see/ like/",
       "options": [],
       "answer": "Would you like to see a movie?",
-      "explanation": "Câu hoàn chỉnh: “Would you like to see a movie?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like to see a movie?”."
     },
     {
       "id": 118,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: to/ cycle/ discover/ the city?/ Will she/",
       "options": [],
       "answer": "Will she cycle to discover the city?",
-      "explanation": "Câu hoàn chỉnh: “Will she cycle to discover the city?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will she cycle to discover the city?”."
     },
     {
       "id": 119,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: me tonight?/ Would you/ there with/ like to go/",
       "options": [],
       "answer": "Would you like to go there with me tonight?",
-      "explanation": "Câu hoàn chỉnh: “Would you like to go there with me tonight?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like to go there with me tonight?”."
     },
     {
       "id": 120,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a cup/ like/ you/ of tea?/ Would/",
       "options": [],
       "answer": "Would you like a cup of tea?",
-      "explanation": "Câu hoàn chỉnh: “Would you like a cup of tea?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like a cup of tea?”."
     },
     {
       "id": 121,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Have you/ ever/ elephant/ ridden an/ before?/",
       "options": [],
       "answer": "Have you ever ridden an elephant before?",
-      "explanation": "Câu hoàn chỉnh: “Have you ever ridden an elephant before?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you ever ridden an elephant before?”."
     },
     {
       "id": 122,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Are you/ take/ photos?/ going to/ some/",
       "options": [],
       "answer": "Are you going to take some photos?",
-      "explanation": "Câu hoàn chỉnh: “Are you going to take some photos?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you going to take some photos?”."
     },
     {
       "id": 123,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Should/ I/ week?/ do/ yoga twice a/",
       "options": [],
       "answer": "Should I do yoga twice a week?",
-      "explanation": "Câu hoàn chỉnh: “Should I do yoga twice a week?”. Đây là câu hỏi; cần giữ trật tự hỏi phù hợp và đặt dấu hỏi ở cuối câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Should” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Should I do yoga twice a week?”."
     },
     {
       "id": 124,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: take/ photos?/ some/ going to/ Is Thuan/",
       "options": [],
       "answer": "Is Thuan going to take some photos?",
-      "explanation": "Câu hoàn chỉnh: “Is Thuan going to take some photos?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Thuan”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Thuan going to take some photos?”."
     },
     {
       "id": 125,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: been/ to all/ places?/ Have you/ these/",
       "options": [],
       "answer": "Have you been to all these places?",
-      "explanation": "Câu hoàn chỉnh: “Have you been to all these places?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Have” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Have you been to all these places?”."
     },
     {
       "id": 126,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Will/ ride/ you/ a bike/ with me?/",
       "options": [],
       "answer": "Will you ride a bike with me?",
-      "explanation": "Câu hoàn chỉnh: “Will you ride a bike with me?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will you ride a bike with me?”."
     },
     {
       "id": 127,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: in your country?/ for children/ TV channels/ How many/ are there/",
       "options": [],
       "answer": "How many TV channels for children are there in your country?",
-      "explanation": "Câu hoàn chỉnh: “How many TV channels for children are there in your country?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many TV channels for children are there in your country?”."
     },
     {
       "id": 128,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: want for/ How much/ coffee?/ sugar do you/ a cup of/",
       "options": [],
       "answer": "How much sugar do you want for a cup of coffee?",
-      "explanation": "Câu hoàn chỉnh: “How much sugar do you want for a cup of coffee?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How much sugar do you want for a cup of coffee?”."
     },
     {
       "id": 129,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Mr. Clark/ he works./ when/ stays all day/ in his room/",
       "options": [],
       "answer": "Mr. Clark stays all day in his room when he works.",
-      "explanation": "Câu hoàn chỉnh: “Mr. Clark stays all day in his room when he works”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: câu kể gồm hai vế nối bằng “when”: vế đầu “Clark stays all day in his room”, vế sau “he works”. Câu hoàn chỉnh: “Mr. Clark stays all day in his room when he works.”."
     },
     {
       "id": 130,
@@ -917,112 +917,112 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: before/ lock the door/ going to school./ Don’t/ forget to/",
       "options": [],
       "answer": "Don’t forget to lock the door before going to school.",
-      "explanation": "Câu hoàn chỉnh: “Don’t forget to lock the door before going to school”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh phủ định: “Don’t” đứng đầu, ngay sau là động từ nguyên mẫu “forget”, rồi đến phần còn lại “to lock the door before going to school”. Câu hoàn chỉnh: “Don’t forget to lock the door before going to school.”."
     },
     {
       "id": 132,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: we are having/ see you/ now because/ a meeting./ We can’t/",
       "options": [],
       "answer": "We can’t see you now because we are having a meeting.",
-      "explanation": "Câu hoàn chỉnh: “We can’t see you now because we are having a meeting”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “’t see you now because we are having a meeting”. Câu hoàn chỉnh: “We can’t see you now because we are having a meeting.”."
     },
     {
       "id": 133,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: hardly/ like it much./ Her son/ because he doesn’t/ goes camping/",
       "options": [],
       "answer": "Her son hardly goes camping because he doesn’t like it much.",
-      "explanation": "Câu hoàn chỉnh: “Her son hardly goes camping because he doesn’t like it much”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “Her son hardly goes camping”, vế sau “he doesn’t like it much”. Câu hoàn chỉnh: “Her son hardly goes camping because he doesn’t like it much.”."
     },
     {
       "id": 134,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: too dark/ anything/ in here./ because it is/ I can’t see/",
       "options": [],
       "answer": "I can’t see anything because it is too dark in here.",
-      "explanation": "Câu hoàn chỉnh: “I can’t see anything because it is too dark in here”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “’t see anything because it is too dark in here”. Câu hoàn chỉnh: “I can’t see anything because it is too dark in here.”."
     },
     {
       "id": 135,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: ever asked/ Has/ you for/ anyone/ your opinion?/",
       "options": [],
       "answer": "Has anyone ever asked you for your opinion?",
-      "explanation": "Câu hoàn chỉnh: “Has anyone ever asked you for your opinion?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Has” được đảo lên đầu câu, đứng trước chủ ngữ “anyone”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Has anyone ever asked you for your opinion?”."
     },
     {
       "id": 136,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: think/ you have/ lifestyle?/ a healthy/ Do you/",
       "options": [],
       "answer": "Do you think you have a healthy lifestyle?",
-      "explanation": "Câu hoàn chỉnh: “Do you think you have a healthy lifestyle?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you think you have a healthy lifestyle?”."
     },
     {
       "id": 137,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: face and a/ big nose?/ have a long/ Does she/",
       "options": [],
       "answer": "Does she have a long face and a big nose?",
-      "explanation": "Câu hoàn chỉnh: “Does she have a long face and a big nose?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does she have a long face and a big nose?”."
     },
     {
       "id": 138,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: going to/ Are they/ tonight?/ home/ stay at/",
       "options": [],
       "answer": "Are they going to stay at home tonight?",
-      "explanation": "Câu hoàn chỉnh: “Are they going to stay at home tonight?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “they”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are they going to stay at home tonight?”."
     },
     {
       "id": 139,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How much/ mail a letter/ cost to/ does it/ to the USA?/",
       "options": [],
       "answer": "How much does it cost to mail a letter to the USA?",
-      "explanation": "Câu hoàn chỉnh: “How much does it cost to mail a letter to the USA?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “How much does it cost to mail a letter to the USA?”."
     },
     {
       "id": 140,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: please?/ tell me/ to the police station,/ Could you/ how to get/",
       "options": [],
       "answer": "Could you tell me how to get to the police station, please?",
-      "explanation": "Câu hoàn chỉnh: “Could you tell me how to get to the police station, please?”. Đây là câu hỏi; cần giữ trật tự hỏi phù hợp và đặt dấu hỏi ở cuối câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Could” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Could you tell me how to get to the police station, please?”."
     },
     {
       "id": 141,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How long/ every day?/ take him to/ does it/ get to school/",
       "options": [],
       "answer": "How long does it take him to get to school every day?",
-      "explanation": "Câu hoàn chỉnh: “How long does it take him to get to school every day?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “How long does it take him to get to school every day?”."
     },
     {
       "id": 142,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: at a hotel/ I want/ on holiday./ when I go/ to stay/",
       "options": [],
       "answer": "I want to stay at a hotel when I go on holiday.",
-      "explanation": "Câu hoàn chỉnh: “I want to stay at a hotel when I go on holiday”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể gồm hai vế nối bằng “when”: vế đầu “I want to stay at a hotel”, vế sau “I go on holiday”. Câu hoàn chỉnh: “I want to stay at a hotel when I go on holiday.”."
     },
     {
       "id": 143,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Why/ don’t/ tonight?/ out/ we eat/",
       "options": [],
       "answer": "Why don’t we eat out tonight?",
-      "explanation": "Câu hoàn chỉnh: “Why don’t we eat out tonight?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Why”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don’t”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Why don’t we eat out tonight?”."
     },
     {
       "id": 144,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: pears at/ apples or/ home?/ have any/ Do they/",
       "options": [],
       "answer": "Do they have any apples or pears at home?",
-      "explanation": "Câu hoàn chỉnh: “Do they have any apples or pears at home?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “they”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do they have any apples or pears at home?”."
     },
     {
       "id": 145,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: take you/ this shirt?/ Will it/ long to/ make/",
       "options": [],
       "answer": "Will it take you long to make this shirt?",
-      "explanation": "Câu hoàn chỉnh: “Will it take you long to make this shirt?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will it take you long to make this shirt?”."
     },
     {
       "id": 146,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: shopping/ with us/ Would you/ like to go/ tomorrow?/",
       "options": [],
       "answer": "Would you like to go shopping with us tomorrow?",
-      "explanation": "Câu hoàn chỉnh: “Would you like to go shopping with us tomorrow?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Would” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Would you like to go shopping with us tomorrow?”."
     },
     {
       "id": 147,
@@ -1036,280 +1036,280 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: We had/ a terrible trip/ because/ was unpleasant./ the weather/",
       "options": [],
       "answer": "We had a terrible trip because the weather was unpleasant.",
-      "explanation": "Câu hoàn chỉnh: “We had a terrible trip because the weather was unpleasant”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là “had”, cuối cùng là phần còn lại “a terrible trip because the weather was unpleasant”. Câu hoàn chỉnh: “We had a terrible trip because the weather was unpleasant.”."
     },
     {
       "id": 149,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: go to the/ a swim?/ swimming/ pool for/ Should we/",
       "options": [],
       "answer": "Should we go to the swimming pool for a swim?",
-      "explanation": "Câu hoàn chỉnh: “Should we go to the swimming pool for a swim?”. Đây là câu hỏi; cần giữ trật tự hỏi phù hợp và đặt dấu hỏi ở cuối câu."
+      "explanation": "Câu hỏi Yes/No nên động từ “Should” được đảo lên đầu câu, đứng trước chủ ngữ “we”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Should we go to the swimming pool for a swim?”."
     },
     {
       "id": 150,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: to/ send letters?/ Is she/ the post office/ going to/",
       "options": [],
       "answer": "Is she going to the post office to send letters?",
-      "explanation": "Câu hoàn chỉnh: “Is she going to the post office to send letters?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is she going to the post office to send letters?”."
     },
     {
       "id": 151,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: does it/ take to go/ nearest/ to the/ How long/ bus stop?/",
       "options": [],
       "answer": "How long does it take to go to the nearest bus stop?",
-      "explanation": "Câu hoàn chỉnh: “How long does it take to go to the nearest bus stop?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “How long does it take to go to the nearest bus stop?”."
     },
     {
       "id": 152,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: get/ will/ you/ How/ there?/",
       "options": [],
       "answer": "How will you get there?",
-      "explanation": "Câu hoàn chỉnh: “How will you get there?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “will”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How will you get there?”."
     },
     {
       "id": 153,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: do/ you/ tomorrow?/ will/ What/",
       "options": [],
       "answer": "What will you do tomorrow?",
-      "explanation": "Câu hoàn chỉnh: “What will you do tomorrow?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “will”, rồi đến phần còn lại “you do tomorrow”. Câu hoàn chỉnh: “What will you do tomorrow?”."
     },
     {
       "id": 154,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: a picnic./ If the weather/ is fine,/ we/ will go for/",
       "options": [],
       "answer": "If the weather is fine, we will go for a picnic.",
-      "explanation": "Câu hoàn chỉnh: “If the weather is fine, we will go for a picnic”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “If”: “If the weather is fine”; sau dấu phẩy mới đến vế chính “we will go for a picnic”. Câu hoàn chỉnh: “If the weather is fine, we will go for a picnic.”."
     },
     {
       "id": 155,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: When the red/ light appears,/ light goes out/ and the green/ you can go straight./",
       "options": [],
       "answer": "When the red light goes out and the green light appears, you can go straight.",
-      "explanation": "Câu hoàn chỉnh: “When the red light goes out and the green light appears, you can go straight”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “When”: “When the red light goes out and the green light appears”; sau dấu phẩy mới đến vế chính “you can go straight”. Câu hoàn chỉnh: “When the red light goes out and the green light appears, you can go straight.”."
     },
     {
       "id": 156,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: don’t we/ Why/ tonight?/ go out/ for a walk/",
       "options": [],
       "answer": "Why don’t we go out for a walk tonight?",
-      "explanation": "Câu hoàn chỉnh: “Why don’t we go out for a walk tonight?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Why”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don’t”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Why don’t we go out for a walk tonight?”."
     },
     {
       "id": 157,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: have/ for/ do you/ What/ lunch?/",
       "options": [],
       "answer": "What do you have for lunch?",
-      "explanation": "Câu hoàn chỉnh: “What do you have for lunch?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you have for lunch”. Câu hoàn chỉnh: “What do you have for lunch?”."
     },
     {
       "id": 158,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: they like?/ bars of/ soap would/ How many/",
       "options": [],
       "answer": "How many bars of soap would they like?",
-      "explanation": "Câu hoàn chỉnh: “How many bars of soap would they like?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “would”, rồi mới đến chủ ngữ “they” và phần còn lại. Câu hoàn chỉnh: “How many bars of soap would they like?”."
     },
     {
       "id": 159,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: much/ How/ have?/ does he/ homework/",
       "options": [],
       "answer": "How much homework does he have?",
-      "explanation": "Câu hoàn chỉnh: “How much homework does he have?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “he” và phần còn lại. Câu hoàn chỉnh: “How much homework does he have?”."
     },
     {
       "id": 160,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: What/ for/ breakfast?/ you like/ would/",
       "options": [],
       "answer": "What would you like for breakfast?",
-      "explanation": "Câu hoàn chỉnh: “What would you like for breakfast?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “would”, rồi đến phần còn lại “you like for breakfast”. Câu hoàn chỉnh: “What would you like for breakfast?”."
     },
     {
       "id": 161,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: learnt English?/ How/ you/ long/ have/",
       "options": [],
       "answer": "How long have you learnt English?",
-      "explanation": "Câu hoàn chỉnh: “How long have you learnt English?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “have”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How long have you learnt English?”."
     },
     {
       "id": 162,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: would/ you like?/ pork/ much/ How/",
       "options": [],
       "answer": "How much pork would you like?",
-      "explanation": "Câu hoàn chỉnh: “How much pork would you like?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “would”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How much pork would you like?”."
     },
     {
       "id": 163,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: plant/ Why/ some trees?/ come and help Tom/ don’t you/",
       "options": [],
       "answer": "Why don’t you come and help Tom plant some trees?",
-      "explanation": "Câu hoàn chỉnh: “Why don’t you come and help Tom plant some trees?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Why”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “don’t”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why don’t you come and help Tom plant some trees?”."
     },
     {
       "id": 164,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How many/ does/ floors/ have?/ your school/",
       "options": [],
       "answer": "How many floors does your school have?",
-      "explanation": "Câu hoàn chỉnh: “How many floors does your school have?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your school” và phần còn lại. Câu hoàn chỉnh: “How many floors does your school have?”."
     },
     {
       "id": 165,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How/ do you/ often/ a sauna?/ have/",
       "options": [],
       "answer": "How often do you have a sauna?",
-      "explanation": "Câu hoàn chỉnh: “How often do you have a sauna?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you have a sauna?”."
     },
     {
       "id": 166,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: tomorrow?/ you/ Who are/ visit/ going to/",
       "options": [],
       "answer": "Who are you going to visit tomorrow?",
-      "explanation": "Câu hoàn chỉnh: “Who are you going to visit tomorrow?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Who”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “you going to visit tomorrow”. Câu hoàn chỉnh: “Who are you going to visit tomorrow?”."
     },
     {
       "id": 167,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: How/ a shower?/ have/ often/ do you/",
       "options": [],
       "answer": "How often do you have a shower?",
-      "explanation": "Câu hoàn chỉnh: “How often do you have a shower?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you have a shower?”."
     },
     {
       "id": 168,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Halong Bay?/ How/ are/ we/ going to/",
       "options": [],
       "answer": "How are we going to Halong Bay?",
-      "explanation": "Câu hoàn chỉnh: “How are we going to Halong Bay?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “How are we going to Halong Bay?”."
     },
     {
       "id": 169,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: will/ long/ the music festival/ How/ last?/",
       "options": [],
       "answer": "How long will the music festival last?",
-      "explanation": "Câu hoàn chỉnh: “How long will the music festival last?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “will”, rồi mới đến chủ ngữ “the music” và phần còn lại. Câu hoàn chỉnh: “How long will the music festival last?”."
     },
     {
       "id": 170,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: will die./ don’t/ If people/ breathe,/ they/",
       "options": [],
       "answer": "If people don’t breathe, they will die.",
-      "explanation": "Câu hoàn chỉnh: “If people don’t breathe, they will die”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “If”: “If people don’t breathe”; sau dấu phẩy mới đến vế chính “they will die”. Câu hoàn chỉnh: “If people don’t breathe, they will die.”."
     },
     {
       "id": 171,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: next Sunday?/ you/ What are/ going to/ do/",
       "options": [],
       "answer": "What are you going to do next Sunday?",
-      "explanation": "Câu hoàn chỉnh: “What are you going to do next Sunday?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “you going to do next Sunday”. Câu hoàn chỉnh: “What are you going to do next Sunday?”."
     },
     {
       "id": 172,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: different seasons?/ activities/ What/ have in/ do you/",
       "options": [],
       "answer": "What activities do you have in different seasons?",
-      "explanation": "Câu hoàn chỉnh: “What activities do you have in different seasons?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What activities do you have in different seasons?”."
     },
     {
       "id": 173,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: would you/ like, apple/ or banana?/ fruit/ Which/",
       "options": [],
       "answer": "Which fruit would you like, apple or banana?",
-      "explanation": "Câu hoàn chỉnh: “Which fruit would you like, apple or banana?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Which”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “would”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Which fruit would you like, apple or banana?”."
     },
     {
       "id": 174,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Do you/ keep/ teaching?/ quiet when/ your teacher is/",
       "options": [],
       "answer": "Do you keep quiet when your teacher is teaching?",
-      "explanation": "Câu hoàn chỉnh: “Do you keep quiet when your teacher is teaching?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you keep quiet when your teacher is teaching?”."
     },
     {
       "id": 175,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: would your grandfather/ like/ to have/ for dinner?/ What/",
       "options": [],
       "answer": "What would your grandfather like to have for dinner?",
-      "explanation": "Câu hoàn chỉnh: “What would your grandfather like to have for dinner?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “What”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “would”, rồi đến phần còn lại “your grandfather like to have for dinner”. Câu hoàn chỉnh: “What would your grandfather like to have for dinner?”."
     },
     {
       "id": 176,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: do you feel/ a present from Harry?/ when/ receiving/ How/",
       "options": [],
       "answer": "How do you feel when receiving a present from Harry?",
-      "explanation": "Câu hoàn chỉnh: “How do you feel when receiving a present from Harry?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How do you feel when receiving a present from Harry?”."
     },
     {
       "id": 177,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: have to/ slow down/ intersection?/ at the/ Why do we/",
       "options": [],
       "answer": "Why do we have to slow down at the intersection?",
-      "explanation": "Câu hoàn chỉnh: “Why do we have to slow down at the intersection?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “Why”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Why do we have to slow down at the intersection?”."
     },
     {
       "id": 178,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: You should/ bring food/ go camping./ and water/ when you/",
       "options": [],
       "answer": "You should bring food and water when you go camping.",
-      "explanation": "Câu hoàn chỉnh: “You should bring food and water when you go camping”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “bring food and water when you go camping”. Câu hoàn chỉnh: “You should bring food and water when you go camping.”."
     },
     {
       "id": 179,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: travel to/ are they/ the National Park?/ How/ going to/",
       "options": [],
       "answer": "How are they going to travel to the National Park?",
-      "explanation": "Câu hoàn chỉnh: “How are they going to travel to the National Park?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “How”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “they” và phần còn lại. Câu hoàn chỉnh: “How are they going to travel to the National Park?”."
     },
     {
       "id": 180,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: himself when/ his parents/ Can he/ are away?/ take care of/",
       "options": [],
       "answer": "Can he take care of himself when his parents are away?",
-      "explanation": "Câu hoàn chỉnh: “Can he take care of himself when his parents are away?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can he take care of himself when his parents are away?”."
     },
     {
       "id": 181,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: The Barkers/ never go camping/ because/ they don’t/ have a tent./",
       "options": [],
       "answer": "The Barkers never go camping because they don’t have a tent.",
-      "explanation": "Câu hoàn chỉnh: “The Barkers never go camping because they don’t have a tent”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “The Barkers never go camping”, vế sau “they don’t have a tent”. Câu hoàn chỉnh: “The Barkers never go camping because they don’t have a tent.”."
     },
     {
       "id": 182,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is finished./ to the public/ when it/ will be shown/ The time machine/",
       "options": [],
       "answer": "The time machine will be shown to the public when it is finished.",
-      "explanation": "Câu hoàn chỉnh: “The time machine will be shown to the public when it is finished”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu kể: chủ ngữ “The time machine” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “be shown to the public when it is finished”. Câu hoàn chỉnh: “The time machine will be shown to the public when it is finished.”."
     },
     {
       "id": 183,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: English?/ do/ have/ When/ you/",
       "options": [],
       "answer": "When do you have English?",
-      "explanation": "Câu hoàn chỉnh: “When do you have English?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “When”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “When do you have English?”."
     },
     {
       "id": 184,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: you will/ When you/ see a lot of/ go to the museum,/ valuable pictures./",
       "options": [],
       "answer": "When you go to the museum, you will see a lot of valuable pictures.",
-      "explanation": "Câu hoàn chỉnh: “When you go to the museum, you will see a lot of valuable pictures”. Cần nối hai mệnh đề theo đúng trật tự để quan hệ nguyên nhân, điều kiện hoặc thời gian rõ ràng."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “When”: “When you go to the museum”; sau dấu phẩy mới đến vế chính “you will see a lot of valuable pictures”. Câu hoàn chỉnh: “When you go to the museum, you will see a lot of valuable pictures.”."
     },
     {
       "id": 185,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: will you/ home?/ When/ back/ be/",
       "options": [],
       "answer": "When will you be back home?",
-      "explanation": "Câu hoàn chỉnh: “When will you be back home?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “When”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “will”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “When will you be back home?”."
     },
     {
       "id": 186,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: will/ Mr. Lam/ back?/ be/ When/",
       "options": [],
       "answer": "When will Mr. Lam be back?",
-      "explanation": "Câu hoàn chỉnh: “When will Mr. Lam be back?”. Câu là câu hỏi nên bắt đầu bằng từ để hỏi “When”, sau đó đặt trợ động từ/động từ “be”, chủ ngữ rồi mới đến động từ chính hoặc phần thông tin cần hỏi."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “When will Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “When will Mr. Lam be back?”."
     },
     {
       "id": 187,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: take care/ of the house/ while we/ are away?/ Will you please/",
       "options": [],
       "answer": "Will you please take care of the house while we are away?",
-      "explanation": "Câu hoàn chỉnh: “Will you please take care of the house while we are away?”. Câu hỏi đảo trợ động từ hoặc động từ “be” lên trước chủ ngữ; phần còn lại theo trật tự động từ và bổ ngữ."
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will you please take care of the house while we are away?”."
     }
   ],
   "part_B": [

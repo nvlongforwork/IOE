@@ -1104,28 +1104,28 @@
       "question": "Good morning, / class. What / it today? / day is /",
       "options": [],
       "answer": "Good morning, class. What day is it today?",
-      "explanation": "Lời chào + câu hỏi về thứ: What day is it today?"
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Good morning, class” đứng trước; câu sau: câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “Good morning, class. What day is it today?”."
     },
     {
       "id": 123,
       "question": "Peter / Australia. / from / is /",
       "options": [],
       "answer": "Peter is from Australia.",
-      "explanation": "S + be + from + tên nước."
+      "explanation": "Câu kể: chủ ngữ “Peter” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “from Australia”. Câu hoàn chỉnh: “Peter is from Australia.”."
     },
     {
       "id": 124,
       "question": "late / We are / for school. Let’s / run. /",
       "options": [],
       "answer": "We are late for school. Let’s run.",
-      "explanation": "Hai câu ngắn: S + be + late for + danh từ; \"Let's + V\"."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “We are late for school” đứng trước; câu sau: câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “run”, rồi mới đến phần còn lại “”. Câu hoàn chỉnh: “We are late for school. Let’s run.”."
     },
     {
       "id": 125,
       "question": "dark / is / It / outside. /",
       "options": [],
       "answer": "It is dark outside.",
-      "explanation": "S + be + tính từ + trạng từ chỉ nơi chốn."
+      "explanation": "Câu kể: chủ ngữ “It” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “dark outside”. Câu hoàn chỉnh: “It is dark outside.”."
     },
     {
       "id": 126,
@@ -1139,7 +1139,7 @@
       "question": "big / Those / are / clouds. /",
       "options": [],
       "answer": "Those are big clouds.",
-      "explanation": "\"Those\" + are + tính từ + danh từ số nhiều."
+      "explanation": "Câu kể: chủ ngữ “Those” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “big clouds”. Câu hoàn chỉnh: “Those are big clouds.”."
     },
     {
       "id": 128,
@@ -1153,28 +1153,28 @@
       "question": "not / is / She / American. /",
       "options": [],
       "answer": "She is not American.",
-      "explanation": "Câu phủ định với \"be\": She is not + quốc tịch."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “not American”. Câu hoàn chỉnh: “She is not American.”."
     },
     {
       "id": 130,
       "question": "the sky. / There are / kites / many / in /",
       "options": [],
       "answer": "There are many kites in the sky.",
-      "explanation": "\"There are many + danh từ số nhiều + in the sky.\""
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many kites in the sky” mà câu nói tới. Câu hoàn chỉnh: “There are many kites in the sky.”."
     },
     {
       "id": 131,
       "question": "are / two books / on / the table. / There /",
       "options": [],
       "answer": "There are two books on the table.",
-      "explanation": "\"There are + số lượng + danh từ + on the table.\""
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “two books on the table” mà câu nói tới. Câu hoàn chỉnh: “There are two books on the table.”."
     },
     {
       "id": 132,
       "question": "What is / school? / the / name / of your /",
       "options": [],
       "answer": "What is the name of your school?",
-      "explanation": "\"the name of + danh từ\" = tên của…"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the name of your school”. Câu hoàn chỉnh: “What is the name of your school?”."
     },
     {
       "id": 133,
@@ -1188,35 +1188,35 @@
       "question": "two / I have / They are / cats. / black. /",
       "options": [],
       "answer": "I have two cats. They are black.",
-      "explanation": "Câu 1 giới thiệu số lượng, câu 2 dùng \"They are + màu sắc\"."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I have two cats” đứng trước; câu sau: chủ ngữ “They” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “black”. Câu hoàn chỉnh: “I have two cats. They are black.”."
     },
     {
       "id": 135,
       "question": "school bags / the table. / on / Our / are /",
       "options": [],
       "answer": "Our school bags are on the table.",
-      "explanation": "S (số nhiều) + are + on the table."
+      "explanation": "Câu kể: chủ ngữ “Our school bags” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “on the table”. Câu hoàn chỉnh: “Our school bags are on the table.”."
     },
     {
       "id": 136,
       "question": "my house. / There are / four / rooms / in /",
       "options": [],
       "answer": "There are four rooms in my house.",
-      "explanation": "\"There are + số lượng + rooms + in my house.\""
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “four rooms in my house” mà câu nói tới. Câu hoàn chỉnh: “There are four rooms in my house.”."
     },
     {
       "id": 137,
       "question": "a brother. / have / I / a sister / and /",
       "options": [],
       "answer": "I have a sister and a brother.",
-      "explanation": "S + have + a … and a …"
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “a sister and a brother”. Câu hoàn chỉnh: “I have a sister and a brother.”."
     },
     {
       "id": 138,
       "question": "This / my school. / a photo / is / of /",
       "options": [],
       "answer": "This is a photo of my school.",
-      "explanation": "\"a photo of + danh từ\" = bức ảnh về…"
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a photo of my school”. Câu hoàn chỉnh: “This is a photo of my school.”."
     },
     {
       "id": 139,
@@ -1237,14 +1237,14 @@
       "question": "floor. / room / the third / is on / My /",
       "options": [],
       "answer": "My room is on the third floor.",
-      "explanation": "S + be + on the third floor."
+      "explanation": "Câu kể: chủ ngữ “My room” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “on the third floor”. Câu hoàn chỉnh: “My room is on the third floor.”."
     },
     {
       "id": 142,
       "question": "that / red / shirt cost? / does / How much /",
       "options": [],
       "answer": "How much does that red shirt cost?",
-      "explanation": "\"How much does + S + cost?\" = … giá bao nhiêu?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “that red” và phần còn lại. Câu hoàn chỉnh: “How much does that red shirt cost?”."
     },
     {
       "id": 143,
@@ -1258,35 +1258,35 @@
       "question": "but / small / is / very tidy. / My room /",
       "options": [],
       "answer": "My room is small but very tidy.",
-      "explanation": "\"but\" nối hai vế đối lập: small but very tidy."
+      "explanation": "Câu kể: chủ ngữ “My room” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “small but very tidy”. Câu hoàn chỉnh: “My room is small but very tidy.”."
     },
     {
       "id": 145,
       "question": "in the / There are / many / fish / lake. /",
       "options": [],
       "answer": "There are many fish in the lake.",
-      "explanation": "\"There are many fish…\" – \"fish\" số nhiều giữ nguyên hình thức."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many fish in the lake” mà câu nói tới. Câu hoàn chỉnh: “There are many fish in the lake.”."
     },
     {
       "id": 146,
       "question": "Our / box. / the / in / is / cat /",
       "options": [],
       "answer": "Our cat is in the box.",
-      "explanation": "S + be + in the box."
+      "explanation": "Câu kể: chủ ngữ “Our cat” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “in the box”. Câu hoàn chỉnh: “Our cat is in the box.”."
     },
     {
       "id": 147,
       "question": "Is it / a green / it isn’t. / kite? – No, /",
       "options": [],
       "answer": "Is it a green kite? – No, it isn’t.",
-      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is it a green kite? – No, it isn’t.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Is it a green kite?” đứng trước; câu sau: cụm chỉ thời gian/nơi chốn “– No” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “Is it a green kite? – No, it isn’t.”."
     },
     {
       "id": 148,
       "question": "you, Nga./ How are / fine. Thank / you? – I’m /",
       "options": [],
       "answer": "How are you? – I’m fine. Thank you, Nga.",
-      "explanation": "Câu chào hỏi sức khỏe + lời cảm ơn có gọi tên."
+      "explanation": "Đáp án gồm 3 câu. Phần mở đầu “How are you? – I’m fine” đứng trước; câu sau: lời chào “Thank you” đứng đầu, sau dấu phẩy mới đến phần còn lại “Nga”. Câu hoàn chỉnh: “How are you? – I’m fine. Thank you, Nga.”."
     },
     {
       "id": 149,
@@ -1314,14 +1314,14 @@
       "question": "we / the way / go to / school. / This is /",
       "options": [],
       "answer": "This is the way we go to school.",
-      "explanation": "\"This is the way + mệnh đề\" = Đây là cách chúng tôi…"
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the way we go to school”. Câu hoàn chỉnh: “This is the way we go to school.”."
     },
     {
       "id": 153,
       "question": "Is / today? – No, / Saturday. / it Sunday / it’s /",
       "options": [],
       "answer": "Is it Sunday today? – No, it’s Saturday.",
-      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is it Sunday today? – No, it’s Saturday.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Is it Sunday today?” đứng trước; câu sau: cụm chỉ thời gian/nơi chốn “– No” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “it’s” và phần còn lại. Câu hoàn chỉnh: “Is it Sunday today? – No, it’s Saturday.”."
     },
     {
       "id": 154,
@@ -1335,21 +1335,21 @@
       "question": "His mother / swim. / doesn't / know / how to /",
       "options": [],
       "answer": "His mother doesn't know how to swim.",
-      "explanation": "S + doesn't know how to + V nguyên thể."
+      "explanation": "Câu kể: chủ ngữ “His mother” đứng đầu, tiếp theo là “doesn't”, cuối cùng là phần còn lại “know how to swim”. Câu hoàn chỉnh: “His mother doesn't know how to swim.”."
     },
     {
       "id": 156,
       "question": "She is / town / from / near Hanoi. / a small /",
       "options": [],
       "answer": "She is from a small town near Hanoi.",
-      "explanation": "\"be from + nơi chốn\" + \"near + địa danh\"."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “from a small town near Hanoi”. Câu hoàn chỉnh: “She is from a small town near Hanoi.”."
     },
     {
       "id": 157,
       "question": "the new / our school. / to / This is / way /",
       "options": [],
       "answer": "This is the new way to our school.",
-      "explanation": "\"the new way to + nơi chốn\" = đường mới đến…"
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “the new way to our school”. Câu hoàn chỉnh: “This is the new way to our school.”."
     },
     {
       "id": 158,
@@ -1363,35 +1363,35 @@
       "question": "My / older / brother is / than my friend. / elder /",
       "options": [],
       "answer": "My elder brother is older than my friend.",
-      "explanation": "So sánh hơn với tính từ ngắn: older than."
+      "explanation": "Câu kể: chủ ngữ “My elder brother” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “older than my friend”. Câu hoàn chỉnh: “My elder brother is older than my friend.”."
     },
     {
       "id": 160,
       "question": "He / on / the ninth / of March. / was born /",
       "options": [],
       "answer": "He was born on the ninth of March.",
-      "explanation": "\"be born on + ngày\" – thì quá khứ dùng \"was\"."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “born on the ninth of March”. Câu hoàn chỉnh: “He was born on the ninth of March.”."
     },
     {
       "id": 161,
       "question": "Quang Trung school. / Mai / a student / is / at /",
       "options": [],
       "answer": "Mai is a student at Quang Trung school.",
-      "explanation": "S + be + a student + at + tên trường."
+      "explanation": "Câu kể: chủ ngữ “Mai” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a student at Quang Trung school”. Câu hoàn chỉnh: “Mai is a student at Quang Trung school.”."
     },
     {
       "id": 162,
       "question": "skate but / he can’t / can / Tom / swim. /",
       "options": [],
       "answer": "Tom can skate but he can’t swim.",
-      "explanation": "\"but\" nối hai vế đối lập với \"can\" và \"can't\"."
+      "explanation": "Câu kể: chủ ngữ “Tom” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “skate but he can’t swim”. Câu hoàn chỉnh: “Tom can skate but he can’t swim.”."
     },
     {
       "id": 163,
       "question": "to some / The store / tall / trees. / is next /",
       "options": [],
       "answer": "The store is next to some tall trees.",
-      "explanation": "\"next to\" = bên cạnh; S + be + next to + danh từ."
+      "explanation": "Câu kể: chủ ngữ “The store” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “next to some tall trees”. Câu hoàn chỉnh: “The store is next to some tall trees.”."
     },
     {
       "id": 164,
@@ -1412,7 +1412,7 @@
       "question": "is / Ann. She’s / That / English. /",
       "options": [],
       "answer": "That is Ann. She’s English.",
-      "explanation": "Câu giới thiệu + \"She's + quốc tịch\"."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “That is Ann” đứng trước; câu sau: chủ ngữ “She” đứng đầu, viết liền với động từ thành “She’s” (= She is), rồi mới đến phần còn lại “English”. Câu hoàn chỉnh: “That is Ann. She’s English.”."
     },
     {
       "id": 167,
@@ -1433,7 +1433,7 @@
       "question": "doctor. / a / Hoa’s / brother is /",
       "options": [],
       "answer": "Hoa’s brother is a doctor.",
-      "explanation": "Sở hữu cách + be + a + nghề nghiệp."
+      "explanation": "Câu kể: chủ ngữ “Hoa” đứng đầu, viết liền với động từ thành “Hoa’s” (= Hoa is), rồi mới đến phần còn lại “brother is a doctor”. Câu hoàn chỉnh: “Hoa’s brother is a doctor.”."
     },
     {
       "id": 170,
@@ -1447,7 +1447,7 @@
       "question": "the / play / I / can / violin. /",
       "options": [],
       "answer": "I can play the violin.",
-      "explanation": "\"play the + nhạc cụ\" = chơi nhạc cụ nào."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “play the violin”. Câu hoàn chỉnh: “I can play the violin.”."
     },
     {
       "id": 172,
@@ -1461,7 +1461,7 @@
       "question": "athletic. / My / very / is / mother /",
       "options": [],
       "answer": "My mother is very athletic.",
-      "explanation": "S + be + trạng từ mức độ + tính từ."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “very athletic”. Câu hoàn chỉnh: “My mother is very athletic.”."
     },
     {
       "id": 174,
@@ -1475,63 +1475,63 @@
       "question": "about / How / the / mornings? / in /",
       "options": [],
       "answer": "How about in the mornings?",
-      "explanation": "\"How about + cụm từ?\" = Còn… thì sao?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “How about in the mornings?”."
     },
     {
       "id": 176,
       "question": "doesn’t know / She / how to / her name. / spell /",
       "options": [],
       "answer": "She doesn’t know how to spell her name.",
-      "explanation": "S + doesn't know how to + V: không biết đánh vần tên mình."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là “doesn’t”, cuối cùng là phần còn lại “know how to spell her name”. Câu hoàn chỉnh: “She doesn’t know how to spell her name.”."
     },
     {
       "id": 177,
       "question": "book. / reading / a / am / I /",
       "options": [],
       "answer": "I am reading a book.",
-      "explanation": "Hiện tại tiếp diễn: I am + V-ing."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “am”, cuối cùng là phần còn lại “reading a book”. Câu hoàn chỉnh: “I am reading a book.”."
     },
     {
       "id": 178,
       "question": "movie / is / exciting. / very / The /",
       "options": [],
       "answer": "The movie is very exciting.",
-      "explanation": "S + be + very + tính từ."
+      "explanation": "Câu kể: chủ ngữ “The movie” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “very exciting”. Câu hoàn chỉnh: “The movie is very exciting.”."
     },
     {
       "id": 179,
       "question": "from / England, / is / Trang / too. /",
       "options": [],
       "answer": "Trang is from England, too.",
-      "explanation": "\"too\" = cũng (đặt cuối câu)."
+      "explanation": "Câu kể: chủ ngữ “Trang” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “from England, too”. Câu hoàn chỉnh: “Trang is from England, too.”."
     },
     {
       "id": 180,
       "question": "small. / My / is / very / bedroom /",
       "options": [],
       "answer": "My bedroom is very small.",
-      "explanation": "S + be + very + tính từ (nhỏ)."
+      "explanation": "Câu kể: chủ ngữ “My bedroom” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “very small”. Câu hoàn chỉnh: “My bedroom is very small.”."
     },
     {
       "id": 181,
       "question": "is / timetable. / This / my / school /",
       "options": [],
       "answer": "This is my school timetable.",
-      "explanation": "\"school timetable\" = thời khóa biểu."
+      "explanation": "Câu kể: chủ ngữ “This” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my school timetable”. Câu hoàn chỉnh: “This is my school timetable.”."
     },
     {
       "id": 182,
       "question": "These / pink / crayons. / my / are /",
       "options": [],
       "answer": "These are my pink crayons.",
-      "explanation": "\"These\" + are + tính từ sở hữu + tính từ + danh từ số nhiều."
+      "explanation": "Câu kể: chủ ngữ “These” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “my pink crayons”. Câu hoàn chỉnh: “These are my pink crayons.”."
     },
     {
       "id": 183,
       "question": "ride / a horse? – No, / I can’t. / you / Can /",
       "options": [],
       "answer": "Can you ride a horse? – No, I can’t.",
-      "explanation": "Câu kể: chủ ngữ “Can you” đứng đầu, tiếp theo là động từ “ride”, cuối cùng là phần bổ sung “a horse? – No, I can’t”. Câu hoàn chỉnh: “Can you ride a horse? – No, I can’t.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Can you ride a horse?” đứng trước; câu sau: cụm chỉ thời gian/nơi chốn “– No” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “Can you ride a horse? – No, I can’t.”."
     },
     {
       "id": 184,
@@ -1580,7 +1580,7 @@
       "question": "very / are / Those / kites / beautiful. /",
       "options": [],
       "answer": "Those kites are very beautiful.",
-      "explanation": "\"Those\" + danh từ số nhiều + are + very + tính từ."
+      "explanation": "Câu kể: chủ ngữ “Those kites” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “very beautiful”. Câu hoàn chỉnh: “Those kites are very beautiful.”."
     },
     {
       "id": 191,
@@ -1594,28 +1594,28 @@
       "question": "but / She likes / doesn’t like / dolls. / teddy bears /",
       "options": [],
       "answer": "She likes teddy bears but doesn’t like dolls.",
-      "explanation": "\"but\" nối hai vế đối lập trong cùng một chủ ngữ (likes… but doesn't like…)."
+      "explanation": "Câu kể gồm hai vế nối bằng “but”: vế đầu “She likes teddy bears”, vế sau “doesn’t like dolls”. Câu hoàn chỉnh: “She likes teddy bears but doesn’t like dolls.”."
     },
     {
       "id": 193,
       "question": "crayons. / These / are / my / not /",
       "options": [],
       "answer": "These are not my crayons.",
-      "explanation": "Câu phủ định với \"be\" số nhiều: These are not…"
+      "explanation": "Câu kể: chủ ngữ “These” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “not my crayons”. Câu hoàn chỉnh: “These are not my crayons.”."
     },
     {
       "id": 194,
       "question": "elder / My / brother / is / twenty. /",
       "options": [],
       "answer": "My elder brother is twenty.",
-      "explanation": "S + be + số tuổi (không cần \"years old\")."
+      "explanation": "Câu kể: chủ ngữ “My elder brother” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “twenty”. Câu hoàn chỉnh: “My elder brother is twenty.”."
     },
     {
       "id": 195,
       "question": "with Gary. / to see / a movie / Tim / is going /",
       "options": [],
       "answer": "Tim is going to see a movie with Gary.",
-      "explanation": "Tương lai gần: S + be going to + V nguyên thể."
+      "explanation": "Câu kể: chủ ngữ “Tim” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “going to see a movie with Gary”. Câu hoàn chỉnh: “Tim is going to see a movie with Gary.”."
     },
     {
       "id": 196,
@@ -1629,21 +1629,21 @@
       "question": "is / Mai. / Tom / than / taller /",
       "options": [],
       "answer": "Tom is taller than Mai.",
-      "explanation": "So sánh hơn với tính từ ngắn: taller than."
+      "explanation": "Câu kể: chủ ngữ “Tom” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “taller than Mai”. Câu hoàn chỉnh: “Tom is taller than Mai.”."
     },
     {
       "id": 198,
       "question": "is / hobby / TV. / watching / My /",
       "options": [],
       "answer": "My hobby is watching TV.",
-      "explanation": "\"My hobby is + V-ing\" = Sở thích của tôi là…"
+      "explanation": "Câu kể: chủ ngữ “My hobby” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “watching TV”. Câu hoàn chỉnh: “My hobby is watching TV.”."
     },
     {
       "id": 199,
       "question": "We / at / yesterday. / were / school /",
       "options": [],
       "answer": "We were at school yesterday.",
-      "explanation": "\"We\" ở quá khứ dùng \"were\": We were at school yesterday."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu (chủ ngữ số nhiều nên dùng “were”), tiếp theo là “were”, cuối cùng là phần còn lại “at school yesterday”. Câu hoàn chỉnh: “We were at school yesterday.”."
     },
     {
       "id": 200,

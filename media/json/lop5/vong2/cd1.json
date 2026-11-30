@@ -449,7 +449,7 @@
       "question": "Sắp xếp: iced tea./ drink./ It’s my/ I like/ favorite/",
       "options": [],
       "answer": "I like iced tea. It’s my favorite drink.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “iced tea. It’s my favorite drink”. Câu hoàn chỉnh: “I like iced tea. It’s my favorite drink.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 63."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I like iced tea” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “my favorite drink”. Câu hoàn chỉnh: “I like iced tea. It’s my favorite drink.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 63."
     },
     {
       "id": 43,
@@ -908,7 +908,7 @@
       "question": "Sắp xếp: Caron and Rose/ are/ school./ late for/ never/",
       "options": [],
       "answer": "Caron and Rose are never late for school.",
-      "explanation": "Câu kể: chủ ngữ “Caron” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Caron and Rose are never late for school.”. Nguồn đối chiếu: đề IOE gốc số 20, câu 157."
+      "explanation": "Câu kể: chủ ngữ “Caron and Rose” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “never late for school”. Câu hoàn chỉnh: “Caron and Rose are never late for school.”. Nguồn đối chiếu: đề IOE gốc số 20, câu 157."
     },
     {
       "id": 95,

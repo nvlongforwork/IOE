@@ -21,7 +21,7 @@
       "question": "Sắp xếp: What's/ your/ name?/",
       "options": [],
       "answer": "What's your name?",
-      "explanation": "Đặt từ hỏi “What's” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What's your name?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 157."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What's your name?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 157."
     },
     {
       "id": 4,
@@ -84,7 +84,7 @@
       "question": "Sắp xếp: What/ he/ doing?/ is/",
       "options": [],
       "answer": "What is he doing?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What is he doing?”. Nguồn đối chiếu: đề IOE gốc số 3, câu 12."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “he doing”. Câu hoàn chỉnh: “What is he doing?”. Nguồn đối chiếu: đề IOE gốc số 3, câu 12."
     },
     {
       "id": 13,
@@ -168,7 +168,7 @@
       "question": "Sắp xếp: colour/ is/ this?/ What/",
       "options": [],
       "answer": "What colour is this?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What colour is this?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 72."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “this” và phần còn lại. Câu hoàn chỉnh: “What colour is this?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 72."
     },
     {
       "id": 25,
@@ -210,7 +210,7 @@
       "question": "Sắp xếp: What/ have?/ does/ subjects/ he/",
       "options": [],
       "answer": "What subjects does he have?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What subjects does he have?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 116."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “he” và phần còn lại. Câu hoàn chỉnh: “What subjects does he have?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 116."
     },
     {
       "id": 31,
@@ -273,7 +273,7 @@
       "question": "Sắp xếp: name?/ What's/ its/",
       "options": [],
       "answer": "What's its name?",
-      "explanation": "Đặt từ hỏi “What's” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What's its name?”. Nguồn đối chiếu: đề IOE gốc số 11, câu 199."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What's its name?”. Nguồn đối chiếu: đề IOE gốc số 11, câu 199."
     },
     {
       "id": 40,
@@ -287,7 +287,7 @@
       "question": "Sắp xếp: They/ in the/ classroom./ aren't/",
       "options": [],
       "answer": "They aren't in the classroom.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “They aren't in the classroom.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 36."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, tiếp theo là “aren't”, cuối cùng là phần còn lại “in the classroom”. Câu hoàn chỉnh: “They aren't in the classroom.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 36."
     },
     {
       "id": 42,
@@ -301,7 +301,7 @@
       "question": "Sắp xếp: cats/ many/ How/ there?/ are/",
       "options": [],
       "answer": "How many cats are there?",
-      "explanation": "Đặt từ hỏi “How” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “How many cats are there?”. Nguồn đối chiếu: đề IOE gốc số 3, câu 135."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many cats are there?”. Nguồn đối chiếu: đề IOE gốc số 3, câu 135."
     },
     {
       "id": 44,
@@ -364,7 +364,7 @@
       "question": "Sắp xếp: English/ some/ songs./ sing/ Let's/",
       "options": [],
       "answer": "Let's sing some English songs.",
-      "explanation": "Dùng mẫu “Let’s + động từ nguyên mẫu” để rủ hoặc đề nghị cùng làm một việc. Câu hoàn chỉnh: “Let's sing some English songs.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 46."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “sing”, rồi mới đến phần còn lại “some English songs”. Câu hoàn chỉnh: “Let's sing some English songs.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 46."
     },
     {
       "id": 53,
@@ -385,7 +385,7 @@
       "question": "Sắp xếp: What/ time/ the/ now?/ is/",
       "options": [],
       "answer": "What is the time now?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What is the time now?”. Nguồn đối chiếu: đề IOE gốc số 4, câu 138."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “the time now”. Câu hoàn chỉnh: “What is the time now?”. Nguồn đối chiếu: đề IOE gốc số 4, câu 138."
     },
     {
       "id": 56,
@@ -399,7 +399,7 @@
       "question": "Sắp xếp: What's/ name?/ his/",
       "options": [],
       "answer": "What's his name?",
-      "explanation": "Đặt từ hỏi “What's” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What's his name?”. Nguồn đối chiếu: đề IOE gốc số 13, câu 145."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “What's his name?”. Nguồn đối chiếu: đề IOE gốc số 13, câu 145."
     },
     {
       "id": 58,
@@ -448,7 +448,7 @@
       "question": "Sắp xếp: there?/ are/ How/ crayons/ many/",
       "options": [],
       "answer": "How many crayons are there?",
-      "explanation": "Đặt từ hỏi “How” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “How many crayons are there?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 151."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many crayons are there?”. Nguồn đối chiếu: đề IOE gốc số 5, câu 151."
     },
     {
       "id": 65,
@@ -474,7 +474,7 @@
       "question": "Sắp xếp: are/ those?/ Who/",
       "options": [],
       "answer": "Who are those?",
-      "explanation": "Đặt từ hỏi “Who” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Who are those?”. Nguồn đối chiếu: đề IOE gốc số 14, câu 99."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “those”. Câu hoàn chỉnh: “Who are those?”. Nguồn đối chiếu: đề IOE gốc số 14, câu 99."
     },
     {
       "id": 68,
@@ -668,7 +668,7 @@
       "question": "Sắp xếp: go out?/ me!/ Excuse/ I/ May/",
       "options": [],
       "answer": "Excuse me! May I go out?",
-      "explanation": "Câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Excuse me! May I go out?”. Nguồn đối chiếu: đề IOE gốc số 4, câu 21."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Excuse me!” đứng trước; câu sau: câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Excuse me! May I go out?”. Nguồn đối chiếu: đề IOE gốc số 4, câu 21."
     },
     {
       "id": 95,
@@ -689,7 +689,7 @@
       "question": "Sắp xếp: birthday?/ your/ is/ When/",
       "options": [],
       "answer": "When is your birthday?",
-      "explanation": "Đặt từ hỏi “When” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “When is your birthday?”. Nguồn đối chiếu: đề IOE gốc số 13, câu 123."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your birthday” và phần còn lại. Câu hoàn chỉnh: “When is your birthday?”. Nguồn đối chiếu: đề IOE gốc số 13, câu 123."
     },
     {
       "id": 98,
@@ -703,7 +703,7 @@
       "question": "Sắp xếp: evening, / students!/ Good/",
       "options": [],
       "answer": "Good evening, students!",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Good evening” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “students!” và phần còn lại. Câu hoàn chỉnh: “Good evening, students!”. Nguồn đối chiếu: đề IOE gốc số 5, câu 170."
+      "explanation": "Lời chào “Good evening” đứng đầu, sau dấu phẩy mới đến phần còn lại “students”. Câu hoàn chỉnh: “Good evening, students!”. Nguồn đối chiếu: đề IOE gốc số 5, câu 170."
     },
     {
       "id": 100,
@@ -745,7 +745,7 @@
       "question": "Sắp xếp: Those/ my/ pencils./ aren't/",
       "options": [],
       "answer": "Those aren't my pencils.",
-      "explanation": "Câu kể: chủ ngữ “Those aren't” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Those aren't my pencils.”. Nguồn đối chiếu: đề IOE gốc số 14, câu 12."
+      "explanation": "Câu kể: chủ ngữ “Those” đứng đầu, tiếp theo là “aren't”, cuối cùng là phần còn lại “my pencils”. Câu hoàn chỉnh: “Those aren't my pencils.”. Nguồn đối chiếu: đề IOE gốc số 14, câu 12."
     },
     {
       "id": 106,
@@ -787,7 +787,7 @@
       "question": "Sắp xếp: Let's/ book./ read/ a/ comic/",
       "options": [],
       "answer": "Let's read a comic book.",
-      "explanation": "Dùng mẫu “Let’s + động từ nguyên mẫu” để rủ hoặc đề nghị cùng làm một việc. Câu hoàn chỉnh: “Let's read a comic book.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 72."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “read”, rồi mới đến phần còn lại “a comic book”. Câu hoàn chỉnh: “Let's read a comic book.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 72."
     },
     {
       "id": 112,
@@ -801,21 +801,21 @@
       "question": "Sắp xếp: How/ Hien?/ Miss/ old/ is/",
       "options": [],
       "answer": "How old is Miss Hien?",
-      "explanation": "Đặt từ hỏi “How” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “How old is Miss Hien?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 94."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Miss” và phần còn lại. Câu hoàn chỉnh: “How old is Miss Hien?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 94."
     },
     {
       "id": 114,
       "question": "Sắp xếp: Where/ your/ school?/ is/ primary/",
       "options": [],
       "answer": "Where is your primary school?",
-      "explanation": "Đặt từ hỏi “Where” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “Where is your primary school?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 109."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your primary” và phần còn lại. Câu hoàn chỉnh: “Where is your primary school?”. Nguồn đối chiếu: đề IOE gốc số 10, câu 109."
     },
     {
       "id": 115,
       "question": "Sắp xếp: fine./ and John/ are/ Linda/",
       "options": [],
       "answer": "Linda and John are fine.",
-      "explanation": "Câu kể: chủ ngữ “Linda” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Linda and John are fine.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 122."
+      "explanation": "Câu kể: chủ ngữ “Linda and John” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “fine”. Câu hoàn chỉnh: “Linda and John are fine.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 122."
     },
     {
       "id": 116,
@@ -871,14 +871,14 @@
       "question": "Sắp xếp: song./ that/ like/ don't/ I/",
       "options": [],
       "answer": "I don't like that song.",
-      "explanation": "Câu kể: chủ ngữ “I don't” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “that song”. Câu hoàn chỉnh: “I don't like that song.”. Nguồn đối chiếu: đề IOE gốc số 11, câu 94."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “don't”, cuối cùng là phần còn lại “like that song”. Câu hoàn chỉnh: “I don't like that song.”. Nguồn đối chiếu: đề IOE gốc số 11, câu 94."
     },
     {
       "id": 124,
       "question": "Sắp xếp: kittens?/ What colour/ are your/",
       "options": [],
       "answer": "What colour are your kittens?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What colour are your kittens?”. Nguồn đối chiếu: đề IOE gốc số 11, câu 158."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “your kittens” và phần còn lại. Câu hoàn chỉnh: “What colour are your kittens?”. Nguồn đối chiếu: đề IOE gốc số 11, câu 158."
     },
     {
       "id": 125,
@@ -913,7 +913,7 @@
       "question": "Sắp xếp: dancing./ I/ Yes, / like/",
       "options": [],
       "answer": "Yes, I like dancing.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Yes” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “Yes, I like dancing.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 34."
+      "explanation": "Câu trả lời ngắn: “Yes” đứng đầu, sau dấu phẩy mới đến “I like dancing”. Câu hoàn chỉnh: “Yes, I like dancing.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 34."
     },
     {
       "id": 130,
@@ -934,7 +934,7 @@
       "question": "Sắp xếp: red/ are there?/ many/ How/ apples/",
       "options": [],
       "answer": "How many red apples are there?",
-      "explanation": "Đặt từ hỏi “How” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “How many red apples are there?”. Nguồn đối chiếu: đề IOE gốc số 8, câu 162."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many red apples are there?”. Nguồn đối chiếu: đề IOE gốc số 8, câu 162."
     },
     {
       "id": 133,
@@ -962,7 +962,7 @@
       "question": "Sắp xếp: you/ See/ Bye./ later./",
       "options": [],
       "answer": "Bye. See you later.",
-      "explanation": "Câu kể: chủ ngữ “Bye” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Bye. See you later.”. Nguồn đối chiếu: đề IOE gốc số 5, câu 3."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Bye” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “See” đứng ngay đầu câu, theo sau là “you later”. Câu hoàn chỉnh: “Bye. See you later.”. Nguồn đối chiếu: đề IOE gốc số 5, câu 3."
     },
     {
       "id": 137,
@@ -1023,7 +1023,7 @@
       "question": "Sắp xếp: and Linda/ years old./ are/ eight/ Peter/",
       "options": [],
       "answer": "Peter and Linda are eight years old.",
-      "explanation": "Câu kể: chủ ngữ “Peter” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Peter and Linda are eight years old.”. Nguồn đối chiếu: đề IOE gốc số 1, câu 122."
+      "explanation": "Câu kể: chủ ngữ “Peter and Linda” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “eight years old”. Câu hoàn chỉnh: “Peter and Linda are eight years old.”. Nguồn đối chiếu: đề IOE gốc số 1, câu 122."
     },
     {
       "id": 145,
@@ -1044,7 +1044,7 @@
       "question": "Sắp xếp: fishing/ Let's/ this/ go/ afternoon./",
       "options": [],
       "answer": "Let's go fishing this afternoon.",
-      "explanation": "Dùng mẫu “Let’s + động từ nguyên mẫu” để rủ hoặc đề nghị cùng làm một việc. Câu hoàn chỉnh: “Let's go fishing this afternoon.”. Nguồn đối chiếu: đề IOE gốc số 14, câu 36."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “go”, rồi mới đến phần còn lại “fishing this afternoon”. Câu hoàn chỉnh: “Let's go fishing this afternoon.”. Nguồn đối chiếu: đề IOE gốc số 14, câu 36."
     },
     {
       "id": 148,
@@ -1128,14 +1128,14 @@
       "question": "Sắp xếp: What/ her/ name?/ is/",
       "options": [],
       "answer": "What is her name?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What is her name?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 47."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “her name”. Câu hoàn chỉnh: “What is her name?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 47."
     },
     {
       "id": 160,
       "question": "Sắp xếp: name?/ is/ What/ his/",
       "options": [],
       "answer": "What is his name?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What is his name?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 79."
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “his name”. Câu hoàn chỉnh: “What is his name?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 79."
     },
     {
       "id": 161,
@@ -1149,14 +1149,14 @@
       "question": "Sắp xếp: it?/ What/ is/ book/",
       "options": [],
       "answer": "What book is it?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What book is it?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 136."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “it” và phần còn lại. Câu hoàn chỉnh: “What book is it?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 136."
     },
     {
       "id": 163,
       "question": "Sắp xếp: do/ you/ What/ subjects/ like?/",
       "options": [],
       "answer": "What subjects do you like?",
-      "explanation": "Đặt từ hỏi “What” ở đầu, tiếp theo là trợ động từ hoặc “to be”, rồi đến chủ ngữ. Cuối câu dùng dấu hỏi. Câu hoàn chỉnh: “What subjects do you like?”. Nguồn đối chiếu: đề IOE gốc số 15, câu 14."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What subjects do you like?”. Nguồn đối chiếu: đề IOE gốc số 15, câu 14."
     },
     {
       "id": 164,

@@ -98,7 +98,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: again./ see/ you/ to/ Nice/",
       "options": [],
       "answer": "Nice to see you again.",
-      "explanation": "Câu kể: chủ ngữ “Nice” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Nice to see you again.”."
+      "explanation": "Câu kể: chủ ngữ “Nice to” đứng đầu, tiếp theo là động từ “see”, cuối cùng là phần bổ sung “you again”. Câu hoàn chỉnh: “Nice to see you again.”."
     },
     {
       "id": 15,
@@ -112,7 +112,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: and/ are/ elephants/ animals./ Tiger/",
       "options": [],
       "answer": "Tiger and elephants are animals.",
-      "explanation": "Câu kể: chủ ngữ “Tiger” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Tiger and elephants are animals.”."
+      "explanation": "Câu kể: chủ ngữ “Tiger and elephants” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “animals”. Câu hoàn chỉnh: “Tiger and elephants are animals.”."
     },
     {
       "id": 17,
@@ -189,7 +189,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Chinese/ Mr./ Quang/ fluently./ speaks/",
       "options": [],
       "answer": "Mr. Quang speaks Chinese fluently.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Quang” đứng đầu, tiếp theo là động từ “speaks”, cuối cùng là phần bổ sung “Chinese fluently”. Câu hoàn chỉnh: “Mr. Quang speaks Chinese fluently.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Quang” đứng đầu, tiếp theo là động từ “speaks”, cuối cùng là phần bổ sung “Chinese fluently”. Câu hoàn chỉnh: “Mr. Quang speaks Chinese fluently.”."
     },
     {
       "id": 28,
@@ -210,7 +210,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: turn/ then/ right./ straight,/ Keep/",
       "options": [],
       "answer": "Keep straight, then turn right.",
-      "explanation": "Câu hoàn chỉnh: “Keep straight, then turn right”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Keep” đứng ngay đầu câu, theo sau là “straight, then turn right”. Câu hoàn chỉnh: “Keep straight, then turn right.”."
     },
     {
       "id": 31,
@@ -308,7 +308,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: careful/ a/ is/ Mr. Han/ driver./",
       "options": [],
       "answer": "Mr. Han is a careful driver.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Han” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a careful driver”. Câu hoàn chỉnh: “Mr. Han is a careful driver.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Han” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a careful driver”. Câu hoàn chỉnh: “Mr. Han is a careful driver.”."
     },
     {
       "id": 45,
@@ -336,7 +336,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: the/ meet/ theater./ Let’s/ outside/",
       "options": [],
       "answer": "Let’s meet outside the theater.",
-      "explanation": "Câu hoàn chỉnh: “Let’s meet outside the theater”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “meet”, rồi mới đến phần còn lại “outside the theater”. Câu hoàn chỉnh: “Let’s meet outside the theater.”."
     },
     {
       "id": 49,
@@ -378,7 +378,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: This pencil/ belongs/ brother./ my/ to/",
       "options": [],
       "answer": "This pencil belongs to my brother.",
-      "explanation": "Câu kể: chủ ngữ “This pencil” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “This pencil belongs to my brother.”."
+      "explanation": "Câu kể: chủ ngữ “This pencil” đứng đầu, tiếp theo là động từ “belongs”, cuối cùng là phần bổ sung “to my brother”. Câu hoàn chỉnh: “This pencil belongs to my brother.”."
     },
     {
       "id": 55,
@@ -413,7 +413,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: dollars./ six/ Six bananas/ me/ cost/",
       "options": [],
       "answer": "Six bananas cost me six dollars.",
-      "explanation": "Câu kể: chủ ngữ “Six” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
+      "explanation": "Câu kể: chủ ngữ “Six bananas” đứng đầu, tiếp theo là động từ “cost”, cuối cùng là phần bổ sung “me six dollars”. Câu hoàn chỉnh: “Six bananas cost me six dollars.”."
     },
     {
       "id": 60,
@@ -469,7 +469,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: time./ first/ I won/ for/ the/",
       "options": [],
       "answer": "I won for the first time.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I won for the first time.”."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “won”, cuối cùng là phần bổ sung “for the first time”. Câu hoàn chỉnh: “I won for the first time.”."
     },
     {
       "id": 68,
@@ -553,7 +553,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: your hands/ before/ Wash/ meals./ eating/",
       "options": [],
       "answer": "Wash your hands before eating meals.",
-      "explanation": "Câu hoàn chỉnh: “Wash your hands before eating meals”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Wash” đứng ngay đầu câu, theo sau là “your hands before eating meals”. Câu hoàn chỉnh: “Wash your hands before eating meals.”."
     },
     {
       "id": 80,
@@ -672,7 +672,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Wash/ after/ coughing/ or sneezing./ your hands/",
       "options": [],
       "answer": "Wash your hands after coughing or sneezing.",
-      "explanation": "Câu hoàn chỉnh: “Wash your hands after coughing or sneezing”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Wash” đứng ngay đầu câu, theo sau là “your hands after coughing or sneezing”. Câu hoàn chỉnh: “Wash your hands after coughing or sneezing.”."
     },
     {
       "id": 97,
@@ -777,7 +777,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: to/ her friends/ come./ She expects/ all/",
       "options": [],
       "answer": "She expects all her friends to come.",
-      "explanation": "Câu kể: chủ ngữ “She expects all her friends to” đứng đầu, tiếp theo là động từ “come”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “She expects all her friends to come.”."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “expects”, cuối cùng là phần bổ sung “all her friends to come”. Câu hoàn chỉnh: “She expects all her friends to come.”."
     },
     {
       "id": 112,
@@ -833,7 +833,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: by plane./ to/ travels/ Mr. Ba/ China/",
       "options": [],
       "answer": "Mr. Ba travels to China by plane.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Ba” đứng đầu, tiếp theo là động từ “travels”, cuối cùng là phần bổ sung “to China by plane”. Câu hoàn chỉnh: “Mr. Ba travels to China by plane.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Ba” đứng đầu, tiếp theo là động từ “travels”, cuối cùng là phần bổ sung “to China by plane”. Câu hoàn chỉnh: “Mr. Ba travels to China by plane.”."
     },
     {
       "id": 120,
@@ -889,7 +889,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: rice./ Please give/ kilo of/ me/ a/",
       "options": [],
       "answer": "Please give me a kilo of rice.",
-      "explanation": "Câu hoàn chỉnh: “Please give me a kilo of rice”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “give me a kilo of rice”. Câu hoàn chỉnh: “Please give me a kilo of rice.”."
     },
     {
       "id": 128,
@@ -931,7 +931,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: milk./ produce/ cows/ Mr. Hoang’s/ much/",
       "options": [],
       "answer": "Mr. Hoang’s cows produce much milk.",
-      "explanation": "Câu kể: chủ ngữ “Mr” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mr. Hoang’s cows produce much milk.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Hoang” đứng đầu, viết liền với động từ thành “Hoang’s” (= Hoang is), rồi mới đến phần còn lại “cows produce much milk”. Câu hoàn chỉnh: “Mr. Hoang’s cows produce much milk.”."
     },
     {
       "id": 134,
@@ -994,21 +994,21 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: milk./ cows/ little/ Mr. Hanh’s/ produce/",
       "options": [],
       "answer": "Mr. Hanh’s cows produce little milk.",
-      "explanation": "Câu kể: chủ ngữ “Mr” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mr. Hanh’s cows produce little milk.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Hanh” đứng đầu, viết liền với động từ thành “Hanh’s” (= Hanh is), rồi mới đến phần còn lại “cows produce little milk”. Câu hoàn chỉnh: “Mr. Hanh’s cows produce little milk.”."
     },
     {
       "id": 143,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: business./ Mr. Lee usually/ abroad/ for/ goes/",
       "options": [],
       "answer": "Mr. Lee usually goes abroad for business.",
-      "explanation": "Câu kể: chủ ngữ “Mr. Lee” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “goes”, cuối cùng là phần bổ sung “abroad for business”. Câu hoàn chỉnh: “Mr. Lee usually goes abroad for business.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Lee” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “goes”, cuối cùng là phần bổ sung “abroad for business”. Câu hoàn chỉnh: “Mr. Lee usually goes abroad for business.”."
     },
     {
       "id": 144,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: dishes./ are my/ chicken/ favorite/ Fish and/",
       "options": [],
       "answer": "Fish and chicken are my favorite dishes.",
-      "explanation": "Câu kể: chủ ngữ “Fish” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Fish and chicken are my favorite dishes.”."
+      "explanation": "Câu kể: chủ ngữ “Fish and chicken” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “my favorite dishes”. Câu hoàn chỉnh: “Fish and chicken are my favorite dishes.”."
     },
     {
       "id": 145,
@@ -1085,14 +1085,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: the/ end/ Le Loi Street./ Go to/ of/",
       "options": [],
       "answer": "Go to the end of Le Loi Street.",
-      "explanation": "Câu hoàn chỉnh: “Go to the end of Le Loi Street”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Go” đứng ngay đầu câu, theo sau là “to the end of Le Loi Street”. Câu hoàn chỉnh: “Go to the end of Le Loi Street.”."
     },
     {
       "id": 156,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: They/ playing/ at the moment./ games/ aren't/",
       "options": [],
       "answer": "They aren't playing games at the moment.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “They aren't playing games at the moment.”."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, tiếp theo là “aren't”, cuối cùng là phần còn lại “playing games at the moment”. Câu hoàn chỉnh: “They aren't playing games at the moment.”."
     },
     {
       "id": 157,
@@ -1309,7 +1309,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: after/ my house/ come to/ Let’s/ school./",
       "options": [],
       "answer": "Let’s come to my house after school.",
-      "explanation": "Câu hoàn chỉnh: “Let’s come to my house after school”. Đây là câu mệnh lệnh hoặc lời đề nghị: động từ nguyên mẫu đứng đầu câu, sau đó là tân ngữ hoặc cụm chỉ nơi chốn/thời gian."
+      "explanation": "Câu rủ rê bắt đầu bằng “Let’s”, ngay sau phải là động từ nguyên mẫu “come”, rồi mới đến phần còn lại “to my house after school”. Câu hoàn chỉnh: “Let’s come to my house after school.”."
     },
     {
       "id": 188,

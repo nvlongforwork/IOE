@@ -270,7 +270,7 @@
       "question": "on Sunday?/ How many people/ invite to the party/ are you/ going to/",
       "options": [],
       "answer": "How many people are you going to invite to the party on Sunday?",
-      "explanation": "“How many” hỏi số lượng danh từ đếm được, vì vậy “people” phải ở dạng số nhiều. Không dùng dạng số ít sau *how many*. Câu đúng là: “How many people are you going to invite to the party on Sunday?”. Nguồn đối chiếu: đề IOE gốc số 21, câu 48."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many people are you going to invite to the party on Sunday?”. Nguồn đối chiếu: đề IOE gốc số 21, câu 48."
     },
     {
       "id": 31,
@@ -329,7 +329,7 @@
       "question": "How many/ does/ hours/ your father work?/ a day/",
       "options": [],
       "answer": "How many hours a day does your father work?",
-      "explanation": "“How many” hỏi số lượng danh từ đếm được, vì vậy “hours” phải ở dạng số nhiều. Không dùng dạng số ít sau *how many*. Câu đúng là: “How many hours a day does your father work?”. Nguồn đối chiếu: đề IOE gốc số 27, câu 35."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your father” và phần còn lại. Câu hoàn chỉnh: “How many hours a day does your father work?”. Nguồn đối chiếu: đề IOE gốc số 27, câu 35."
     },
     {
       "id": 38,
@@ -393,7 +393,7 @@
       "question": "train leaves?/ How much/ time do/ we have/ before the/",
       "options": [],
       "answer": "How much time do we have before the train leaves?",
-      "explanation": "“How much time do we have before the train leaves?” cần khớp với từ chỉ số lượng/chủ ngữ trong câu. Khi danh từ đếm được có số lượng lớn hơn một, phải dùng dạng số nhiều; với danh từ không đếm được không thêm “-s/-es”. Câu đúng là: “How much time do we have before the train leaves?”. Nguồn đối chiếu: đề IOE gốc số 29, câu 75."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “How much time do we have before the train leaves?”. Nguồn đối chiếu: đề IOE gốc số 29, câu 75."
     },
     {
       "id": 45,
@@ -457,7 +457,7 @@
       "question": "you play/ badminton?/ week do/ times a/ How many/",
       "options": [],
       "answer": "How many times a week do you play badminton?",
-      "explanation": "“How many” hỏi số lượng danh từ đếm được, vì vậy “times” phải ở dạng số nhiều. Không dùng dạng số ít sau *how many*. Câu đúng là: “How many times a week do you play badminton?”. Nguồn đối chiếu: đề IOE gốc số 36, câu 149."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many times a week do you play badminton?”. Nguồn đối chiếu: đề IOE gốc số 36, câu 149."
     },
     {
       "id": 52,
@@ -478,7 +478,7 @@
       "question": "play tennis in/ tomorrow./ a competition/ are going to/ My sister and I/",
       "options": [],
       "answer": "My sister and I are going to play tennis in a competition tomorrow.",
-      "explanation": "Câu kể: chủ ngữ “My sister and I are going to” đứng đầu, tiếp theo là động từ “play”, cuối cùng là phần bổ sung “tennis in a competition tomorrow”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a competition tomorrow.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 46."
+      "explanation": "Câu kể: chủ ngữ “My sister and I” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to play tennis in a competition tomorrow”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a competition tomorrow.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 46."
     },
     {
       "id": 55,
@@ -541,7 +541,7 @@
       "question": "Put on/ your coat. It’s/ very/ outside./ cold/",
       "options": [],
       "answer": "Put on your coat. It’s very cold outside.",
-      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Put” đứng ngay đầu câu, theo sau là “on your coat. It’s very cold outside”. Câu hoàn chỉnh: “Put on your coat. It’s very cold outside.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 75."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Put on your coat” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “very cold outside”. Câu hoàn chỉnh: “Put on your coat. It’s very cold outside.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 75."
     },
     {
       "id": 64,
@@ -709,7 +709,7 @@
       "question": "Linda and Peter/ long flight/ from Jakarta/ to Tokyo./ had a/",
       "options": [],
       "answer": "Linda and Peter had a long flight from Jakarta to Tokyo.",
-      "explanation": "Câu kể: chủ ngữ “Linda and Peter” đứng đầu, tiếp theo là động từ “had”, cuối cùng là phần bổ sung “a long flight from Jakarta to Tokyo”. Câu hoàn chỉnh: “Linda and Peter had a long flight from Jakarta to Tokyo.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 4."
+      "explanation": "Câu kể: chủ ngữ “Linda and Peter” đứng đầu, tiếp theo là “had”, cuối cùng là phần còn lại “a long flight from Jakarta to Tokyo”. Câu hoàn chỉnh: “Linda and Peter had a long flight from Jakarta to Tokyo.”. Nguồn đối chiếu: đề IOE gốc số 40, câu 4."
     },
     {
       "id": 88,
@@ -765,7 +765,7 @@
       "question": "going to/ rain./ Remember to/ take your/ umbrella. It’s/",
       "options": [],
       "answer": "Remember to take your umbrella. It’s going to rain.",
-      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Remember” đứng ngay đầu câu, theo sau là “to take your umbrella. It’s going to rain”. Câu hoàn chỉnh: “Remember to take your umbrella. It’s going to rain.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 134."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Remember to take your umbrella” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “going to rain”. Câu hoàn chỉnh: “Remember to take your umbrella. It’s going to rain.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 134."
     },
     {
       "id": 96,
@@ -849,7 +849,7 @@
       "question": "to/ ride my bicycle./ taught/ me/ My grandfather/",
       "options": [],
       "answer": "My grandfather taught me to ride my bicycle.",
-      "explanation": "Câu kể: chủ ngữ “My grandfather taught me to” đứng đầu, tiếp theo là động từ “ride”, cuối cùng là phần bổ sung “my bicycle”. Câu hoàn chỉnh: “My grandfather taught me to ride my bicycle.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 36."
+      "explanation": "Câu kể: chủ ngữ “My grandfather” đứng đầu, tiếp theo là động từ “taught”, cuối cùng là phần bổ sung “me to ride my bicycle”. Câu hoàn chỉnh: “My grandfather taught me to ride my bicycle.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 36."
     },
     {
       "id": 108,
@@ -933,7 +933,7 @@
       "question": "are going to/ My sister and I/ play tennis in/ on Saturday morning./ a school sports event/",
       "options": [],
       "answer": "My sister and I are going to play tennis in a school sports event on Saturday morning.",
-      "explanation": "Câu kể: chủ ngữ “My sister and I are going to” đứng đầu, tiếp theo là động từ “play”, cuối cùng là phần bổ sung “tennis in a school sports event on Saturday morning”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a school sports event on Saturday morning.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 141."
+      "explanation": "Câu kể: chủ ngữ “My sister and I” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to play tennis in a school sports event on Saturday morning”. Câu hoàn chỉnh: “My sister and I are going to play tennis in a school sports event on Saturday morning.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 141."
     },
     {
       "id": 120,
@@ -1101,7 +1101,7 @@
       "question": "of water./ Today, it’s/ very hot. People/ a lot/ should drink/",
       "options": [],
       "answer": "Today, it’s very hot. People should drink a lot of water.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Today” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “it’s” và phần còn lại. Câu hoàn chỉnh: “Today, it’s very hot. People should drink a lot of water.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 27."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Today, it’s very hot” đứng trước; câu sau: chủ ngữ “People” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “drink a lot of water”. Câu hoàn chỉnh: “Today, it’s very hot. People should drink a lot of water.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 27."
     },
     {
       "id": 144,
@@ -1122,7 +1122,7 @@
       "question": "programme?/ favourite TV/ - It’s/ What’s your/ “The Voice Kids”./",
       "options": [],
       "answer": "What’s your favourite TV programme? - It’s “The Voice Kids”.",
-      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, viết liền với động từ thành “What’s” (= What is), rồi mới đến phần còn lại “your favourite TV programme? - It’s “The Voice Kids””. Câu hoàn chỉnh: “What’s your favourite TV programme? - It’s “The Voice Kids”.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 37."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What’s your favourite TV programme?” đứng trước; câu sau: câu kể theo trật tự chủ ngữ – động từ – phần bổ sung. Câu hoàn chỉnh: “What’s your favourite TV programme? - It’s “The Voice Kids”.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 37."
     },
     {
       "id": 147,
@@ -1143,7 +1143,7 @@
       "question": "Put on/ warm clothes./ It will be/ some more/ very cold./",
       "options": [],
       "answer": "It will be very cold. Put on some more warm clothes.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “be very cold. Put on some more warm clothes”. Câu hoàn chỉnh: “It will be very cold. Put on some more warm clothes.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 175."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “It will be very cold” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Put” đứng ngay đầu câu, theo sau là “on some more warm clothes”. Câu hoàn chỉnh: “It will be very cold. Put on some more warm clothes.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 175."
     },
     {
       "id": 150,

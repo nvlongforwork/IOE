@@ -462,14 +462,14 @@
       "question": "What/ this?/ is/ colour/",
       "options": [],
       "answer": "What colour is this?",
-      "explanation": "Trong câu “What colour is this?”, đặt từ hỏi “What” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “this” và phần còn lại. Câu hoàn chỉnh: “What colour is this?”."
     },
     {
       "id": 67,
       "question": "you/ song?/ Can/ sing/ a/",
       "options": [],
       "answer": "Can you sing a song?",
-      "explanation": "Trong câu “Can you sing a song?”, đưa “Can” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you sing a song?”."
     },
     {
       "id": 68,
@@ -483,7 +483,7 @@
       "question": "ask you/ a question?/ I/ May/",
       "options": [],
       "answer": "May I ask you a question?",
-      "explanation": "Trong câu “May I ask you a question?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I ask you a question?”."
     },
     {
       "id": 70,
@@ -532,7 +532,7 @@
       "question": "are/ Mary./ Hi,/ you?/ How/",
       "options": [],
       "answer": "Hi, Mary. How are you?",
-      "explanation": "Trong câu “Hi, Mary. How are you?”, đưa “Hi” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Hi, Mary” đứng trước; câu sau: câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Hi, Mary. How are you?”."
     },
     {
       "id": 77,
@@ -546,7 +546,7 @@
       "question": "John./ How/ are/ Hi, I’m/ you?/",
       "options": [],
       "answer": "Hi, I’m John. How are you?",
-      "explanation": "Trong câu “Hi, I’m John. How are you?”, đưa “Hi” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Hi, I’m John” đứng trước; câu sau: câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Hi, I’m John. How are you?”."
     },
     {
       "id": 79,
@@ -574,7 +574,7 @@
       "question": "Is/ that/ Viet?/",
       "options": [],
       "answer": "Is that Viet?",
-      "explanation": "Trong câu “Is that Viet?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that Viet”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that Viet?”."
     },
     {
       "id": 83,
@@ -588,7 +588,7 @@
       "question": "the/ at/ picture./ Look/",
       "options": [],
       "answer": "Look at the picture.",
-      "explanation": "Trong câu “Look at the picture”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Look”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Look” đứng ngay đầu câu, theo sau là “at the picture”. Câu hoàn chỉnh: “Look at the picture.”."
     },
     {
       "id": 85,
@@ -616,14 +616,14 @@
       "question": "at/ that/ blue/ picture./ Look/",
       "options": [],
       "answer": "Look at that blue picture.",
-      "explanation": "Trong câu “Look at that blue picture”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Look”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Look” đứng ngay đầu câu, theo sau là “at that blue picture”. Câu hoàn chỉnh: “Look at that blue picture.”."
     },
     {
       "id": 89,
       "question": "two/ There/ are/ pencil boxes./",
       "options": [],
       "answer": "There are two pencil boxes.",
-      "explanation": "Câu “There are two pencil boxes” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “two pencil boxes” mà câu nói tới. Câu hoàn chỉnh: “There are two pencil boxes.”."
     },
     {
       "id": 90,
@@ -637,14 +637,14 @@
       "question": "is/ your teacher?/ old/ How/",
       "options": [],
       "answer": "How old is your teacher?",
-      "explanation": "Trong câu “How old is your teacher?”, đặt từ hỏi “How” ở đầu, rồi đến “is”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your teacher” và phần còn lại. Câu hoàn chỉnh: “How old is your teacher?”."
     },
     {
       "id": 92,
       "question": "in/ There/ that box./ are/ many toys/",
       "options": [],
       "answer": "There are many toys in that box.",
-      "explanation": "Câu “There are many toys in that box” dùng cấu trúc “There are + danh từ + nơi chốn” để nói có người/vật ở đâu."
+      "explanation": "Câu đảo ngữ mở đầu bằng “There”: ngay sau là động từ “are”, rồi mới đến danh từ “many toys in that box” mà câu nói tới. Câu hoàn chỉnh: “There are many toys in that box.”."
     },
     {
       "id": 93,
@@ -672,21 +672,21 @@
       "question": "May I/ pencil/ close/ box?/ your/",
       "options": [],
       "answer": "May I close your pencil box?",
-      "explanation": "Trong câu “May I close your pencil box?”, đưa “May” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I close your pencil box?”."
     },
     {
       "id": 97,
       "question": "name, Nam?/ your/ How do/ you spell/",
       "options": [],
       "answer": "How do you spell your name, Nam?",
-      "explanation": "Trong câu “How do you spell your name, Nam?”, đặt từ hỏi “How” ở đầu, rồi đến “do”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How do you spell your name, Nam?”."
     },
     {
       "id": 98,
       "question": "Close/ your book,/ please!/",
       "options": [],
       "answer": "Close your book, please!",
-      "explanation": "Trong câu “Close your book, please!”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Close”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Close” đứng ngay đầu câu, theo sau là “your book, please”. Câu hoàn chỉnh: “Close your book, please!”."
     },
     {
       "id": 99,
@@ -700,28 +700,28 @@
       "question": "that/ his/ Is/ teacher?/",
       "options": [],
       "answer": "Is that his teacher?",
-      "explanation": "Trong câu “Is that his teacher?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “that his”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is that his teacher?”."
     },
     {
       "id": 101,
       "question": "books/ Are there/ your bedroom?/ any/ in/",
       "options": [],
       "answer": "Are there any books in your bedroom?",
-      "explanation": "Trong câu “Are there any books in your bedroom?”, đưa “Are” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any books in your bedroom?”."
     },
     {
       "id": 102,
       "question": "you/ later./ See/ Goodbye./",
       "options": [],
       "answer": "Goodbye. See you later.",
-      "explanation": "Câu kể: chủ ngữ “Goodbye” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Goodbye. See you later.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Goodbye” đứng trước; câu sau: câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “See” đứng ngay đầu câu, theo sau là “you later”. Câu hoàn chỉnh: “Goodbye. See you later.”."
     },
     {
       "id": 103,
       "question": "gym/ the/ Is/ large?/",
       "options": [],
       "answer": "Is the gym large?",
-      "explanation": "Trong câu “Is the gym large?”, đưa “Is” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the gym”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the gym large?”."
     },
     {
       "id": 104,
@@ -742,21 +742,21 @@
       "question": "Listen/ please./ teacher,/ the/ to/",
       "options": [],
       "answer": "Listen to the teacher, please.",
-      "explanation": "Trong câu “Listen to the teacher, please”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Listen”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Listen” đứng ngay đầu câu, theo sau là “to the teacher, please”. Câu hoàn chỉnh: “Listen to the teacher, please.”."
     },
     {
       "id": 107,
       "question": "Green./ Miss/ Goodbye,/",
       "options": [],
       "answer": "Goodbye, Miss Green.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Goodbye” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Miss” và phần còn lại. Câu hoàn chỉnh: “Goodbye, Miss Green.”."
+      "explanation": "Lời chào “Goodbye” đứng đầu, sau dấu phẩy mới đến phần còn lại “Miss Green”. Câu hoàn chỉnh: “Goodbye, Miss Green.”."
     },
     {
       "id": 108,
       "question": "your book,/ Open/ please!/",
       "options": [],
       "answer": "Open your book, please!",
-      "explanation": "Trong câu “Open your book, please!”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Open”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Open” đứng ngay đầu câu, theo sau là “your book, please”. Câu hoàn chỉnh: “Open your book, please!”."
     },
     {
       "id": 109,
@@ -784,49 +784,49 @@
       "question": "your/ to/ friend./ Listen/",
       "options": [],
       "answer": "Listen to your friend.",
-      "explanation": "Trong câu “Listen to your friend”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Listen”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Listen” đứng ngay đầu câu, theo sau là “to your friend”. Câu hoàn chỉnh: “Listen to your friend.”."
     },
     {
       "id": 113,
       "question": "Simon./ Come/ over/ here,/",
       "options": [],
       "answer": "Come over here, Simon.",
-      "explanation": "Trong câu “Come over here, Simon”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Come”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Come” đứng ngay đầu câu, theo sau là “over here, Simon”. Câu hoàn chỉnh: “Come over here, Simon.”."
     },
     {
       "id": 114,
       "question": "the pink/ pen,/ please./ Give/ me/",
       "options": [],
       "answer": "Give me the pink pen, please.",
-      "explanation": "Trong câu “Give me the pink pen, please”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Give”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Give” đứng ngay đầu câu, theo sau là “me the pink pen, please”. Câu hoàn chỉnh: “Give me the pink pen, please.”."
     },
     {
       "id": 115,
       "question": "Don't/ girls!/ in class,/ talk/",
       "options": [],
       "answer": "Don't talk in class, girls!",
-      "explanation": "Trong câu “Don't talk in class, girls!”, đây là lời mệnh lệnh/đề nghị nên bắt đầu bằng “Don't”, sau đó là đối tượng hoặc bổ ngữ; không cần nêu chủ ngữ “you”."
+      "explanation": "Câu mệnh lệnh phủ định: “Don't” đứng đầu, ngay sau là động từ nguyên mẫu “talk”, rồi đến phần còn lại “in class, girls”. Câu hoàn chỉnh: “Don't talk in class, girls!”."
     },
     {
       "id": 116,
       "question": "that,/ Who's/ Peter?/",
       "options": [],
       "answer": "Who's that, Peter?",
-      "explanation": "Trong câu “Who's that, Peter?”, đưa “Who's” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Who”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “Who's that, Peter?”."
     },
     {
       "id": 117,
       "question": "Are/ sick/ you/ today?/",
       "options": [],
       "answer": "Are you sick today?",
-      "explanation": "Trong câu “Are you sick today?”, đưa “Are” lên đầu để tạo câu hỏi Yes/No, rồi đặt chủ ngữ và phần còn lại; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you sick today?”."
     },
     {
       "id": 118,
       "question": "books/ How/ there?/ many/ are/",
       "options": [],
       "answer": "How many books are there?",
-      "explanation": "Trong câu “How many books are there?”, đặt từ hỏi “How” ở đầu, rồi đến “are”, sau đó là chủ ngữ và nội dung cần hỏi; cuối câu dùng dấu hỏi."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many books are there?”."
     },
     {
       "id": 119,
