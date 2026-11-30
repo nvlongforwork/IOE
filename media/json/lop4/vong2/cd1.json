@@ -1337,14 +1337,14 @@
       "question": "does / neighbour / do? / your / What /",
       "options": [],
       "answer": "What does your neighbour do?",
-      "explanation": "Câu hỏi nghề nghiệp: What + does + S + do?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your neighbour do”. Câu hoàn chỉnh: “What does your neighbour do?”."
     },
     {
       "id": 142,
       "question": "swimming? Yes, / Nam like / Does / he does. /",
       "options": [],
       "answer": "Does Nam like swimming? Yes, he does.",
-      "explanation": "Câu hỏi với \"Does\" + trả lời ngắn \"Yes, he does.\""
+      "explanation": "Câu kể: chủ ngữ “Does Nam” đứng đầu, tiếp theo là động từ “like”, cuối cùng là phần bổ sung “swimming? Yes, he does”. Câu hoàn chỉnh: “Does Nam like swimming? Yes, he does.”."
     },
     {
       "id": 143,
@@ -1358,7 +1358,7 @@
       "question": "do you / play / badminton? / How / often /",
       "options": [],
       "answer": "How often do you play badminton?",
-      "explanation": "Câu hỏi tần suất: How often + do + you + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you play badminton?”."
     },
     {
       "id": 145,
@@ -1386,14 +1386,14 @@
       "question": "your / dress / in / my wardrobe? / Is /",
       "options": [],
       "answer": "Is your dress in my wardrobe?",
-      "explanation": "Câu hỏi Yes/No: Is + chủ ngữ + giới từ chỉ nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “your dress”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is your dress in my wardrobe?”."
     },
     {
       "id": 149,
       "question": "play / badminton / Can / well? / your sister /",
       "options": [],
       "answer": "Can your sister play badminton well?",
-      "explanation": "Câu hỏi với \"can\": Can + S + V nguyên thể + trạng từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “your sister”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can your sister play badminton well?”."
     },
     {
       "id": 150,
@@ -1407,28 +1407,28 @@
       "question": "in / blank. / the number / Write / the /",
       "options": [],
       "answer": "Write the number in the blank.",
-      "explanation": "Câu mệnh lệnh: Write + tân ngữ + nơi chốn."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Write” đứng ngay đầu câu, theo sau là “the number in the blank”. Câu hoàn chỉnh: “Write the number in the blank.”."
     },
     {
       "id": 152,
       "question": "is / under / schoolbag, Peter? / What / your /",
       "options": [],
       "answer": "What is under your schoolbag, Peter?",
-      "explanation": "Câu hỏi vị trí: What + is + under + tân ngữ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “under your schoolbag, Peter”. Câu hoàn chỉnh: “What is under your schoolbag, Peter?”."
     },
     {
       "id": 153,
       "question": "is / favourite / What / food? / Linh’s /",
       "options": [],
       "answer": "What is Linh’s favourite food?",
-      "explanation": "Câu hỏi: What + is + sở hữu cách + favourite + danh từ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “Linh’s favourite food”. Câu hoàn chỉnh: “What is Linh’s favourite food?”."
     },
     {
       "id": 154,
       "question": "on / weekends? / you do / do / What /",
       "options": [],
       "answer": "What do you do on weekends?",
-      "explanation": "Câu hỏi thói quen: What + do + you + do + on weekends?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you do on weekends”. Câu hoàn chỉnh: “What do you do on weekends?”."
     },
     {
       "id": 155,
@@ -1449,7 +1449,7 @@
       "question": "sports / play? / uncle / does your / Which /",
       "options": [],
       "answer": "Which sports does your uncle play?",
-      "explanation": "Câu hỏi với \"which\": Which + danh từ + does + S + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your uncle” và phần còn lại. Câu hoàn chỉnh: “Which sports does your uncle play?”."
     },
     {
       "id": 158,
@@ -1477,7 +1477,7 @@
       "question": "give / chair / to me. / Please / the /",
       "options": [],
       "answer": "Please give the chair to me.",
-      "explanation": "Câu mệnh lệnh: Please + give + tân ngữ + to + người."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “give the chair to me”. Câu hoàn chỉnh: “Please give the chair to me.”."
     },
     {
       "id": 162,
@@ -1498,7 +1498,7 @@
       "question": "Peter / does / like best? / What / subject /",
       "options": [],
       "answer": "What subject does Peter like best?",
-      "explanation": "Câu hỏi: What + danh từ + does + S + like best?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Peter” và phần còn lại. Câu hoàn chỉnh: “What subject does Peter like best?”."
     },
     {
       "id": 165,
@@ -1533,7 +1533,7 @@
       "question": "is / What / Mom’s / favourite cake, / Dad? /",
       "options": [],
       "answer": "What is Mom’s favourite cake, Dad?",
-      "explanation": "Câu hỏi: What + is + sở hữu cách + favourite + danh từ + , tên người?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “Mom’s favourite cake, Dad”. Câu hoàn chỉnh: “What is Mom’s favourite cake, Dad?”."
     },
     {
       "id": 170,
@@ -1575,28 +1575,28 @@
       "question": "work / in / your uncle / Does / the factory? /",
       "options": [],
       "answer": "Does your uncle work in the factory?",
-      "explanation": "Câu hỏi với \"Does\": Does + S + V nguyên thể + nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your uncle”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your uncle work in the factory?”."
     },
     {
       "id": 176,
       "question": "Did / the piano / evening? / yesterday / you play /",
       "options": [],
       "answer": "Did you play the piano yesterday evening?",
-      "explanation": "Câu hỏi quá khứ: Did + S + V nguyên thể + trạng ngữ quá khứ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Did” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Did you play the piano yesterday evening?”."
     },
     {
       "id": 177,
       "question": "on Sundays? / do / does / What / your father /",
       "options": [],
       "answer": "What does your father do on Sundays?",
-      "explanation": "Câu hỏi: What + does + S + do + on + thứ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your father do on Sundays”. Câu hoàn chỉnh: “What does your father do on Sundays?”."
     },
     {
       "id": 178,
       "question": "a can / me / Please / of coke. / give /",
       "options": [],
       "answer": "Please give me a can of coke.",
-      "explanation": "Câu mệnh lệnh: Please give me + a can of + danh từ."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “give me a can of coke”. Câu hoàn chỉnh: “Please give me a can of coke.”."
     },
     {
       "id": 179,
@@ -1645,7 +1645,7 @@
       "question": "What / your / nationality is / grandfather? /",
       "options": [],
       "answer": "What nationality is your grandfather?",
-      "explanation": "Câu hỏi quốc tịch: What nationality + is + S?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your grandfather” và phần còn lại. Câu hoàn chỉnh: “What nationality is your grandfather?”."
     },
     {
       "id": 186,
@@ -1659,14 +1659,14 @@
       "question": "Does she / like / music club? / in the / singing /",
       "options": [],
       "answer": "Does she like singing in the music club?",
-      "explanation": "Câu hỏi với \"Does\" + like + V-ing."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does she like singing in the music club?”."
     },
     {
       "id": 188,
       "question": "teddy / any / Are there / bears on / the bookshelf? /",
       "options": [],
       "answer": "Are there any teddy bears on the bookshelf?",
-      "explanation": "Câu hỏi \"Are there any + danh từ số nhiều + nơi chốn?\""
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any teddy bears on the bookshelf?”."
     },
     {
       "id": 189,

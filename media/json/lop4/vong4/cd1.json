@@ -1358,7 +1358,7 @@
       "question": "Tell / what you / your partners / do, please. / can /",
       "options": [],
       "answer": "Tell your partners what you can do, please.",
-      "explanation": "Câu mệnh lệnh: Tell + tân ngữ + mệnh đề what-clause + please."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Tell” đứng ngay đầu câu, theo sau là “your partners what you can do, please”. Câu hoàn chỉnh: “Tell your partners what you can do, please.”."
     },
     {
       "id": 145,
@@ -1379,7 +1379,7 @@
       "question": "Is Sarah’s / of / birthday / October? / on the first /",
       "options": [],
       "answer": "Is Sarah’s birthday on the first of October?",
-      "explanation": "Câu hỏi Yes/No: Is + sở hữu cách + birthday + on + ngày?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Sarah’s”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Sarah’s birthday on the first of October?”."
     },
     {
       "id": 148,
@@ -1393,14 +1393,14 @@
       "question": "stores / near / our school? / Are there / any photocopy /",
       "options": [],
       "answer": "Are there any photocopy stores near our school?",
-      "explanation": "Câu hỏi \"Are there any + danh từ số nhiều + near + nơi chốn?\""
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any photocopy stores near our school?”."
     },
     {
       "id": 150,
       "question": "to be / Phillip / an engineer? / want / Why does /",
       "options": [],
       "answer": "Why does Phillip want to be an engineer?",
-      "explanation": "Câu hỏi lý do: Why + does + S + want to be + nghề nghiệp?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Phillip” và phần còn lại. Câu hoàn chỉnh: “Why does Phillip want to be an engineer?”."
     },
     {
       "id": 151,
@@ -1449,7 +1449,7 @@
       "question": "younger brother? / with his / Is Fred / reading a / book /",
       "options": [],
       "answer": "Is Fred reading a book with his younger brother?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: Is + S + V-ing + with + tân ngữ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Fred”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Fred reading a book with his younger brother?”."
     },
     {
       "id": 158,
@@ -1498,7 +1498,7 @@
       "question": "going to do / anything / and you / Are your father / tonight? /",
       "options": [],
       "answer": "Are your father and you going to do anything tonight?",
-      "explanation": "Câu hỏi tương lai gần: Are + S + going to + V + tonight?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “your father”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are your father and you going to do anything tonight?”."
     },
     {
       "id": 165,
@@ -1512,7 +1512,7 @@
       "question": "Where is / your / class / next weekend? / going for a picnic /",
       "options": [],
       "answer": "Where is your class going for a picnic next weekend?",
-      "explanation": "Câu hỏi Wh- ở tương lai gần: Where + is + S + going…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your class” và phần còn lại. Câu hoàn chỉnh: “Where is your class going for a picnic next weekend?”."
     },
     {
       "id": 167,
@@ -1638,7 +1638,7 @@
       "question": "with her / the moment? / playing tennis / Is Ha / father at /",
       "options": [],
       "answer": "Is Ha playing tennis with her father at the moment?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: Is + S + V-ing + at the moment?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “Ha”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is Ha playing tennis with her father at the moment?”."
     },
     {
       "id": 185,

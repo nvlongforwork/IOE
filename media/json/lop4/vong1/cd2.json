@@ -1097,7 +1097,7 @@
       "question": "or cats? / you / dogs / Do / like /",
       "options": [],
       "answer": "Do you like dogs or cats?",
-      "explanation": "Câu hỏi lựa chọn: Do you like A or B?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like dogs or cats?”."
     },
     {
       "id": 122,
@@ -1132,7 +1132,7 @@
       "question": "Is / Thursday, / Thomas? / today /",
       "options": [],
       "answer": "Is today Thursday, Thomas?",
-      "explanation": "Câu hỏi Yes/No với \"be\": Is + today + thứ + , tên người?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “today”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is today Thursday, Thomas?”."
     },
     {
       "id": 127,
@@ -1146,7 +1146,7 @@
       "question": "they do / What do / free time? / in their /",
       "options": [],
       "answer": "What do they do in their free time?",
-      "explanation": "Câu hỏi: What + do + they + do + in their free time?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “they do in their free time”. Câu hoàn chỉnh: “What do they do in their free time?”."
     },
     {
       "id": 129,
@@ -1181,7 +1181,7 @@
       "question": "do you / Sunday morning? / What / do / on /",
       "options": [],
       "answer": "What do you do on Sunday morning?",
-      "explanation": "Câu hỏi thói quen: What + do + you + do + on Sunday morning?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you do on Sunday morning”. Câu hoàn chỉnh: “What do you do on Sunday morning?”."
     },
     {
       "id": 134,
@@ -1223,14 +1223,14 @@
       "question": "a cup / Does / want / Minh / of tea? /",
       "options": [],
       "answer": "Does Minh want a cup of tea?",
-      "explanation": "Câu hỏi với \"Does\": Does + S + want + a cup of tea?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Minh”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Minh want a cup of tea?”."
     },
     {
       "id": 140,
       "question": "your / in / my pen / school bag? / Is /",
       "options": [],
       "answer": "Is my pen in your school bag?",
-      "explanation": "Câu hỏi với \"be\": Is + my pen + in your school bag?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “my pen”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is my pen in your school bag?”."
     },
     {
       "id": 141,
@@ -1251,7 +1251,7 @@
       "question": "your friend? / did you / time / see / What /",
       "options": [],
       "answer": "What time did you see your friend?",
-      "explanation": "Câu hỏi quá khứ: What time + did + S + V nguyên thể?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What time did you see your friend?”."
     },
     {
       "id": 144,
@@ -1279,7 +1279,7 @@
       "question": "Is it / a green / it isn’t. / kite? – No, /",
       "options": [],
       "answer": "Is it a green kite? – No, it isn’t.",
-      "explanation": "Câu hỏi Yes/No + trả lời phủ định ngắn \"No, it isn't.\""
+      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is it a green kite? – No, it isn’t.”."
     },
     {
       "id": 148,
@@ -1293,21 +1293,21 @@
       "question": "Stadium? / is / Where / My Dinh /",
       "options": [],
       "answer": "Where is My Dinh Stadium?",
-      "explanation": "Câu hỏi vị trí: Where + is + tên địa điểm?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “My Dinh” và phần còn lại. Câu hoàn chỉnh: “Where is My Dinh Stadium?”."
     },
     {
       "id": 150,
       "question": "yesterday? / your aunts / were / Where /",
       "options": [],
       "answer": "Where were your aunts yesterday?",
-      "explanation": "Câu hỏi quá khứ với \"be\" số nhiều: Where were…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “were”, rồi mới đến chủ ngữ “your aunts” và phần còn lại. Câu hoàn chỉnh: “Where were your aunts yesterday?”."
     },
     {
       "id": 151,
       "question": "have / do you / What / your school bag? / in /",
       "options": [],
       "answer": "What do you have in your school bag?",
-      "explanation": "Câu hỏi: What + do + you + have + in your school bag?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you have in your school bag”. Câu hoàn chỉnh: “What do you have in your school bag?”."
     },
     {
       "id": 152,
@@ -1321,14 +1321,14 @@
       "question": "Is / today? – No, / Saturday. / it Sunday / it’s /",
       "options": [],
       "answer": "Is it Sunday today? – No, it’s Saturday.",
-      "explanation": "Câu hỏi về thứ + câu trả lời phủ định kèm thông tin đúng."
+      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is it Sunday today? – No, it’s Saturday.”."
     },
     {
       "id": 154,
       "question": "What time / does / go to / your mother / work? /",
       "options": [],
       "answer": "What time does your mother go to work?",
-      "explanation": "Câu hỏi giờ giấc với chủ ngữ số ít: What time + does + S + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your mother” và phần còn lại. Câu hoàn chỉnh: “What time does your mother go to work?”."
     },
     {
       "id": 155,
@@ -1356,7 +1356,7 @@
       "question": "Phong’s / Do you / date of / know / birth? /",
       "options": [],
       "answer": "Do you know Phong’s date of birth?",
-      "explanation": "Câu hỏi: Do + you + know + sở hữu cách + date of birth?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you know Phong’s date of birth?”."
     },
     {
       "id": 159,
@@ -1398,14 +1398,14 @@
       "question": "early / Can you / morning? / in the / get up /",
       "options": [],
       "answer": "Can you get up early in the morning?",
-      "explanation": "Câu hỏi với \"can\": Can + you + V nguyên thể + trạng ngữ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you get up early in the morning?”."
     },
     {
       "id": 165,
       "question": "last weekend? / What / did you / do /",
       "options": [],
       "answer": "What did you do last weekend?",
-      "explanation": "Câu hỏi quá khứ: What + did + you + do + last weekend?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “did”, rồi đến phần còn lại “you do last weekend”. Câu hoàn chỉnh: “What did you do last weekend?”."
     },
     {
       "id": 166,
@@ -1419,14 +1419,14 @@
       "question": "do? / can’t / What / a monkey /",
       "options": [],
       "answer": "What can’t a monkey do?",
-      "explanation": "Câu hỏi phủ định với \"can't\": What + can't + S + do?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “can”, rồi đến phần còn lại “’t a monkey do”. Câu hoàn chỉnh: “What can’t a monkey do?”."
     },
     {
       "id": 168,
       "question": "is your / favourite / food, Mai? / What /",
       "options": [],
       "answer": "What is your favourite food, Mai?",
-      "explanation": "Câu hỏi: What is your favourite + danh từ + , tên người?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your favourite food, Mai”. Câu hoàn chỉnh: “What is your favourite food, Mai?”."
     },
     {
       "id": 169,
@@ -1440,7 +1440,7 @@
       "question": "When / you / have / do / English? /",
       "options": [],
       "answer": "When do you have English?",
-      "explanation": "Câu hỏi thời gian: When + do + you + have + môn học?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “When do you have English?”."
     },
     {
       "id": 171,
@@ -1454,7 +1454,7 @@
       "question": "you / the / Are / playing / piano? /",
       "options": [],
       "answer": "Are you playing the piano?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: Are + you + V-ing?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you playing the piano?”."
     },
     {
       "id": 173,
@@ -1468,7 +1468,7 @@
       "question": "have / daughters? / he / Does / two /",
       "options": [],
       "answer": "Does he have two daughters?",
-      "explanation": "Câu hỏi với \"Does\": Does + he + have + số lượng + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he have two daughters?”."
     },
     {
       "id": 175,
@@ -1531,49 +1531,49 @@
       "question": "ride / a horse? – No, / I can’t. / you / Can /",
       "options": [],
       "answer": "Can you ride a horse? – No, I can’t.",
-      "explanation": "Câu hỏi với \"Can\" + trả lời phủ định ngắn."
+      "explanation": "Câu kể: chủ ngữ “Can you” đứng đầu, tiếp theo là động từ “ride”, cuối cùng là phần bổ sung “a horse? – No, I can’t”. Câu hoàn chỉnh: “Can you ride a horse? – No, I can’t.”."
     },
     {
       "id": 184,
       "question": "an / Where / architect / work? / does /",
       "options": [],
       "answer": "Where does an architect work?",
-      "explanation": "Câu hỏi nơi làm việc: Where + does + S + work?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “an architect” và phần còn lại. Câu hoàn chỉnh: “Where does an architect work?”."
     },
     {
       "id": 185,
       "question": "time does / the gym? / What / your father / go to /",
       "options": [],
       "answer": "What time does your father go to the gym?",
-      "explanation": "Câu hỏi giờ giấc: What time + does + S + go to…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your father” và phần còn lại. Câu hoàn chỉnh: “What time does your father go to the gym?”."
     },
     {
       "id": 186,
       "question": "Why / English? / like / does / Mai /",
       "options": [],
       "answer": "Why does Mai like English?",
-      "explanation": "Câu hỏi lý do: Why + does + S + like + tân ngữ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Mai” và phần còn lại. Câu hoàn chỉnh: “Why does Mai like English?”."
     },
     {
       "id": 187,
       "question": "there? / bicycles / are / many / How /",
       "options": [],
       "answer": "How many bicycles are there?",
-      "explanation": "Câu hỏi số lượng: How many + danh từ số nhiều + are there?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many bicycles are there?”."
     },
     {
       "id": 188,
       "question": "you / What / do / like, / George? /",
       "options": [],
       "answer": "What do you like, George?",
-      "explanation": "Câu hỏi sở thích: What + do + you + like + , tên người?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you like, George”. Câu hoàn chỉnh: “What do you like, George?”."
     },
     {
       "id": 189,
       "question": "bicycle? / big / a / Is / it /",
       "options": [],
       "answer": "Is it a big bicycle?",
-      "explanation": "Câu hỏi Yes/No: Is + it + a + tính từ + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “it”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is it a big bicycle?”."
     },
     {
       "id": 190,
@@ -1587,7 +1587,7 @@
       "question": "grandfather? / is / How / old / your /",
       "options": [],
       "answer": "How old is your grandfather?",
-      "explanation": "Câu hỏi tuổi: How old + is + S?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your grandfather” và phần còn lại. Câu hoàn chỉnh: “How old is your grandfather?”."
     },
     {
       "id": 192,
@@ -1622,7 +1622,7 @@
       "question": "pencil? / that / colour / is / What /",
       "options": [],
       "answer": "What colour is that pencil?",
-      "explanation": "Câu hỏi màu sắc: What colour + is + that + danh từ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “that pencil” và phần còn lại. Câu hoàn chỉnh: “What colour is that pencil?”."
     },
     {
       "id": 197,
@@ -1650,7 +1650,7 @@
       "question": "animals / does / like? / Nam / What /",
       "options": [],
       "answer": "What animals does Nam like?",
-      "explanation": "Câu hỏi: What + danh từ + does + S + like?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Nam” và phần còn lại. Câu hoàn chỉnh: “What animals does Nam like?”."
     }
   ],
   "part_B": [],

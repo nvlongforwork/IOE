@@ -527,7 +527,7 @@
       "question": "eat/ at night./ You shouldn’t/ candies/ too many/",
       "options": [],
       "answer": "You shouldn’t eat too many candies at night.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too many candies at night”. Câu hoàn chỉnh: “You shouldn’t eat too many candies at night.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 71."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “shouldn’t”), tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too many candies at night”. Câu hoàn chỉnh: “You shouldn’t eat too many candies at night.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 71."
     },
     {
       "id": 62,
@@ -842,7 +842,7 @@
       "question": "You/ should be/ COVID-19./ at home to avoid/",
       "options": [],
       "answer": "You should be at home to avoid COVID-19.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “be at home to avoid COVID-19”. Câu hoàn chỉnh: “You should be at home to avoid COVID-19.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 31."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “be at home to avoid COVID-19”. Câu hoàn chỉnh: “You should be at home to avoid COVID-19.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 31."
     },
     {
       "id": 107,
@@ -940,7 +940,7 @@
       "question": "from now on./ study harder/ If you want to/ in the future, you should/ become an astronaut/",
       "options": [],
       "answer": "If you want to become an astronaut in the future, you should study harder from now on.",
-      "explanation": "Câu kể: chủ ngữ “If you want to become an astronaut in the future, you” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “study harder from now on”. Câu hoàn chỉnh: “If you want to become an astronaut in the future, you should study harder from now on.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 200."
+      "explanation": "Câu có hai vế. Vế phụ mở đầu bằng “If”: “If you want to become an astronaut in the future”; sau dấu phẩy mới đến vế chính “you should study harder from now on”. Câu hoàn chỉnh: “If you want to become an astronaut in the future, you should study harder from now on.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 200."
     },
     {
       "id": 121,
@@ -1003,7 +1003,7 @@
       "question": "from Sydney./ in Brooklyn,/ a small town/ about 50 kilometers/ They're/",
       "options": [],
       "answer": "They're in Brooklyn, a small town about 50 kilometers from Sydney.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, viết liền với động từ thành “They're” (= They are), rồi mới đến phần còn lại “in Brooklyn, a small town about 50 kilometers from Sydney”. Câu hoàn chỉnh: “They're in Brooklyn, a small town about 50 kilometers from Sydney.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 100."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “They're in Brooklyn” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “a small” và phần còn lại. Câu hoàn chỉnh: “They're in Brooklyn, a small town about 50 kilometers from Sydney.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 100."
     },
     {
       "id": 130,
@@ -1101,7 +1101,7 @@
       "question": "of water./ Today, it’s/ very hot. People/ a lot/ should drink/",
       "options": [],
       "answer": "Today, it’s very hot. People should drink a lot of water.",
-      "explanation": "Câu kể: chủ ngữ “Today, it’s very hot. People” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “drink a lot of water”. Câu hoàn chỉnh: “Today, it’s very hot. People should drink a lot of water.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 27."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Today” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “it’s” và phần còn lại. Câu hoàn chỉnh: “Today, it’s very hot. People should drink a lot of water.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 27."
     },
     {
       "id": 144,
@@ -1136,7 +1136,7 @@
       "question": "in the morning/ You should/ or afternoon./ go for/ a walk/",
       "options": [],
       "answer": "You should go for a walk in the morning or afternoon.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “go for a walk in the morning or afternoon”. Câu hoàn chỉnh: “You should go for a walk in the morning or afternoon.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 110."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “go for a walk in the morning or afternoon”. Câu hoàn chỉnh: “You should go for a walk in the morning or afternoon.”. Nguồn đối chiếu: đề IOE gốc số 42, câu 110."
     },
     {
       "id": 149,
@@ -1157,7 +1157,7 @@
       "question": "to scientific works./ our scientists/ We honoured/ for their/ contributions/",
       "options": [],
       "answer": "We honoured our scientists for their contributions to scientific works.",
-      "explanation": "Câu kể: chủ ngữ “We honoured our scientists for their contributions to scientific” đứng đầu, tiếp theo là động từ “works”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “We honoured our scientists for their contributions to scientific works.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 54."
+      "explanation": "Câu kể mở đầu bằng cụm chủ ngữ “We”…, động từ chính là “works”, sau đó mới đến phần bổ sung “”. Câu hoàn chỉnh: “We honoured our scientists for their contributions to scientific works.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 54."
     },
     {
       "id": 152,
@@ -1192,7 +1192,7 @@
       "question": "they/ hide-and-sick/ Last Sunday,/ at the park./ played/",
       "options": [],
       "answer": "Last Sunday, they played hide-and-sick at the park.",
-      "explanation": "Câu kể: chủ ngữ “Last Sunday, they” đứng đầu, tiếp theo là động từ “played”, cuối cùng là phần bổ sung “hide-and-sick at the park”. Câu hoàn chỉnh: “Last Sunday, they played hide-and-sick at the park.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 184."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Last Sunday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “they” và phần còn lại. Câu hoàn chỉnh: “Last Sunday, they played hide-and-sick at the park.”. Nguồn đối chiếu: đề IOE gốc số 43, câu 184."
     },
     {
       "id": 157,
@@ -1465,14 +1465,14 @@
       "question": "for places/ children look/ the other/ Meanwhile,/ to hide./",
       "options": [],
       "answer": "Meanwhile, the other children look for places to hide.",
-      "explanation": "Câu kể: chủ ngữ “Meanwhile, the other children” đứng đầu, tiếp theo là động từ “look”, cuối cùng là phần bổ sung “for places to hide”. Câu hoàn chỉnh: “Meanwhile, the other children look for places to hide.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 180."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Meanwhile” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “the other” và phần còn lại. Câu hoàn chỉnh: “Meanwhile, the other children look for places to hide.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 180."
     },
     {
       "id": 196,
       "question": "a day./ your teeth/ You should/ three times/ brush/",
       "options": [],
       "answer": "You should brush your teeth three times a day.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “brush your teeth three times a day”. Câu hoàn chỉnh: “You should brush your teeth three times a day.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 197."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “brush your teeth three times a day”. Câu hoàn chỉnh: “You should brush your teeth three times a day.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 197."
     },
     {
       "id": 197,

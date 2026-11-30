@@ -730,7 +730,7 @@
       "question": "princess living in a/ was a beautiful/ big castle./ Once upon/ a time, there/",
       "options": [],
       "answer": "Once upon a time, there was a beautiful princess living in a big castle.",
-      "explanation": "Câu kể: chủ ngữ “Once upon a time, there” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “a beautiful princess living in a big castle”. Câu hoàn chỉnh: “Once upon a time, there was a beautiful princess living in a big castle.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 161."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Once upon a time” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “Once upon a time, there was a beautiful princess living in a big castle.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 161."
     },
     {
       "id": 91,
@@ -898,7 +898,7 @@
       "question": "can’t/ motorbike here./ ride/ a/ You/",
       "options": [],
       "answer": "You can’t ride a motorbike here.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “’t ride a motorbike here”. Câu hoàn chỉnh: “You can’t ride a motorbike here.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 196."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “can”), tiếp theo là “can”, cuối cùng là phần còn lại “’t ride a motorbike here”. Câu hoàn chỉnh: “You can’t ride a motorbike here.”. Nguồn đối chiếu: đề IOE gốc số 39, câu 196."
     },
     {
       "id": 115,
@@ -947,7 +947,7 @@
       "question": "we/ like blindman’s/ Sometimes,/ bluff or hide-and-seek./ play games/",
       "options": [],
       "answer": "Sometimes, we play games like blindman’s bluff or hide-and-seek.",
-      "explanation": "Câu kể: chủ ngữ “Sometimes, we” đứng đầu, tiếp theo là động từ “play”, cuối cùng là phần bổ sung “games like blindman’s bluff or hide-and-seek”. Câu hoàn chỉnh: “Sometimes, we play games like blindman’s bluff or hide-and-seek.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 59."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Sometimes” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “we” và phần còn lại. Câu hoàn chỉnh: “Sometimes, we play games like blindman’s bluff or hide-and-seek.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 59."
     },
     {
       "id": 122,
@@ -989,7 +989,7 @@
       "question": "and her brother/ Both Barbara/ at school/ have lessons/ until 11.30./",
       "options": [],
       "answer": "Both Barbara and her brother have lessons at school until 11.30.",
-      "explanation": "Câu kể: chủ ngữ “Both Barbara and her brother” đứng đầu, tiếp theo là động từ “have”, cuối cùng là phần bổ sung “lessons at school until 11.30”. Câu hoàn chỉnh: “Both Barbara and her brother have lessons at school until 11.30.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 24."
+      "explanation": "Câu kể gồm hai vế nối bằng “until”: vế đầu “Both Barbara and her brother have lessons at school”, vế sau “11.30”. Câu hoàn chỉnh: “Both Barbara and her brother have lessons at school until 11.30.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 24."
     },
     {
       "id": 128,
@@ -1108,7 +1108,7 @@
       "question": "for two hours./ played football/ in the park/ On Sunday,/ my brother and I/",
       "options": [],
       "answer": "On Sunday, my brother and I played football in the park for two hours.",
-      "explanation": "Câu kể: chủ ngữ “On Sunday, my brother and I” đứng đầu, tiếp theo là động từ “played”, cuối cùng là phần bổ sung “football in the park for two hours”. Câu hoàn chỉnh: “On Sunday, my brother and I played football in the park for two hours.”. Nguồn đối chiếu: đề IOE gốc số 34, câu 148."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “On Sunday” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “my brother” và phần còn lại. Câu hoàn chỉnh: “On Sunday, my brother and I played football in the park for two hours.”. Nguồn đối chiếu: đề IOE gốc số 34, câu 148."
     },
     {
       "id": 145,

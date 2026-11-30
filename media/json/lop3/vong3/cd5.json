@@ -21,7 +21,7 @@
       "question": "Sắp xếp: your/ Open/ please./ books, /",
       "options": [],
       "answer": "Open your books, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Open your books, please.”. Nguồn đối chiếu: đề IOE gốc số 20, câu 197."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Open” đứng ngay đầu câu, theo sau là “your books, please”. Câu hoàn chỉnh: “Open your books, please.”. Nguồn đối chiếu: đề IOE gốc số 20, câu 197."
     },
     {
       "id": 4,
@@ -126,7 +126,7 @@
       "question": "Sắp xếp: Write/ a/ postcard/ a pen friend./ to/",
       "options": [],
       "answer": "Write a postcard to a pen friend.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Write a postcard to a pen friend.”. Nguồn đối chiếu: đề IOE gốc số 17, câu 196."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Write” đứng ngay đầu câu, theo sau là “a postcard to a pen friend”. Câu hoàn chỉnh: “Write a postcard to a pen friend.”. Nguồn đối chiếu: đề IOE gốc số 17, câu 196."
     },
     {
       "id": 19,
@@ -315,7 +315,7 @@
       "question": "Sắp xếp: the blue/ book, / me/ please./ Give/",
       "options": [],
       "answer": "Give me the blue book, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Give me the blue book, please.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 65."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Give” đứng ngay đầu câu, theo sau là “me the blue book, please”. Câu hoàn chỉnh: “Give me the blue book, please.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 65."
     },
     {
       "id": 46,
@@ -735,7 +735,7 @@
       "question": "Sắp xếp: see/ it./ Come/ and/",
       "options": [],
       "answer": "Come and see it.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Come and see it.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 190."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Come” đứng ngay đầu câu, theo sau là “and see it”. Câu hoàn chỉnh: “Come and see it.”. Nguồn đối chiếu: đề IOE gốc số 41, câu 190."
     },
     {
       "id": 106,
@@ -784,7 +784,7 @@
       "question": "Sắp xếp: please!/ Open/ your/ book, /",
       "options": [],
       "answer": "Open your book, please!",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Open your book, please!”. Nguồn đối chiếu: đề IOE gốc số 29, câu 95."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Open” đứng ngay đầu câu, theo sau là “your book, please”. Câu hoàn chỉnh: “Open your book, please!”. Nguồn đối chiếu: đề IOE gốc số 29, câu 95."
     },
     {
       "id": 113,
@@ -903,7 +903,7 @@
       "question": "Sắp xếp: to/ Happy/ Jane./ birthday/ you,/",
       "options": [],
       "answer": "Happy birthday to you, Jane.",
-      "explanation": "Câu kể: chủ ngữ “Happy” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Happy birthday to you, Jane.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 91."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Happy birthday to you” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Jane” và phần còn lại. Câu hoàn chỉnh: “Happy birthday to you, Jane.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 91."
     },
     {
       "id": 130,
@@ -917,7 +917,7 @@
       "question": "Sắp xếp: Hello, / Trang./ is/ my name/",
       "options": [],
       "answer": "Hello, my name is Trang.",
-      "explanation": "Câu kể: chủ ngữ “Hello, my name” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Trang”. Câu hoàn chỉnh: “Hello, my name is Trang.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 194."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Hello” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “my name” và phần còn lại. Câu hoàn chỉnh: “Hello, my name is Trang.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 194."
     },
     {
       "id": 132,
@@ -1064,7 +1064,7 @@
       "question": "Sắp xếp: door, / the/ Close/ please!/",
       "options": [],
       "answer": "Close the door, please!",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Close the door, please!”. Nguồn đối chiếu: đề IOE gốc số 32, câu 50."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Close” đứng ngay đầu câu, theo sau là “the door, please”. Câu hoàn chỉnh: “Close the door, please!”. Nguồn đối chiếu: đề IOE gốc số 32, câu 50."
     },
     {
       "id": 153,

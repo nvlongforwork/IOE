@@ -1097,21 +1097,21 @@
       "question": "is / that / Who / boy? / little /",
       "options": [],
       "answer": "Who is that little boy?",
-      "explanation": "Câu hỏi danh tính: Who + is + that + tính từ + danh từ?"
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “that little boy”. Câu hoàn chỉnh: “Who is that little boy?”."
     },
     {
       "id": 122,
       "question": "they / your / Are / teachers? / new /",
       "options": [],
       "answer": "Are they your new teachers?",
-      "explanation": "Câu hỏi Yes/No số nhiều: Are + they + your + danh từ số nhiều?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “they”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are they your new teachers?”."
     },
     {
       "id": 123,
       "question": "What / colour / is / your / house? /",
       "options": [],
       "answer": "What colour is your house?",
-      "explanation": "Câu hỏi màu sắc: What colour + is + your + danh từ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your house” và phần còn lại. Câu hoàn chỉnh: “What colour is your house?”."
     },
     {
       "id": 124,
@@ -1132,14 +1132,14 @@
       "question": "birthday, Huong? / When / will be / your next /",
       "options": [],
       "answer": "When will be your next birthday, Huong?",
-      "explanation": "Câu hỏi tương lai: When + will + be + cụm danh từ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “will”, rồi mới đến chủ ngữ “be” và phần còn lại. Câu hoàn chỉnh: “When will be your next birthday, Huong?”."
     },
     {
       "id": 127,
       "question": "Science / class? / is / the next / When /",
       "options": [],
       "answer": "When is the next Science class?",
-      "explanation": "Câu hỏi với \"be\": When + is + the next + danh từ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “When”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “the next” và phần còn lại. Câu hoàn chỉnh: “When is the next Science class?”."
     },
     {
       "id": 128,
@@ -1160,7 +1160,7 @@
       "question": "have? / erasers / many / How / do you /",
       "options": [],
       "answer": "How many erasers do you have?",
-      "explanation": "Câu hỏi số lượng: How many + danh từ số nhiều + do + you + have?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many erasers do you have?”."
     },
     {
       "id": 131,
@@ -1174,7 +1174,7 @@
       "question": "that / white blouse? / Do / like / you /",
       "options": [],
       "answer": "Do you like that white blouse?",
-      "explanation": "Câu hỏi với \"Do\": Do + you + like + that + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like that white blouse?”."
     },
     {
       "id": 133,
@@ -1202,14 +1202,14 @@
       "question": "notebooks? / the books / Where / and / are /",
       "options": [],
       "answer": "Where are the books and notebooks?",
-      "explanation": "Câu hỏi vị trí số nhiều: Where + are + A and B?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “the books” và phần còn lại. Câu hoàn chỉnh: “Where are the books and notebooks?”."
     },
     {
       "id": 137,
       "question": "the teacher / what / says. / Listen / to /",
       "options": [],
       "answer": "Listen to what the teacher says.",
-      "explanation": "Câu mệnh lệnh: Listen to + mệnh đề what-clause."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Listen” đứng ngay đầu câu, theo sau là “to what the teacher says”. Câu hoàn chỉnh: “Listen to what the teacher says.”."
     },
     {
       "id": 138,
@@ -1223,35 +1223,35 @@
       "question": "we have / on / Thursdays? / do / What /",
       "options": [],
       "answer": "What do we have on Thursdays?",
-      "explanation": "Câu hỏi: What + do + we + have + on + thứ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “we have on Thursdays”. Câu hoàn chỉnh: “What do we have on Thursdays?”."
     },
     {
       "id": 140,
       "question": "How / many / do you / apples / need? /",
       "options": [],
       "answer": "How many apples do you need?",
-      "explanation": "Câu hỏi số lượng với động từ \"need\"."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many apples do you need?”."
     },
     {
       "id": 141,
       "question": "Do / like / those / cakes? / your children /",
       "options": [],
       "answer": "Do your children like those cakes?",
-      "explanation": "Câu hỏi với \"Do\" + chủ ngữ số nhiều + like + those + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your children”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your children like those cakes?”."
     },
     {
       "id": 142,
       "question": "video / like / games? / Does he / playing /",
       "options": [],
       "answer": "Does he like playing video games?",
-      "explanation": "Câu hỏi với \"Does\" + like + V-ing (playing video games)."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he like playing video games?”."
     },
     {
       "id": 143,
       "question": "Nam do / does / on / Saturdays? / What /",
       "options": [],
       "answer": "What does Nam do on Saturdays?",
-      "explanation": "Câu hỏi: What + does + S + do + on + thứ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “Nam do on Saturdays”. Câu hoàn chỉnh: “What does Nam do on Saturdays?”."
     },
     {
       "id": 144,
@@ -1265,7 +1265,7 @@
       "question": "Why / were / you / so angry / yesterday? /",
       "options": [],
       "answer": "Why were you so angry yesterday?",
-      "explanation": "Câu hỏi quá khứ với \"be\": Why + were + you + so + tính từ + yesterday?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “were”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why were you so angry yesterday?”."
     },
     {
       "id": 146,
@@ -1300,7 +1300,7 @@
       "question": "at / does / What / recess? / he do /",
       "options": [],
       "answer": "What does he do at recess?",
-      "explanation": "Câu hỏi: What + does + he + do + at recess (giờ ra chơi)?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “he do at recess”. Câu hoàn chỉnh: “What does he do at recess?”."
     },
     {
       "id": 151,
@@ -1314,7 +1314,7 @@
       "question": "the zoo / yesterday? / you / Were / at /",
       "options": [],
       "answer": "Were you at the zoo yesterday?",
-      "explanation": "Câu hỏi quá khứ với \"be\": Were + you + at + nơi chốn + yesterday?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Were” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Were you at the zoo yesterday?”."
     },
     {
       "id": 153,
@@ -1342,7 +1342,7 @@
       "question": "reading, / novel / James? / are you / What /",
       "options": [],
       "answer": "What novel are you reading, James?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: What + danh từ + are + you + V-ing?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What novel are you reading, James?”."
     },
     {
       "id": 157,
@@ -1384,7 +1384,7 @@
       "question": "is your / What class / sister in? – She / class 4B. / is in /",
       "options": [],
       "answer": "What class is your sister in? – She is in class 4B.",
-      "explanation": "Câu hỏi: What class + is + S + in? – trả lời \"She is in class 4B.\""
+      "explanation": "Câu kể: chủ ngữ “What class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “your sister in? – She is in class 4B”. Câu hoàn chỉnh: “What class is your sister in? – She is in class 4B.”."
     },
     {
       "id": 163,
@@ -1412,14 +1412,14 @@
       "question": "doing? – She / What’s / dancing. / is / Mai /",
       "options": [],
       "answer": "What’s Mai doing? – She is dancing.",
-      "explanation": "Câu hỏi hiện tại tiếp diễn + trả lời bằng hiện tại tiếp diễn."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, viết liền với động từ thành “What’s” (= What is), rồi mới đến phần còn lại “Mai doing? – She is dancing”. Câu hoàn chỉnh: “What’s Mai doing? – She is dancing.”."
     },
     {
       "id": 167,
       "question": "going / Brush / before / to bed. / your teeth /",
       "options": [],
       "answer": "Brush your teeth before going to bed.",
-      "explanation": "Câu mệnh lệnh + \"before + V-ing\" = trước khi làm gì."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Brush” đứng ngay đầu câu, theo sau là “your teeth before going to bed”. Câu hoàn chỉnh: “Brush your teeth before going to bed.”."
     },
     {
       "id": 168,
@@ -1440,7 +1440,7 @@
       "question": "four / the room? / in / Are there / chairs /",
       "options": [],
       "answer": "Are there four chairs in the room?",
-      "explanation": "Câu hỏi: Are there + số lượng + danh từ + in the room?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there four chairs in the room?”."
     },
     {
       "id": 171,
@@ -1482,7 +1482,7 @@
       "question": "your / Do you / Sunday? / grandfather on / visit /",
       "options": [],
       "answer": "Do you visit your grandfather on Sunday?",
-      "explanation": "Câu hỏi với \"Do\": Do + you + visit + tân ngữ + on Sunday?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you visit your grandfather on Sunday?”."
     },
     {
       "id": 177,
@@ -1496,21 +1496,21 @@
       "question": "do you / have / in / What / your backpack? /",
       "options": [],
       "answer": "What do you have in your backpack?",
-      "explanation": "Câu hỏi: What + do + you + have + in your backpack?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you have in your backpack”. Câu hoàn chỉnh: “What do you have in your backpack?”."
     },
     {
       "id": 179,
       "question": "swimming / with me / tomorrow? / Will you / go /",
       "options": [],
       "answer": "Will you go swimming with me tomorrow?",
-      "explanation": "Câu hỏi tương lai: Will + you + V nguyên thể + with me + tomorrow?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Will” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Will you go swimming with me tomorrow?”."
     },
     {
       "id": 180,
       "question": "fly / Where / did / the kite yesterday? / you /",
       "options": [],
       "answer": "Where did you fly the kite yesterday?",
-      "explanation": "Câu hỏi quá khứ: Where + did + you + V nguyên thể + yesterday?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Where did you fly the kite yesterday?”."
     },
     {
       "id": 181,
@@ -1545,7 +1545,7 @@
       "question": "her birthday? / would / for / What / Lien like /",
       "options": [],
       "answer": "What would Lien like for her birthday?",
-      "explanation": "Câu hỏi: What + would + S + like + for + dịp?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “would”, rồi đến phần còn lại “Lien like for her birthday”. Câu hoàn chỉnh: “What would Lien like for her birthday?”."
     },
     {
       "id": 186,
@@ -1566,7 +1566,7 @@
       "question": "What / have / classes / do you / on Sunday? /",
       "options": [],
       "answer": "What classes do you have on Sunday?",
-      "explanation": "Câu hỏi: What classes + do + you + have + on + thứ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What classes do you have on Sunday?”."
     },
     {
       "id": 189,
@@ -1580,14 +1580,14 @@
       "question": "do / your brother / What does / on / Sundays? /",
       "options": [],
       "answer": "What does your brother do on Sundays?",
-      "explanation": "Câu hỏi: What + does + S + do + on + thứ (số nhiều)?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your brother do on Sundays”. Câu hoàn chỉnh: “What does your brother do on Sundays?”."
     },
     {
       "id": 191,
       "question": "want / country / to visit? / do you / Which /",
       "options": [],
       "answer": "Which country do you want to visit?",
-      "explanation": "Câu hỏi: Which + danh từ + do + you + want to + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Which”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Which country do you want to visit?”."
     },
     {
       "id": 192,
@@ -1601,7 +1601,7 @@
       "question": "class is / in? – She's / What / in / Huong / class 4C. /",
       "options": [],
       "answer": "What class is Huong in? – She's in class 4C.",
-      "explanation": "Câu hỏi: What class + is + S + in? + câu trả lời."
+      "explanation": "Câu kể: chủ ngữ “What class” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Huong in? – She's in class 4C”. Câu hoàn chỉnh: “What class is Huong in? – She's in class 4C.”."
     },
     {
       "id": 194,
@@ -1629,28 +1629,28 @@
       "question": "Where does / games and / English songs? / learn / Mary /",
       "options": [],
       "answer": "Where does Mary learn games and English songs?",
-      "explanation": "Câu hỏi: Where + does + S + learn + tân ngữ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Mary” và phần còn lại. Câu hoàn chỉnh: “Where does Mary learn games and English songs?”."
     },
     {
       "id": 198,
       "question": "market? / often / How / to the / do you go /",
       "options": [],
       "answer": "How often do you go to the market?",
-      "explanation": "Câu hỏi tần suất: How often + do + you + go to + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you go to the market?”."
     },
     {
       "id": 199,
       "question": "of July? / on / the 9th / your birthday / Is /",
       "options": [],
       "answer": "Is your birthday on the 9th of July?",
-      "explanation": "Câu hỏi với \"be\": Is + sở hữu cách + birthday + on + ngày?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “your birthday”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is your birthday on the 9th of July?”."
     },
     {
       "id": 200,
       "question": "Why / to visit / did / she want / Jeju Island? /",
       "options": [],
       "answer": "Why did she want to visit Jeju Island?",
-      "explanation": "Câu hỏi quá khứ: Why + did + S + want to + V nguyên thể?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “did”, rồi mới đến chủ ngữ “she” và phần còn lại. Câu hoàn chỉnh: “Why did she want to visit Jeju Island?”."
     }
   ],
   "part_B": [],

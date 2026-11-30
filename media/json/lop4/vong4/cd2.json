@@ -1125,7 +1125,7 @@
       "question": "sisters / you have? / How many / brothers and / do /",
       "options": [],
       "answer": "How many brothers and sisters do you have?",
-      "explanation": "Câu hỏi số lượng: How many + A and B + do you have?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How many brothers and sisters do you have?”."
     },
     {
       "id": 126,
@@ -1167,7 +1167,7 @@
       "question": "Does he / presents / on / get any / his birthday? /",
       "options": [],
       "answer": "Does he get any presents on his birthday?",
-      "explanation": "Câu hỏi với \"Does\" + any + danh từ số nhiều."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he get any presents on his birthday?”."
     },
     {
       "id": 132,
@@ -1188,7 +1188,7 @@
       "question": "are there / many / circles / How / in the poster? /",
       "options": [],
       "answer": "How many circles are there in the poster?",
-      "explanation": "Câu hỏi số lượng: How many + danh từ + are there + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many circles are there in the poster?”."
     },
     {
       "id": 135,
@@ -1209,7 +1209,7 @@
       "question": "your close / like playing the / piano, Lan? / friends / Do /",
       "options": [],
       "answer": "Do your close friends like playing the piano, Lan?",
-      "explanation": "Câu hỏi với \"Do\" + like + V-ing + , tên người."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your close”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your close friends like playing the piano, Lan?”."
     },
     {
       "id": 138,
@@ -1237,7 +1237,7 @@
       "question": "worker? – No, / factory / Is he / he isn’t. / a /",
       "options": [],
       "answer": "Is he a factory worker? – No, he isn’t.",
-      "explanation": "Câu hỏi với \"be\" + trả lời phủ định ngắn \"No, he isn't.\""
+      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is he a factory worker? – No, he isn’t.”."
     },
     {
       "id": 142,
@@ -1349,14 +1349,14 @@
       "question": "Are there / the right of / many flowers / the museum? / to /",
       "options": [],
       "answer": "Are there many flowers to the right of the museum?",
-      "explanation": "Câu hỏi: Are there many + danh từ + to the right of + nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there many flowers to the right of the museum?”."
     },
     {
       "id": 158,
       "question": "garden in / uncle’s / Is there a / country house? / your /",
       "options": [],
       "answer": "Is there a garden in your uncle’s country house?",
-      "explanation": "Câu hỏi: Is there a + danh từ + in + nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is there a garden in your uncle’s country house?”."
     },
     {
       "id": 159,
@@ -1391,7 +1391,7 @@
       "question": "want to / with me? / and watch a film / go to the cinema / Do you /",
       "options": [],
       "answer": "Do you want to go to the cinema and watch a film with me?",
-      "explanation": "Câu hỏi: Do you want to + V + and + V + with me?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you want to go to the cinema and watch a film with me?”."
     },
     {
       "id": 164,
@@ -1433,7 +1433,7 @@
       "question": "Who / watered / the garden? / the flower / in /",
       "options": [],
       "answer": "Who watered the flower in the garden?",
-      "explanation": "Câu hỏi quá khứ với \"Who\" làm chủ ngữ: Who watered…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Who”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “Who watered the flower in the garden?”."
     },
     {
       "id": 170,
@@ -1468,14 +1468,14 @@
       "question": "What do / at home. / help my parents / you do / on Sundays? – I /",
       "options": [],
       "answer": "What do you do on Sundays? – I help my parents at home.",
-      "explanation": "Câu hỏi thói quen + câu trả lời: I help my parents at home."
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “you do on Sundays? – I help my parents at home”. Câu hoàn chỉnh: “What do you do on Sundays? – I help my parents at home.”."
     },
     {
       "id": 175,
       "question": "your best / badminton, Mai? / playing / Do / friends like /",
       "options": [],
       "answer": "Do your best friends like playing badminton, Mai?",
-      "explanation": "Câu hỏi với \"Do\" + like + V-ing + , tên người."
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your best”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your best friends like playing badminton, Mai?”."
     },
     {
       "id": 176,
@@ -1517,7 +1517,7 @@
       "question": "friends? – She got a / What did / lot of flowers. / from her / Hoa get /",
       "options": [],
       "answer": "What did Hoa get from her friends? – She got a lot of flowers.",
-      "explanation": "Câu hỏi quá khứ: What + did + S + get…? + trả lời \"She got…\""
+      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, tiếp theo là “did”, cuối cùng là phần còn lại “Hoa get from her friends? – She got a lot of flowers”. Câu hoàn chỉnh: “What did Hoa get from her friends? – She got a lot of flowers.”."
     },
     {
       "id": 182,
@@ -1559,7 +1559,7 @@
       "question": "library? / their homework / in the / Do your / classmates do /",
       "options": [],
       "answer": "Do your classmates do their homework in the library?",
-      "explanation": "Câu hỏi với \"Do\" + chủ ngữ số nhiều + do their homework…?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your classmates”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your classmates do their homework in the library?”."
     },
     {
       "id": 188,
@@ -1587,7 +1587,7 @@
       "question": "library? / Are there / biggest / any students / in the school’s /",
       "options": [],
       "answer": "Are there any students in the school’s biggest library?",
-      "explanation": "Câu hỏi \"Are there any + danh từ + nơi chốn?\" với so sánh nhất \"biggest\"."
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any students in the school’s biggest library?”."
     },
     {
       "id": 192,
@@ -1636,7 +1636,7 @@
       "question": "supermarket between / the Chinese restaurant? / the school / and / Is the /",
       "options": [],
       "answer": "Is the supermarket between the school and the Chinese restaurant?",
-      "explanation": "Câu hỏi: Is + S + between A and B?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “the supermarket”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is the supermarket between the school and the Chinese restaurant?”."
     },
     {
       "id": 199,

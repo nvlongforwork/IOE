@@ -50,7 +50,7 @@
       "question": "Sắp xếp: You should/ more vegetables./ eat/",
       "options": [],
       "answer": "You should eat more vegetables.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “eat more vegetables”. Câu hoàn chỉnh: “You should eat more vegetables.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 161."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “eat more vegetables”. Câu hoàn chỉnh: “You should eat more vegetables.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 161."
     },
     {
       "id": 6,
@@ -986,7 +986,7 @@
       "question": "Sắp xếp: Tonight, Andy/ his family/ are at/ and/ the circus./",
       "options": [],
       "answer": "Tonight, Andy and his family are at the circus.",
-      "explanation": "Câu kể: chủ ngữ “Tonight” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Tonight, Andy and his family are at the circus.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 153."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Tonight” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Andy” và phần còn lại. Câu hoàn chỉnh: “Tonight, Andy and his family are at the circus.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 153."
     },
     {
       "id": 109,

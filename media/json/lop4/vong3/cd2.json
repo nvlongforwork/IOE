@@ -1104,21 +1104,21 @@
       "question": "live / What animals / can / deep sea? / in the /",
       "options": [],
       "answer": "What animals can live in the deep sea?",
-      "explanation": "Câu hỏi với \"can\": What animals + can + live + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “can”, rồi mới đến chủ ngữ “live” và phần còn lại. Câu hoàn chỉnh: “What animals can live in the deep sea?”."
     },
     {
       "id": 123,
       "question": "there / Is / your house? / behind / a big pond /",
       "options": [],
       "answer": "Is there a big pond behind your house?",
-      "explanation": "Câu hỏi: Is there + a + danh từ + behind + nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is there a big pond behind your house?”."
     },
     {
       "id": 124,
       "question": "you want / to see, / animal do / Lan? / What /",
       "options": [],
       "answer": "What animal do you want to see, Lan?",
-      "explanation": "Câu hỏi: What animal + do + you + want to + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What animal do you want to see, Lan?”."
     },
     {
       "id": 125,
@@ -1153,7 +1153,7 @@
       "question": "trees / garden? / water the / in the / Did you /",
       "options": [],
       "answer": "Did you water the trees in the garden?",
-      "explanation": "Câu hỏi quá khứ: Did + you + V nguyên thể + tân ngữ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Did” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Did you water the trees in the garden?”."
     },
     {
       "id": 130,
@@ -1174,14 +1174,14 @@
       "question": "Can / ride / you / or play sports? / a bike /",
       "options": [],
       "answer": "Can you ride a bike or play sports?",
-      "explanation": "Câu hỏi lựa chọn với \"can\": Can you A or B?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can you ride a bike or play sports?”."
     },
     {
       "id": 133,
       "question": "in your / are there / How many / room? / posters /",
       "options": [],
       "answer": "How many posters are there in your room?",
-      "explanation": "Câu hỏi số lượng: How many + danh từ + are there + nơi chốn?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “there” và phần còn lại. Câu hoàn chỉnh: “How many posters are there in your room?”."
     },
     {
       "id": 134,
@@ -1202,7 +1202,7 @@
       "question": "stay at / tonight? / home / going to / Are they /",
       "options": [],
       "answer": "Are they going to stay at home tonight?",
-      "explanation": "Câu hỏi tương lai gần: Are + they + going to + V?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “they”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are they going to stay at home tonight?”."
     },
     {
       "id": 137,
@@ -1223,14 +1223,14 @@
       "question": "yesterday? / visit his grandparents / Did / Bryan /",
       "options": [],
       "answer": "Did Bryan visit his grandparents yesterday?",
-      "explanation": "Câu hỏi quá khứ: Did + S + V nguyên thể + tân ngữ + yesterday?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Did” được đảo lên đầu câu, đứng trước chủ ngữ “Bryan”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Did Bryan visit his grandparents yesterday?”."
     },
     {
       "id": 140,
       "question": "your / holiday? / is / What / favourite /",
       "options": [],
       "answer": "What is your favourite holiday?",
-      "explanation": "Câu hỏi: What is your favourite + danh từ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “your favourite holiday”. Câu hoàn chỉnh: “What is your favourite holiday?”."
     },
     {
       "id": 141,
@@ -1244,21 +1244,21 @@
       "question": "she / cooking / some / vegetables? / Is /",
       "options": [],
       "answer": "Is she cooking some vegetables?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: Is + she + V-ing?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “she”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is she cooking some vegetables?”."
     },
     {
       "id": 143,
       "question": "near / stay / the airport. / Don't / at the hotel /",
       "options": [],
       "answer": "Don't stay at the hotel near the airport.",
-      "explanation": "Câu mệnh lệnh phủ định: Don't + V nguyên thể + nơi chốn."
+      "explanation": "Câu mệnh lệnh phủ định: “Don't” đứng đầu, ngay sau là động từ nguyên mẫu “stay”, rồi đến phần còn lại “at the hotel near the airport”. Câu hoàn chỉnh: “Don't stay at the hotel near the airport.”."
     },
     {
       "id": 144,
       "question": "writing / dictation? / a / he / Is /",
       "options": [],
       "answer": "Is he writing a dictation?",
-      "explanation": "Câu hỏi hiện tại tiếp diễn: Is + he + V-ing + tân ngữ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Is” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Is he writing a dictation?”."
     },
     {
       "id": 145,
@@ -1300,7 +1300,7 @@
       "question": "and the legs / Colour / the face / of / the lion. /",
       "options": [],
       "answer": "Colour the face and the legs of the lion.",
-      "explanation": "Câu mệnh lệnh: Colour + tân ngữ (of + danh từ)."
+      "explanation": "Câu kể: chủ ngữ “Colour” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Colour the face and the legs of the lion.”."
     },
     {
       "id": 151,
@@ -1321,14 +1321,14 @@
       "question": "the / school library? / go to / How often / do you /",
       "options": [],
       "answer": "How often do you go to the school library?",
-      "explanation": "Câu hỏi tần suất: How often + do + you + go to…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you go to the school library?”."
     },
     {
       "id": 154,
       "question": "you do / What / last year? / did / on Tet holiday /",
       "options": [],
       "answer": "What did you do on Tet holiday last year?",
-      "explanation": "Câu hỏi quá khứ: What + did + you + do + on + dịp lễ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “did”, rồi đến phần còn lại “you do on Tet holiday last year”. Câu hoàn chỉnh: “What did you do on Tet holiday last year?”."
     },
     {
       "id": 155,
@@ -1356,14 +1356,14 @@
       "question": "American? / English / Are / you / or /",
       "options": [],
       "answer": "Are you English or American?",
-      "explanation": "Câu hỏi lựa chọn với \"be\": Are you A or B?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you English or American?”."
     },
     {
       "id": 159,
       "question": "to do / on / What are / Tet holiday? / you going /",
       "options": [],
       "answer": "What are you going to do on Tet holiday?",
-      "explanation": "Câu hỏi tương lai gần: What + are + you + going to do…?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “you going to do on Tet holiday”. Câu hoàn chỉnh: “What are you going to do on Tet holiday?”."
     },
     {
       "id": 160,
@@ -1377,14 +1377,14 @@
       "question": "go to school / on / children / that bus? / How many /",
       "options": [],
       "answer": "How many children go to school on that bus?",
-      "explanation": "Câu hỏi số lượng làm chủ ngữ: How many children + go to school…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, sau đó mới đến phần còn lại của câu. Câu hoàn chỉnh: “How many children go to school on that bus?”."
     },
     {
       "id": 162,
       "question": "help Mom / clean / the window? / Who is / going to /",
       "options": [],
       "answer": "Who is going to help Mom clean the window?",
-      "explanation": "Câu hỏi: Who + is going to + V nguyên thể…?"
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “going to help Mom clean the window”. Câu hoàn chỉnh: “Who is going to help Mom clean the window?”."
     },
     {
       "id": 163,
@@ -1405,7 +1405,7 @@
       "question": "the housework / do / afternoon? / Do / in the / you /",
       "options": [],
       "answer": "Do you do the housework in the afternoon?",
-      "explanation": "Câu hỏi: Do + you + do the housework + in the afternoon?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you do the housework in the afternoon?”."
     },
     {
       "id": 166,
@@ -1454,7 +1454,7 @@
       "question": "food / for her breakfast / every morning? / Where does / she buy /",
       "options": [],
       "answer": "Where does she buy food for her breakfast every morning?",
-      "explanation": "Câu hỏi: Where + does + she + buy + tân ngữ…?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “she” và phần còn lại. Câu hoàn chỉnh: “Where does she buy food for her breakfast every morning?”."
     },
     {
       "id": 173,
@@ -1489,7 +1489,7 @@
       "question": "Did / yesterday / you play / soccer / afternoon? /",
       "options": [],
       "answer": "Did you play soccer yesterday afternoon?",
-      "explanation": "Câu hỏi quá khứ: Did + you + play + môn thể thao + yesterday?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Did” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Did you play soccer yesterday afternoon?”."
     },
     {
       "id": 178,
@@ -1510,7 +1510,7 @@
       "question": "a basketball / player, / you / David? / Are /",
       "options": [],
       "answer": "Are you a basketball player, David?",
-      "explanation": "Câu hỏi với \"be\": Are + you + a + danh từ + , tên người?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are you a basketball player, David?”."
     },
     {
       "id": 181,
@@ -1524,7 +1524,7 @@
       "question": "younger / Can / brother / play football? / your /",
       "options": [],
       "answer": "Can your younger brother play football?",
-      "explanation": "Câu hỏi với \"Can\": Can + S + V nguyên thể + tân ngữ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “your younger”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can your younger brother play football?”."
     },
     {
       "id": 183,
@@ -1545,7 +1545,7 @@
       "question": "basketball after / playing / he like / school? / Does /",
       "options": [],
       "answer": "Does he like playing basketball after school?",
-      "explanation": "Câu hỏi với \"Does\" + like + V-ing."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “he”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does he like playing basketball after school?”."
     },
     {
       "id": 186,
@@ -1573,7 +1573,7 @@
       "question": "New Year’s Eve? / family going to / What are / do in this / you and your /",
       "options": [],
       "answer": "What are you and your family going to do in this New Year’s Eve?",
-      "explanation": "Câu hỏi tương lai gần với chủ ngữ ghép: are you and your family going to do…?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “you and your family going to do in this New Year’s Eve”. Câu hoàn chỉnh: “What are you and your family going to do in this New Year’s Eve?”."
     },
     {
       "id": 190,
@@ -1594,14 +1594,14 @@
       "question": "does your / Sundays? / What / grandma / do on /",
       "options": [],
       "answer": "What does your grandma do on Sundays?",
-      "explanation": "Câu hỏi: What + does + S + do + on + thứ?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your grandma do on Sundays”. Câu hoàn chỉnh: “What does your grandma do on Sundays?”."
     },
     {
       "id": 193,
       "question": "forty / school have / Does / classrooms? / Margaret’s /",
       "options": [],
       "answer": "Does Margaret’s school have forty classrooms?",
-      "explanation": "Câu hỏi với \"Does\" + have + số lượng + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Margaret’s”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Margaret’s school have forty classrooms?”."
     },
     {
       "id": 194,
@@ -1615,28 +1615,28 @@
       "question": "listen to / often / music / Does your father / in his free time? /",
       "options": [],
       "answer": "Does your father often listen to music in his free time?",
-      "explanation": "Câu hỏi với \"Does\" + trạng từ \"often\" + V nguyên thể."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your father”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your father often listen to music in his free time?”."
     },
     {
       "id": 196,
       "question": "to buy for / brother’s birthday? / you going / What are / your /",
       "options": [],
       "answer": "What are you going to buy for your brother’s birthday?",
-      "explanation": "Câu hỏi tương lai gần: What are you going to buy…?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “are”, rồi đến phần còn lại “you going to buy for your brother’s birthday”. Câu hoàn chỉnh: “What are you going to buy for your brother’s birthday?”."
     },
     {
       "id": 197,
       "question": "lessons? / Peter / does / have Science / How often /",
       "options": [],
       "answer": "How often does Peter have Science lessons?",
-      "explanation": "Câu hỏi tần suất: How often + does + S + have + môn học?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “Peter” và phần còn lại. Câu hoàn chỉnh: “How often does Peter have Science lessons?”."
     },
     {
       "id": 198,
       "question": "your village? / we / go swimming / in / Can /",
       "options": [],
       "answer": "Can we go swimming in your village?",
-      "explanation": "Câu hỏi với \"Can\" số nhiều: Can we go swimming…?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Can” được đảo lên đầu câu, đứng trước chủ ngữ “we”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Can we go swimming in your village?”."
     },
     {
       "id": 199,
@@ -1650,7 +1650,7 @@
       "question": "laptop? / Does / your teacher / have / a modern /",
       "options": [],
       "answer": "Does your teacher have a modern laptop?",
-      "explanation": "Câu hỏi với \"Does\" + have + a + tính từ + danh từ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your teacher”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your teacher have a modern laptop?”."
     }
   ],
   "part_B": [],

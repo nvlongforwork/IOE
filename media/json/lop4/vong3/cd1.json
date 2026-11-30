@@ -1365,7 +1365,7 @@
       "question": "in spring? / What does / your mother / often / do /",
       "options": [],
       "answer": "What does your mother often do in spring?",
-      "explanation": "Câu hỏi: What + does + S + often do + in + mùa?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “does”, rồi đến phần còn lại “your mother often do in spring”. Câu hoàn chỉnh: “What does your mother often do in spring?”."
     },
     {
       "id": 146,
@@ -1386,14 +1386,14 @@
       "question": "Does / Lan’s brother / fairy tales? / like / reading /",
       "options": [],
       "answer": "Does Lan’s brother like reading fairy tales?",
-      "explanation": "Câu hỏi với \"Does\" + like + V-ing: like reading fairy tales."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Lan’s”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Lan’s brother like reading fairy tales?”."
     },
     {
       "id": 149,
       "question": "to school / I didn’t. / Did you go / yesterday? – No, /",
       "options": [],
       "answer": "Did you go to school yesterday? – No, I didn’t.",
-      "explanation": "Câu hỏi quá khứ \"Did…?\" + trả lời ngắn \"No, I didn't.\""
+      "explanation": "Câu kể: chủ ngữ “Did you” đứng đầu, tiếp theo là động từ “go”, cuối cùng là phần bổ sung “to school yesterday? – No, I didn’t”. Câu hoàn chỉnh: “Did you go to school yesterday? – No, I didn’t.”."
     },
     {
       "id": 150,
@@ -1442,7 +1442,7 @@
       "question": "often / have Vietnamese / do you / in your school? / How /",
       "options": [],
       "answer": "How often do you have Vietnamese in your school?",
-      "explanation": "Câu hỏi tần suất: How often + do + you + have + môn học?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “How”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “How often do you have Vietnamese in your school?”."
     },
     {
       "id": 157,
@@ -1463,7 +1463,7 @@
       "question": "in the / to go swimming / Does / afternoon? / Jim want /",
       "options": [],
       "answer": "Does Jim want to go swimming in the afternoon?",
-      "explanation": "Câu hỏi với \"Does\" + want to + V: want to go swimming."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Jim”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Jim want to go swimming in the afternoon?”."
     },
     {
       "id": 160,
@@ -1477,7 +1477,7 @@
       "question": "you / cartoons? / like / Do / watching /",
       "options": [],
       "answer": "Do you like watching cartoons?",
-      "explanation": "Câu hỏi \"Do you like + V-ing?\" = Bạn có thích làm gì không?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you like watching cartoons?”."
     },
     {
       "id": 162,
@@ -1512,7 +1512,7 @@
       "question": "girl / is that / sitting on the bench? / tall / Who /",
       "options": [],
       "answer": "Who is that tall girl sitting on the bench?",
-      "explanation": "Câu hỏi \"Who is + cụm danh từ + V-ing…?\" để hỏi danh tính."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “that tall girl sitting on the bench”. Câu hoàn chỉnh: “Who is that tall girl sitting on the bench?”."
     },
     {
       "id": 167,
@@ -1575,7 +1575,7 @@
       "question": "come / party. / to my / Please / birthday /",
       "options": [],
       "answer": "Please come to my birthday party.",
-      "explanation": "Câu mệnh lệnh lịch sự: Please + come to + sự kiện."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “come to my birthday party”. Câu hoàn chỉnh: “Please come to my birthday party.”."
     },
     {
       "id": 176,
@@ -1603,7 +1603,7 @@
       "question": "enjoy / lesson? / English / Do you / the /",
       "options": [],
       "answer": "Do you enjoy the English lesson?",
-      "explanation": "Câu hỏi \"Do you enjoy + danh từ?\" = Bạn có thích… không?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you enjoy the English lesson?”."
     },
     {
       "id": 180,
@@ -1631,21 +1631,21 @@
       "question": "sisters? / brothers or / any / have / Does Jane /",
       "options": [],
       "answer": "Does Jane have any brothers or sisters?",
-      "explanation": "Câu hỏi với \"any … or …\": any brothers or sisters?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Jane”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Jane have any brothers or sisters?”."
     },
     {
       "id": 184,
       "question": "in / work / a company? / Do / your parents /",
       "options": [],
       "answer": "Do your parents work in a company?",
-      "explanation": "Câu hỏi với \"Do\" + chủ ngữ số nhiều: Do your parents work…?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “your parents”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do your parents work in a company?”."
     },
     {
       "id": 185,
       "question": "Is the / Mai? – No, / July today, / it isn’t. / second of /",
       "options": [],
       "answer": "Is the second of July today, Mai? – No, it isn’t.",
-      "explanation": "Câu hỏi về ngày + trả lời phủ định ngắn \"No, it isn't.\""
+      "explanation": "Câu kể: chủ ngữ “Is” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Is the second of July today, Mai? – No, it isn’t.”."
     },
     {
       "id": 186,
@@ -1659,7 +1659,7 @@
       "question": "on / the stage? / beautifully / singing / Who is /",
       "options": [],
       "answer": "Who is singing beautifully on the stage?",
-      "explanation": "Câu hỏi \"Who is + V-ing…?\" và trạng từ \"beautifully\"."
+      "explanation": "Từ hỏi “Who” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “is”, rồi đến phần còn lại “singing beautifully on the stage”. Câu hoàn chỉnh: “Who is singing beautifully on the stage?”."
     },
     {
       "id": 188,
@@ -1673,7 +1673,7 @@
       "question": "building / five floors? / Does / your school / have /",
       "options": [],
       "answer": "Does your school building have five floors?",
-      "explanation": "Câu hỏi với \"Does\" + have + số lượng: have five floors?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “your school”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does your school building have five floors?”."
     },
     {
       "id": 190,

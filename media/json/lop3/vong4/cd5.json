@@ -49,7 +49,7 @@
       "question": "Sắp xếp: now/ Stand up/ books, please./ and open/ your/",
       "options": [],
       "answer": "Stand up now and open your books, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Stand up now and open your books, please.”. Nguồn đối chiếu: đề IOE gốc số 8, câu 71."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Stand” đứng ngay đầu câu, theo sau là “up now and open your books, please”. Câu hoàn chỉnh: “Stand up now and open your books, please.”. Nguồn đối chiếu: đề IOE gốc số 8, câu 71."
     },
     {
       "id": 8,
@@ -70,7 +70,7 @@
       "question": "Sắp xếp: please./ me/ my/ Give/ rubber,/",
       "options": [],
       "answer": "Give me my rubber, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Give me my rubber, please.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 184."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Give” đứng ngay đầu câu, theo sau là “me my rubber, please”. Câu hoàn chỉnh: “Give me my rubber, please.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 184."
     },
     {
       "id": 11,
@@ -476,7 +476,7 @@
       "question": "Sắp xếp: the song about/ please./ our country, / Sing/",
       "options": [],
       "answer": "Sing the song about our country, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Sing the song about our country, please.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 144."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Sing” đứng ngay đầu câu, theo sau là “the song about our country, please”. Câu hoàn chỉnh: “Sing the song about our country, please.”. Nguồn đối chiếu: đề IOE gốc số 23, câu 144."
     },
     {
       "id": 69,
@@ -532,7 +532,7 @@
       "question": "Sắp xếp: please./ Give/ that/ red car, / me/",
       "options": [],
       "answer": "Give me that red car, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Give me that red car, please.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 154."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Give” đứng ngay đầu câu, theo sau là “me that red car, please”. Câu hoàn chỉnh: “Give me that red car, please.”. Nguồn đối chiếu: đề IOE gốc số 32, câu 154."
     },
     {
       "id": 77,
@@ -693,7 +693,7 @@
       "question": "Sắp xếp: teacher./ morning, / Good/",
       "options": [],
       "answer": "Good morning, teacher.",
-      "explanation": "Câu kể: chủ ngữ “Good” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Good morning, teacher.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 1."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “Good morning” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “teacher” và phần còn lại. Câu hoàn chỉnh: “Good morning, teacher.”. Nguồn đối chiếu: đề IOE gốc số 48, câu 1."
     },
     {
       "id": 100,
@@ -770,7 +770,7 @@
       "question": "Sắp xếp: Come/ and/ in/ please./ sit down,/",
       "options": [],
       "answer": "Come in and sit down, please.",
-      "explanation": "Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu; “please” được đặt đầu hoặc cuối để lời yêu cầu lịch sự. Câu hoàn chỉnh: “Come in and sit down, please.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 62."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Come” đứng ngay đầu câu, theo sau là “in and sit down, please”. Câu hoàn chỉnh: “Come in and sit down, please.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 62."
     },
     {
       "id": 111,
@@ -798,7 +798,7 @@
       "question": "Sắp xếp: good/ It’s/ Hoa./ to/ see you,/",
       "options": [],
       "answer": "It’s good to see you, Hoa.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “good to see you, Hoa”. Câu hoàn chỉnh: “It’s good to see you, Hoa.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 77."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “It’s good to see you” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Hoa” và phần còn lại. Câu hoàn chỉnh: “It’s good to see you, Hoa.”. Nguồn đối chiếu: đề IOE gốc số 37, câu 77."
     },
     {
       "id": 115,
@@ -875,14 +875,14 @@
       "question": "Sắp xếp: playing/ No, / the piano./ like/ I do not/",
       "options": [],
       "answer": "No, I do not like playing the piano.",
-      "explanation": "Câu kể: chủ ngữ “No, I” đứng đầu, tiếp theo là “do”, cuối cùng là phần còn lại “not like playing the piano”. Câu hoàn chỉnh: “No, I do not like playing the piano.”. Nguồn đối chiếu: đề IOE gốc số 24, câu 23."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “No” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “No, I do not like playing the piano.”. Nguồn đối chiếu: đề IOE gốc số 24, câu 23."
     },
     {
       "id": 126,
       "question": "Sắp xếp: time/ John./ homework, / for/ It’s/",
       "options": [],
       "answer": "It’s time for homework, John.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “time for homework, John”. Câu hoàn chỉnh: “It’s time for homework, John.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 175."
+      "explanation": "Cụm chỉ thời gian/nơi chốn “It’s time for homework” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “John” và phần còn lại. Câu hoàn chỉnh: “It’s time for homework, John.”. Nguồn đối chiếu: đề IOE gốc số 45, câu 175."
     },
     {
       "id": 127,

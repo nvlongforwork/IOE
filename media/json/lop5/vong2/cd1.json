@@ -189,7 +189,7 @@
       "question": "Sắp xếp: aspirins./ You/ take/ should/ some/",
       "options": [],
       "answer": "You should take some aspirins.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “take some aspirins”. Câu hoàn chỉnh: “You should take some aspirins.”. Nguồn đối chiếu: đề IOE gốc số 22, câu 159."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “take some aspirins”. Câu hoàn chỉnh: “You should take some aspirins.”. Nguồn đối chiếu: đề IOE gốc số 22, câu 159."
     },
     {
       "id": 18,

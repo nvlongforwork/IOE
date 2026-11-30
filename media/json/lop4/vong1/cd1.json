@@ -1358,14 +1358,14 @@
       "question": "are / you? / What / nationality /",
       "options": [],
       "answer": "What nationality are you?",
-      "explanation": "Câu hỏi về quốc tịch: What nationality + are + you?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “are”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What nationality are you?”."
     },
     {
       "id": 145,
       "question": "name, / your / Write / please. /",
       "options": [],
       "answer": "Write your name, please.",
-      "explanation": "Câu mệnh lệnh lịch sự: động từ nguyên thể + tân ngữ + please."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Write” đứng ngay đầu câu, theo sau là “your name, please”. Câu hoàn chỉnh: “Write your name, please.”."
     },
     {
       "id": 146,
@@ -1414,7 +1414,7 @@
       "question": "these coats, / can / Where / I put / Pao? /",
       "options": [],
       "answer": "Where can I put these coats, Pao?",
-      "explanation": "Câu hỏi Wh- với \"can\": Where + can + I + V nguyên thể + tân ngữ?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “can”, rồi mới đến chủ ngữ “I” và phần còn lại. Câu hoàn chỉnh: “Where can I put these coats, Pao?”."
     },
     {
       "id": 153,
@@ -1428,7 +1428,7 @@
       "question": "you want / to / What food / eat? / do /",
       "options": [],
       "answer": "What food do you want to eat?",
-      "explanation": "Câu hỏi Wh-: What food + do + you + want to + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “What food do you want to eat?”."
     },
     {
       "id": 155,
@@ -1442,14 +1442,14 @@
       "question": "does / have / What time / lunch? / your family /",
       "options": [],
       "answer": "What time does your family have lunch?",
-      "explanation": "Câu hỏi: What time + does + S (số ít) + V nguyên thể?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “does”, rồi mới đến chủ ngữ “your family” và phần còn lại. Câu hoàn chỉnh: “What time does your family have lunch?”."
     },
     {
       "id": 157,
       "question": "is / nationality / What / your uncle? /",
       "options": [],
       "answer": "What nationality is your uncle?",
-      "explanation": "Câu hỏi quốc tịch với chủ ngữ số ít: What nationality + is + S?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “What”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “your uncle” và phần còn lại. Câu hoàn chỉnh: “What nationality is your uncle?”."
     },
     {
       "id": 158,
@@ -1484,7 +1484,7 @@
       "question": "your table, Alice? / do you / under / have / What /",
       "options": [],
       "answer": "What do you have under your table, Alice?",
-      "explanation": "Câu hỏi: What + do + you + have + giới từ chỉ nơi chốn?"
+      "explanation": "Từ hỏi “What” chính là chủ ngữ nên đứng đầu, ngay sau là động từ “do”, rồi đến phần còn lại “you have under your table, Alice”. Câu hoàn chỉnh: “What do you have under your table, Alice?”."
     },
     {
       "id": 163,
@@ -1505,14 +1505,14 @@
       "question": "room? / Are there / any / girls in / the music /",
       "options": [],
       "answer": "Are there any girls in the music room?",
-      "explanation": "Câu hỏi có \"any\": Are there any + danh từ số nhiều + nơi chốn?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “there”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are there any girls in the music room?”."
     },
     {
       "id": 166,
       "question": "you / get up / 6 o’clock? / at / Do /",
       "options": [],
       "answer": "Do you get up at 6 o’clock?",
-      "explanation": "Câu hỏi Yes/No hiện tại đơn: Do + you + V nguyên thể + at + giờ?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Do” được đảo lên đầu câu, đứng trước chủ ngữ “you”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Do you get up at 6 o’clock?”."
     },
     {
       "id": 167,
@@ -1533,7 +1533,7 @@
       "question": "your / me about / Tell / hobby, please. /",
       "options": [],
       "answer": "Tell me about your hobby, please.",
-      "explanation": "Câu mệnh lệnh: Tell me about + danh từ + please."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Tell” đứng ngay đầu câu, theo sau là “me about your hobby, please”. Câu hoàn chỉnh: “Tell me about your hobby, please.”."
     },
     {
       "id": 170,
@@ -1554,14 +1554,14 @@
       "question": "Peter. / Give / two / crayons, / me /",
       "options": [],
       "answer": "Give me two crayons, Peter.",
-      "explanation": "Câu mệnh lệnh có tân ngữ kép: Give + me + tân ngữ + , tên người."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Give” đứng ngay đầu câu, theo sau là “me two crayons, Peter”. Câu hoàn chỉnh: “Give me two crayons, Peter.”."
     },
     {
       "id": 173,
       "question": "Are / crayons? / those / new / your /",
       "options": [],
       "answer": "Are those your new crayons?",
-      "explanation": "Câu hỏi với \"those\" (số nhiều): Are those + tính từ sở hữu + danh từ số nhiều?"
+      "explanation": "Câu hỏi Yes/No nên động từ “Are” được đảo lên đầu câu, đứng trước chủ ngữ “those your”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Are those your new crayons?”."
     },
     {
       "id": 174,
@@ -1610,7 +1610,7 @@
       "question": "do you / to go / to the zoo? / Why / want /",
       "options": [],
       "answer": "Why do you want to go to the zoo?",
-      "explanation": "Câu hỏi lý do: Why + do + you + want to + V?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “do”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Why do you want to go to the zoo?”."
     },
     {
       "id": 181,
@@ -1652,7 +1652,7 @@
       "question": "more. / me / some / give / Please, /",
       "options": [],
       "answer": "Please, give me some more.",
-      "explanation": "Câu mệnh lệnh lịch sự: Please, give me some more."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Please” đứng ngay đầu câu, theo sau là “give me some more”. Câu hoàn chỉnh: “Please, give me some more.”."
     },
     {
       "id": 187,
@@ -1680,7 +1680,7 @@
       "question": "you / were / Where / last / weekend? /",
       "options": [],
       "answer": "Where were you last weekend?",
-      "explanation": "Câu hỏi quá khứ với \"be\": Where + were + you + last weekend?"
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Where”, tiếp theo là trợ động từ “were”, rồi mới đến chủ ngữ “you” và phần còn lại. Câu hoàn chỉnh: “Where were you last weekend?”."
     },
     {
       "id": 191,
