@@ -1,0 +1,48 @@
+# Chạy hai bộ kiểm dữ liệu mỗi lần push và mỗi pull request.
+# Cả hai script chỉ dùng thư viện chuẩn của Python nên không phải cài gì thêm.
+name: Kiểm dữ liệu
+
+on:
+  push:
+  pull_request:
+
+# Push liên tiếp lên cùng một nhánh thì chỉ chạy lần mới nhất.
+concurrency:
+  group: kiem-du-lieu-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  giai-thich:
+    name: Giải thích câu hỏi
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Bộ kiểm này chỉ đọc media/json (13 MB), không cần tải ảnh và audio
+      # (hơn 300 MB), nên dùng sparse-checkout cho nhanh.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            media/json
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Kiểm phần giải thích của 27.808 câu
+        run: python3 scripts/kiem_giai_thich.py --chi-tiet
+
+  media:
+    name: Ảnh và audio
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Bộ kiểm này phải mở từng file ảnh và audio nên cần toàn bộ repo.
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Kiểm ảnh và audio
+        run: python3 scripts/verify_media.py

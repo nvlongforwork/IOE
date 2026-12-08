@@ -56,6 +56,16 @@ KHUON_VONG_VO = [
     "Xác định vị trí trọng âm/số âm tiết của các phương án",
     "Bản ghi âm cung cấp trực tiếp thông tin tương ứng với phương án này",
     "Câu này kiểm tra cách dùng từ hoặc cấu trúc ngữ pháp trong ngữ cảnh",
+    "đúng nghĩa và đúng từ loại trong ngữ cảnh",
+    "nội dung trả lời trực tiếp điều được hỏi",
+    "tạo thành cách diễn đạt tự nhiên, đúng nghĩa trong câu",
+    "thuộc chủ điểm từ vựng",
+    "Đề kiểm tra nghĩa tương đương",
+    "Nghe và chọn đáp án",
+    "Nghe → tích đáp án",
+    "The base word is",
+    "with the intended meaning and natural English usage",
+    "It follows standard English",
 ]
 
 # Dấu hiệu chỉ bộ sinh giải thích câu sắp xếp mới tạo ra.
