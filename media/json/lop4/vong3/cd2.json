@@ -1300,7 +1300,7 @@
       "question": "and the legs / Colour / the face / of / the lion. /",
       "options": [],
       "answer": "Colour the face and the legs of the lion.",
-      "explanation": "Câu kể: chủ ngữ “Colour” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Colour the face and the legs of the lion.”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Colour” đứng ngay đầu câu, theo sau là “the face and the legs of the lion”. Câu hoàn chỉnh: “Colour the face and the legs of the lion.”."
     },
     {
       "id": 151,
@@ -1314,7 +1314,7 @@
       "question": "bike. / sister cannot / ride a / What a / pity! My /",
       "options": [],
       "answer": "What a pity! My sister cannot ride a bike.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What a pity!” đứng trước; câu sau: chủ ngữ “My sister cannot” đứng đầu, tiếp theo là động từ “ride”, cuối cùng là phần bổ sung “a bike”. Câu hoàn chỉnh: “What a pity! My sister cannot ride a bike.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “What a pity!” đứng trước; câu sau: chủ ngữ “My sister” đứng đầu, tiếp theo là “cannot”, cuối cùng là phần còn lại “ride a bike”. Câu hoàn chỉnh: “What a pity! My sister cannot ride a bike.”."
     },
     {
       "id": 153,
@@ -1391,7 +1391,7 @@
       "question": "You can / buy a / his shop. / birthday cake / at /",
       "options": [],
       "answer": "You can buy a birthday cake at his shop.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “can”), tiếp theo là “can”, cuối cùng là phần còn lại “buy a birthday cake at his shop”. Câu hoàn chỉnh: “You can buy a birthday cake at his shop.”."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “can”, cuối cùng là phần còn lại “buy a birthday cake at his shop”. Câu hoàn chỉnh: “You can buy a birthday cake at his shop.”."
     },
     {
       "id": 164,

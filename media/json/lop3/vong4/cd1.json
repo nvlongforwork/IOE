@@ -630,7 +630,7 @@
       "question": "is mine/ the blue one/ is Phong’s./ and/ The red ruler/",
       "options": [],
       "answer": "The red ruler is mine and the blue one is Phong’s.",
-      "explanation": "Câu kể: chủ ngữ “The red ruler” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “mine and the blue one is Phong’s”. Câu hoàn chỉnh: “The red ruler is mine and the blue one is Phong’s.”."
+      "explanation": "Cụm “The red ruler is mine and the blue one is” đứng đầu câu, rồi đến chủ ngữ “Phong”, viết liền với động từ thành “Phong’s” (= Phong is), rồi mới đến phần còn lại “”. Câu hoàn chỉnh: “The red ruler is mine and the blue one is Phong’s.”."
     },
     {
       "id": 91,
@@ -742,7 +742,7 @@
       "question": "but/ It’s sunny/ in Ha Noi/ it’s rainy/ in Ho Chi Minh City./",
       "options": [],
       "answer": "It’s sunny in Ha Noi but it’s rainy in Ho Chi Minh City.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “sunny in Ha Noi but it’s rainy in Ho Chi Minh City”. Câu hoàn chỉnh: “It’s sunny in Ha Noi but it’s rainy in Ho Chi Minh City.”."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “sunny in Ha Noi but it’s rainy in Ho Chi Minh City”. Câu hoàn chỉnh: “It’s sunny in Ha Noi but it’s rainy in Ho Chi Minh City.”."
     },
     {
       "id": 107,
@@ -761,7 +761,7 @@
         "D. Linda like playing guitar"
       ],
       "answer": "A. Linda likes playing guitar",
-      "explanation": "Câu kể: chủ ngữ “A. Linda” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “playing guitar”. Câu hoàn chỉnh: “A. Linda likes playing guitar”."
+      "explanation": "Chủ ngữ “Linda” là ngôi thứ ba số ít nên động từ phải thêm -s: “likes”. Sau “like” dùng V-ing: “playing”. Câu đúng: “Linda likes playing guitar.”. “B” và “D” để “like” không chia; “C” thêm mạo từ “a” trước “guitar” là không tự nhiên khi nói về chơi nhạc cụ."
     },
     {
       "id": 109,
@@ -1098,7 +1098,7 @@
         "D. Playing badminton my friend likes"
       ],
       "answer": "B. My friend likes playing badminton",
-      "explanation": "Câu kể: chủ ngữ “B. My friend” đứng đầu, tiếp theo là động từ “likes”, cuối cùng là phần bổ sung “playing badminton”. Câu hoàn chỉnh: “B. My friend likes playing badminton”."
+      "explanation": "Cụm sở hữu phải là “My friend” (tính từ sở hữu đứng trước danh từ), rồi mới đến động từ “likes” và tân ngữ “playing badminton”. Câu đúng: “My friend likes playing badminton.”. “A” đảo ngược thành “Friend my”; “C” tách sai “badminton playing”; “D” đưa tân ngữ lên đầu câu."
     },
     {
       "id": 140,
@@ -1782,7 +1782,7 @@
         "D. Peter and Linda are playing hide-and-seek now"
       ],
       "answer": "D. Peter and Linda are playing hide-and-seek now",
-      "explanation": "Câu kể: chủ ngữ “D” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “D. Peter and Linda are playing hide-and-seek now”."
+      "explanation": "Chủ ngữ “Peter and Linda” gồm hai người nên dùng “are”, và “now” cho biết hành động đang diễn ra nên dùng thì hiện tại tiếp diễn “are playing”. Câu đúng: “Peter and Linda are playing hide-and-seek now.”. “A” dùng “is” cho chủ ngữ số nhiều; “B” thừa giới từ “with”; “C” thiếu động từ “are”."
     },
     {
       "id": 197,

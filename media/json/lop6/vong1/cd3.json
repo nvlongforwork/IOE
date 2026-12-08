@@ -28,7 +28,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Wuhan./ COVID-19/ in/ started/",
       "options": [],
       "answer": "COVID-19 started in Wuhan.",
-      "explanation": "Câu kể: chủ ngữ “COVID-19” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “COVID-19 started in Wuhan.”."
+      "explanation": "Câu kể: chủ ngữ “COVID-19” đứng đầu, tiếp theo là động từ “started”, cuối cùng là phần bổ sung “in Wuhan”. Câu hoàn chỉnh: “COVID-19 started in Wuhan.”."
     },
     {
       "id": 5,
@@ -49,7 +49,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: My/ mother/ understands/ deeply./ me/",
       "options": [],
       "answer": "My mother understands me deeply.",
-      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My mother understands me deeply.”."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, tiếp theo là động từ “understands”, cuối cùng là phần bổ sung “me deeply”. Câu hoàn chỉnh: “My mother understands me deeply.”."
     },
     {
       "id": 8,
@@ -98,7 +98,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: again./ see/ you/ to/ Nice/",
       "options": [],
       "answer": "Nice to see you again.",
-      "explanation": "Câu kể: chủ ngữ “Nice to” đứng đầu, tiếp theo là động từ “see”, cuối cùng là phần bổ sung “you again”. Câu hoàn chỉnh: “Nice to see you again.”."
+      "explanation": "Lời chúc/lời chào: cụm “Nice to see you” đứng đầu, phần còn lại “again” đi sau. Câu hoàn chỉnh: “Nice to see you again.”."
     },
     {
       "id": 15,
@@ -189,7 +189,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Chinese/ Mr./ Quang/ fluently./ speaks/",
       "options": [],
       "answer": "Mr. Quang speaks Chinese fluently.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Quang” đứng đầu, tiếp theo là động từ “speaks”, cuối cùng là phần bổ sung “Chinese fluently”. Câu hoàn chỉnh: “Mr. Quang speaks Chinese fluently.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Quang” đứng đầu, tiếp theo là động từ “speaks”, cuối cùng là phần bổ sung “Chinese fluently”. Câu hoàn chỉnh: “Mr. Quang speaks Chinese fluently.”."
     },
     {
       "id": 28,
@@ -259,7 +259,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: flow/ to/ usually/ the sea./ Rivers/",
       "options": [],
       "answer": "Rivers usually flow to the sea.",
-      "explanation": "Câu kể: chủ ngữ “Rivers” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Rivers usually flow to the sea.”."
+      "explanation": "Câu kể: chủ ngữ “Rivers” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “flow”, cuối cùng là phần bổ sung “to the sea”. Câu hoàn chỉnh: “Rivers usually flow to the sea.”."
     },
     {
       "id": 38,
@@ -273,7 +273,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: parents/ misses/ and friends./ She/ her/",
       "options": [],
       "answer": "She misses her parents and friends.",
-      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “She misses her parents and friends.”."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “misses”, cuối cùng là phần bổ sung “her parents and friends”. Câu hoàn chỉnh: “She misses her parents and friends.”."
     },
     {
       "id": 40,
@@ -308,7 +308,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: careful/ a/ is/ Mr. Han/ driver./",
       "options": [],
       "answer": "Mr. Han is a careful driver.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Han” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a careful driver”. Câu hoàn chỉnh: “Mr. Han is a careful driver.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Han” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “a careful driver”. Câu hoàn chỉnh: “Mr. Han is a careful driver.”."
     },
     {
       "id": 45,
@@ -322,7 +322,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is/ Canada’s/ Toronto/ city./ largest/",
       "options": [],
       "answer": "Toronto is Canada’s largest city.",
-      "explanation": "Câu kể: chủ ngữ “Toronto” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Canada’s largest city”. Câu hoàn chỉnh: “Toronto is Canada’s largest city.”."
+      "explanation": "Cụm “Toronto is” đứng đầu câu, rồi đến chủ ngữ “Canada”, viết liền với động từ thành “Canada’s” (= Canada is), rồi mới đến phần còn lại “largest city”. Câu hoàn chỉnh: “Toronto is Canada’s largest city.”."
     },
     {
       "id": 47,
@@ -364,7 +364,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: sports/ two separate/ teams./ Team/ require/",
       "options": [],
       "answer": "Team sports require two separate teams.",
-      "explanation": "Câu kể: chủ ngữ “Team” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Team sports require two separate teams.”."
+      "explanation": "Câu kể: chủ ngữ “Team sports” đứng đầu, tiếp theo là động từ “require”, cuối cùng là phần bổ sung “two separate teams”. Câu hoàn chỉnh: “Team sports require two separate teams.”."
     },
     {
       "id": 53,
@@ -392,7 +392,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: train./ for/ waiting/ They’re/ a/",
       "options": [],
       "answer": "They’re waiting for a train.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, viết liền với động từ thành “They’re” (= They are), rồi mới đến phần còn lại “waiting for a train”. Câu hoàn chỉnh: “They’re waiting for a train.”."
+      "explanation": "Câu kể: chủ ngữ “They”, viết liền với động từ thành “They’re” (= They are), rồi mới đến phần còn lại “waiting for a train”. Câu hoàn chỉnh: “They’re waiting for a train.”."
     },
     {
       "id": 57,
@@ -441,7 +441,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: 1st/ Day./ Children’s/ June/ is/",
       "options": [],
       "answer": "June 1st is Children’s Day.",
-      "explanation": "Câu kể: chủ ngữ “June 1st” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Children’s Day”. Câu hoàn chỉnh: “June 1st is Children’s Day.”."
+      "explanation": "Cụm “June 1st is” đứng đầu câu, rồi đến chủ ngữ “Children”, viết liền với động từ thành “Children’s” (= Children is), rồi mới đến phần còn lại “Day”. Câu hoàn chỉnh: “June 1st is Children’s Day.”."
     },
     {
       "id": 64,
@@ -483,14 +483,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: Mai/ Lan’s/ older/ sister./ is/",
       "options": [],
       "answer": "Mai is Lan’s older sister.",
-      "explanation": "Câu kể: chủ ngữ “Mai” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Lan’s older sister”. Câu hoàn chỉnh: “Mai is Lan’s older sister.”."
+      "explanation": "Cụm “Mai is” đứng đầu câu, rồi đến chủ ngữ “Lan”, viết liền với động từ thành “Lan’s” (= Lan is), rồi mới đến phần còn lại “older sister”. Câu hoàn chỉnh: “Mai is Lan’s older sister.”."
     },
     {
       "id": 70,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: two/ vacation/ months./ lasts/ Our summer/",
       "options": [],
       "answer": "Our summer vacation lasts two months.",
-      "explanation": "Câu kể: chủ ngữ “Our summer” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Our summer vacation lasts two months.”."
+      "explanation": "Câu kể: chủ ngữ “Our summer vacation” đứng đầu, tiếp theo là động từ “lasts”, cuối cùng là phần bổ sung “two months”. Câu hoàn chỉnh: “Our summer vacation lasts two months.”."
     },
     {
       "id": 71,
@@ -567,7 +567,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: very much./ Exercises/ strengthen/ health/ your/",
       "options": [],
       "answer": "Exercises strengthen your health very much.",
-      "explanation": "Câu kể: chủ ngữ “Exercises” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Exercises strengthen your health very much.”."
+      "explanation": "Câu kể: chủ ngữ “Exercises” đứng đầu, tiếp theo là động từ “strengthen”, cuối cùng là phần bổ sung “your health very much”. Câu hoàn chỉnh: “Exercises strengthen your health very much.”."
     },
     {
       "id": 82,
@@ -630,7 +630,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: from a/ tank./ air/ An astronaut/ breathes/",
       "options": [],
       "answer": "An astronaut breathes air from a tank.",
-      "explanation": "Câu kể: chủ ngữ “An astronaut” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “An astronaut breathes air from a tank.”."
+      "explanation": "Câu kể: chủ ngữ “An astronaut” đứng đầu, tiếp theo là động từ “breathes”, cuối cùng là phần bổ sung “air from a tank”. Câu hoàn chỉnh: “An astronaut breathes air from a tank.”."
     },
     {
       "id": 91,
@@ -644,7 +644,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: dreams/ My brother/ of/ a pilot./ being/",
       "options": [],
       "answer": "My brother dreams of being a pilot.",
-      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My brother dreams of being a pilot.”."
+      "explanation": "Câu kể: chủ ngữ “My brother” đứng đầu, tiếp theo là động từ “dreams”, cuối cùng là phần bổ sung “of being a pilot”. Câu hoàn chỉnh: “My brother dreams of being a pilot.”."
     },
     {
       "id": 93,
@@ -679,7 +679,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: cheered/ Football fans/ their side./ for/ loudly/",
       "options": [],
       "answer": "Football fans cheered loudly for their side.",
-      "explanation": "Câu kể: chủ ngữ “Football” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Football fans cheered loudly for their side.”."
+      "explanation": "Câu kể: chủ ngữ “Football fans” đứng đầu, tiếp theo là động từ “cheered”, cuối cùng là phần bổ sung “loudly for their side”. Câu hoàn chỉnh: “Football fans cheered loudly for their side.”."
     },
     {
       "id": 98,
@@ -707,7 +707,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: in/ the factory./ works/ Minh's/ father/",
       "options": [],
       "answer": "Minh's father works in the factory.",
-      "explanation": "Câu kể: chủ ngữ “Minh” đứng đầu, viết liền với động từ thành “Minh's” (= Minh is), rồi mới đến phần còn lại “father works in the factory”. Câu hoàn chỉnh: “Minh's father works in the factory.”."
+      "explanation": "Câu kể: chủ ngữ “Minh”, viết liền với động từ thành “Minh's” (= Minh is), rồi mới đến phần còn lại “father works in the factory”. Câu hoàn chỉnh: “Minh's father works in the factory.”."
     },
     {
       "id": 102,
@@ -791,7 +791,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: to school/ by/ bus./ We’re/ traveling/",
       "options": [],
       "answer": "We’re traveling to school by bus.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “traveling to school by bus”. Câu hoàn chỉnh: “We’re traveling to school by bus.”."
+      "explanation": "Câu kể: chủ ngữ “We”, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “traveling to school by bus”. Câu hoàn chỉnh: “We’re traveling to school by bus.”."
     },
     {
       "id": 114,
@@ -833,7 +833,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: by plane./ to/ travels/ Mr. Ba/ China/",
       "options": [],
       "answer": "Mr. Ba travels to China by plane.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Ba” đứng đầu, tiếp theo là động từ “travels”, cuối cùng là phần bổ sung “to China by plane”. Câu hoàn chỉnh: “Mr. Ba travels to China by plane.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Ba” đứng đầu, tiếp theo là động từ “travels”, cuối cùng là phần bổ sung “to China by plane”. Câu hoàn chỉnh: “Mr. Ba travels to China by plane.”."
     },
     {
       "id": 120,
@@ -861,7 +861,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: It's/ deep/ dark/ in the/ ocean./",
       "options": [],
       "answer": "It's dark in the deep ocean.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “dark in the deep ocean”. Câu hoàn chỉnh: “It's dark in the deep ocean.”."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “dark in the deep ocean”. Câu hoàn chỉnh: “It's dark in the deep ocean.”."
     },
     {
       "id": 124,
@@ -903,7 +903,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: on the wall./ landscape/ A/ painting/ hung/",
       "options": [],
       "answer": "A landscape painting hung on the wall.",
-      "explanation": "Câu kể: chủ ngữ “A landscape” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “A landscape painting hung on the wall.”."
+      "explanation": "Câu kể: chủ ngữ “A landscape painting” đứng đầu, tiếp theo là động từ “hung”, cuối cùng là phần bổ sung “on the wall”. Câu hoàn chỉnh: “A landscape painting hung on the wall.”."
     },
     {
       "id": 130,
@@ -931,7 +931,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: milk./ produce/ cows/ Mr. Hoang’s/ much/",
       "options": [],
       "answer": "Mr. Hoang’s cows produce much milk.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Hoang” đứng đầu, viết liền với động từ thành “Hoang’s” (= Hoang is), rồi mới đến phần còn lại “cows produce much milk”. Câu hoàn chỉnh: “Mr. Hoang’s cows produce much milk.”."
+      "explanation": "Cụm “Mr” đứng đầu câu, rồi đến chủ ngữ “Hoang”, viết liền với động từ thành “Hoang’s” (= Hoang is), rồi mới đến phần còn lại “cows produce much milk”. Câu hoàn chỉnh: “Mr. Hoang’s cows produce much milk.”."
     },
     {
       "id": 134,
@@ -945,7 +945,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: He greets/ in/ a friendly/ way./ me/",
       "options": [],
       "answer": "He greets me in a friendly way.",
-      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “He greets me in a friendly way.”."
+      "explanation": "Câu kể: chủ ngữ “He” đứng đầu, tiếp theo là động từ “greets”, cuối cùng là phần bổ sung “me in a friendly way”. Câu hoàn chỉnh: “He greets me in a friendly way.”."
     },
     {
       "id": 136,
@@ -959,7 +959,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: It’s/ going/ fun/ there./ by bike/",
       "options": [],
       "answer": "It’s fun going by bike there.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “fun going by bike there”. Câu hoàn chỉnh: “It’s fun going by bike there.”."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “fun going by bike there”. Câu hoàn chỉnh: “It’s fun going by bike there.”."
     },
     {
       "id": 138,
@@ -994,14 +994,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: milk./ cows/ little/ Mr. Hanh’s/ produce/",
       "options": [],
       "answer": "Mr. Hanh’s cows produce little milk.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Hanh” đứng đầu, viết liền với động từ thành “Hanh’s” (= Hanh is), rồi mới đến phần còn lại “cows produce little milk”. Câu hoàn chỉnh: “Mr. Hanh’s cows produce little milk.”."
+      "explanation": "Cụm “Mr” đứng đầu câu, rồi đến chủ ngữ “Hanh”, viết liền với động từ thành “Hanh’s” (= Hanh is), rồi mới đến phần còn lại “cows produce little milk”. Câu hoàn chỉnh: “Mr. Hanh’s cows produce little milk.”."
     },
     {
       "id": 143,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: business./ Mr. Lee usually/ abroad/ for/ goes/",
       "options": [],
       "answer": "Mr. Lee usually goes abroad for business.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Lee” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “goes”, cuối cùng là phần bổ sung “abroad for business”. Câu hoàn chỉnh: “Mr. Lee usually goes abroad for business.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Lee” đứng đầu, trạng từ tần suất “usually” đứng trước động từ “goes”, cuối cùng là phần bổ sung “abroad for business”. Câu hoàn chỉnh: “Mr. Lee usually goes abroad for business.”."
     },
     {
       "id": 144,
@@ -1022,7 +1022,7 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: express/ singing./ their/ Many people/ happiness by/",
       "options": [],
       "answer": "Many people express their happiness by singing.",
-      "explanation": "Câu kể: chủ ngữ “Many” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Many people express their happiness by singing.”."
+      "explanation": "Câu kể: chủ ngữ “Many people” đứng đầu, tiếp theo là động từ “express”, cuối cùng là phần bổ sung “their happiness by singing”. Câu hoàn chỉnh: “Many people express their happiness by singing.”."
     },
     {
       "id": 147,
@@ -1057,14 +1057,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: is!/ she/ beautiful/ How/",
       "options": [],
       "answer": "How beautiful she is!",
-      "explanation": "Câu kể: chủ ngữ “How” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “How beautiful she is!”."
+      "explanation": "Câu cảm thán: mở đầu bằng “How”, tiếp theo là phần nêu tính chất, cuối câu dùng dấu chấm than thay vì dấu hỏi. Câu hoàn chỉnh: “How beautiful she is!”."
     },
     {
       "id": 152,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: my grandparents’/ be at/ Tomorrow/ I’ll/ house./",
       "options": [],
       "answer": "Tomorrow I’ll be at my grandparents’ house.",
-      "explanation": "Câu kể: chủ ngữ “Tomorrow” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Tomorrow I’ll be at my grandparents’ house.”."
+      "explanation": "Cụm “Tomorrow” đứng đầu câu, rồi đến chủ ngữ “I”, viết liền với động từ thành “I’ll” (= I will), rồi mới đến phần còn lại “be at my grandparents’ house”. Câu hoàn chỉnh: “Tomorrow I’ll be at my grandparents’ house.”."
     },
     {
       "id": 153,
@@ -1162,14 +1162,14 @@
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: laugh/ at/ Bach’s friend/ always/ his jokes./",
       "options": [],
       "answer": "Bach’s friend always laugh at his jokes.",
-      "explanation": "Câu kể: chủ ngữ “Bach” đứng đầu, viết liền với động từ thành “Bach’s” (= Bach is), rồi mới đến phần còn lại “friend always laugh at his jokes”. Câu hoàn chỉnh: “Bach’s friend always laugh at his jokes.”."
+      "explanation": "Câu kể: chủ ngữ “Bach”, viết liền với động từ thành “Bach’s” (= Bach is), rồi mới đến phần còn lại “friend always laugh at his jokes”. Câu hoàn chỉnh: “Bach’s friend always laugh at his jokes.”."
     },
     {
       "id": 167,
       "question": "Sắp xếp các từ/cụm từ sau thành câu đúng: time/ in Stockholm./ a/ great/ We’re having/",
       "options": [],
       "answer": "We’re having a great time in Stockholm.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “having a great time in Stockholm”. Câu hoàn chỉnh: “We’re having a great time in Stockholm.”."
+      "explanation": "Câu kể: chủ ngữ “We”, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “having a great time in Stockholm”. Câu hoàn chỉnh: “We’re having a great time in Stockholm.”."
     },
     {
       "id": 168,

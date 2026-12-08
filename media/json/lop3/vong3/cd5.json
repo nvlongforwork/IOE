@@ -322,7 +322,7 @@
       "question": "Sắp xếp: Ms. Hoa?/ come in, / May I/",
       "options": [],
       "answer": "May I come in, Ms. Hoa?",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “May I come in, Ms” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “May I come in, Ms. Hoa?”. Nguồn đối chiếu: đề IOE gốc số 15, câu 128."
+      "explanation": "Câu hỏi Yes/No nên động từ “May” được đảo lên đầu câu, đứng trước chủ ngữ “I”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “May I come in, Ms. Hoa?”. Nguồn đối chiếu: đề IOE gốc số 15, câu 128."
     },
     {
       "id": 47,
@@ -553,14 +553,14 @@
       "question": "Sắp xếp: is/ very/ bedroom/ large./ Mary’s/",
       "options": [],
       "answer": "Mary’s bedroom is very large.",
-      "explanation": "Câu kể: chủ ngữ “Mary” đứng đầu, viết liền với động từ thành “Mary’s” (= Mary is), rồi mới đến phần còn lại “bedroom is very large”. Câu hoàn chỉnh: “Mary’s bedroom is very large.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 13."
+      "explanation": "Câu kể: chủ ngữ “Mary”, viết liền với động từ thành “Mary’s” (= Mary is), rồi mới đến phần còn lại “bedroom is very large”. Câu hoàn chỉnh: “Mary’s bedroom is very large.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 13."
     },
     {
       "id": 80,
       "question": "Sắp xếp: not/ Rosie’s/ It’s/ teddy/ bear./",
       "options": [],
       "answer": "It’s not Rosie’s teddy bear.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not Rosie’s teddy bear”. Câu hoàn chỉnh: “It’s not Rosie’s teddy bear.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 33."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not Rosie’s teddy bear”. Câu hoàn chỉnh: “It’s not Rosie’s teddy bear.”. Nguồn đối chiếu: đề IOE gốc số 35, câu 33."
     },
     {
       "id": 81,
@@ -868,7 +868,7 @@
       "question": "Sắp xếp: 1st/ Day./ Children’s/ is/ June/",
       "options": [],
       "answer": "June 1st is Children’s Day.",
-      "explanation": "Câu kể: chủ ngữ “June 1st” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “Children’s Day”. Câu hoàn chỉnh: “June 1st is Children’s Day.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 70."
+      "explanation": "Cụm “June 1st is” đứng đầu câu, rồi đến chủ ngữ “Children”, viết liền với động từ thành “Children’s” (= Children is), rồi mới đến phần còn lại “Day”. Câu hoàn chỉnh: “June 1st is Children’s Day.”. Nguồn đối chiếu: đề IOE gốc số 38, câu 70."
     },
     {
       "id": 125,
@@ -903,7 +903,7 @@
       "question": "Sắp xếp: to/ Happy/ Jane./ birthday/ you,/",
       "options": [],
       "answer": "Happy birthday to you, Jane.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Happy birthday to you” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Jane” và phần còn lại. Câu hoàn chỉnh: “Happy birthday to you, Jane.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 91."
+      "explanation": "Lời chúc/lời chào: cụm “Happy birthday” đứng đầu, phần còn lại “to you, Jane” đi sau. Câu hoàn chỉnh: “Happy birthday to you, Jane.”. Nguồn đối chiếu: đề IOE gốc số 26, câu 91."
     },
     {
       "id": 130,
@@ -1078,7 +1078,7 @@
       "question": "Sắp xếp: fun/ It's/ to be/ with Linda./",
       "options": [],
       "answer": "It's fun to be with Linda.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “fun to be with Linda”. Câu hoàn chỉnh: “It's fun to be with Linda.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 117."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “fun to be with Linda”. Câu hoàn chỉnh: “It's fun to be with Linda.”. Nguồn đối chiếu: đề IOE gốc số 36, câu 117."
     },
     {
       "id": 155,

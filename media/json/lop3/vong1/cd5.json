@@ -77,7 +77,7 @@
       "question": "Sắp xếp: nice/ a/ puppy./ It's/",
       "options": [],
       "answer": "It's a nice puppy.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “a nice puppy”. Câu hoàn chỉnh: “It's a nice puppy.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 200."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “a nice puppy”. Câu hoàn chỉnh: “It's a nice puppy.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 200."
     },
     {
       "id": 12,
@@ -140,7 +140,7 @@
       "question": "Sắp xếp: old./ years/ seven/ I’m/",
       "options": [],
       "answer": "I’m seven years old.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “seven years old”. Câu hoàn chỉnh: “I’m seven years old.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 188."
+      "explanation": "Câu kể: chủ ngữ “I”, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “seven years old”. Câu hoàn chỉnh: “I’m seven years old.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 188."
     },
     {
       "id": 21,
@@ -371,7 +371,7 @@
       "question": "Sắp xếp: are/ Peter’s/ pencil/ Those/ cases./",
       "options": [],
       "answer": "Those are Peter’s pencil cases.",
-      "explanation": "Câu kể: chủ ngữ “Those” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “Peter’s pencil cases”. Câu hoàn chỉnh: “Those are Peter’s pencil cases.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 107."
+      "explanation": "Cụm “Those are” đứng đầu câu, rồi đến chủ ngữ “Peter”, viết liền với động từ thành “Peter’s” (= Peter is), rồi mới đến phần còn lại “pencil cases”. Câu hoàn chỉnh: “Those are Peter’s pencil cases.”. Nguồn đối chiếu: đề IOE gốc số 4, câu 107."
     },
     {
       "id": 54,
@@ -488,7 +488,7 @@
       "question": "Sắp xếp: very/ much./ you/ Thank/",
       "options": [],
       "answer": "Thank you very much.",
-      "explanation": "Câu kể: chủ ngữ “Thank” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Thank you very much.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 102."
+      "explanation": "Lời cảm ơn mở đầu bằng “Thank you”, phần sau nêu lí do hoặc mức độ: “very much”. Câu hoàn chỉnh: “Thank you very much.”. Nguồn đối chiếu: đề IOE gốc số 10, câu 102."
     },
     {
       "id": 70,
@@ -600,7 +600,7 @@
       "question": "Sắp xếp: Greet/ your/ friend./",
       "options": [],
       "answer": "Greet your friend.",
-      "explanation": "Câu kể: chủ ngữ “Greet” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Greet your friend.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 199."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Greet” đứng ngay đầu câu, theo sau là “your friend”. Câu hoàn chỉnh: “Greet your friend.”. Nguồn đối chiếu: đề IOE gốc số 16, câu 199."
     },
     {
       "id": 86,
@@ -696,14 +696,14 @@
       "question": "Sắp xếp: you./ to/ meet/ Nice/",
       "options": [],
       "answer": "Nice to meet you.",
-      "explanation": "Câu kể: chủ ngữ “Nice to” đứng đầu, tiếp theo là động từ “meet”, cuối cùng là phần bổ sung “you”. Câu hoàn chỉnh: “Nice to meet you.”. Nguồn đối chiếu: đề IOE gốc số 13, câu 188."
+      "explanation": "Lời chúc/lời chào: cụm “Nice to meet you” đứng đầu, phần còn lại “” đi sau. Câu hoàn chỉnh: “Nice to meet you.”. Nguồn đối chiếu: đề IOE gốc số 13, câu 188."
     },
     {
       "id": 99,
       "question": "Sắp xếp: evening, / students!/ Good/",
       "options": [],
       "answer": "Good evening, students!",
-      "explanation": "Lời chào “Good evening” đứng đầu, sau dấu phẩy mới đến phần còn lại “students”. Câu hoàn chỉnh: “Good evening, students!”. Nguồn đối chiếu: đề IOE gốc số 5, câu 170."
+      "explanation": "Lời chúc/lời chào: cụm “Good evening” đứng đầu, phần còn lại “students” đi sau. Câu hoàn chỉnh: “Good evening, students!”. Nguồn đối chiếu: đề IOE gốc số 5, câu 170."
     },
     {
       "id": 100,
@@ -1163,7 +1163,7 @@
       "question": "Sắp xếp: It’s/ to/ you./ see/ nice/",
       "options": [],
       "answer": "It’s nice to see you.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “nice to see you”. Câu hoàn chỉnh: “It’s nice to see you.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 119."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “nice to see you”. Câu hoàn chỉnh: “It’s nice to see you.”. Nguồn đối chiếu: đề IOE gốc số 15, câu 119."
     },
     {
       "id": 165,

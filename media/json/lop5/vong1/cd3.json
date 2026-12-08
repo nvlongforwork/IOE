@@ -278,7 +278,7 @@
       "question": "a/ Mr. Smith/ Does/ new raincoat?/ want/",
       "options": [],
       "answer": "Does Mr. Smith want a new raincoat?",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Does Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Does Mr. Smith want a new raincoat?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 100."
+      "explanation": "Câu hỏi Yes/No nên động từ “Does” được đảo lên đầu câu, đứng trước chủ ngữ “Mr”; cuối câu có dấu hỏi. Câu hoàn chỉnh: “Does Mr. Smith want a new raincoat?”. Nguồn đối chiếu: đề IOE gốc số 1, câu 100."
     },
     {
       "id": 30,
@@ -327,21 +327,21 @@
       "question": "father/ doctor./ a famous/ Emmy’s/ is/",
       "options": [],
       "answer": "Emmy’s father is a famous doctor.",
-      "explanation": "Câu kể: chủ ngữ “Emmy” đứng đầu, viết liền với động từ thành “Emmy’s” (= Emmy is), rồi mới đến phần còn lại “father is a famous doctor”. Câu hoàn chỉnh: “Emmy’s father is a famous doctor.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 95."
+      "explanation": "Câu kể: chủ ngữ “Emmy”, viết liền với động từ thành “Emmy’s” (= Emmy is), rồi mới đến phần còn lại “father is a famous doctor”. Câu hoàn chỉnh: “Emmy’s father is a famous doctor.”. Nguồn đối chiếu: đề IOE gốc số 2, câu 95."
     },
     {
       "id": 37,
       "question": "miss/ you/ very much,/ I/ Mom./",
       "options": [],
       "answer": "I miss you very much, Mom.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “I miss you very much” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “Mom” và phần còn lại. Câu hoàn chỉnh: “I miss you very much, Mom.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 88."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “miss”, cuối cùng là phần bổ sung “you very much, Mom”. Câu hoàn chỉnh: “I miss you very much, Mom.”. Nguồn đối chiếu: đề IOE gốc số 3, câu 88."
     },
     {
       "id": 38,
       "question": "Thanks/ inviting/ for/ me./",
       "options": [],
       "answer": "Thanks for inviting me.",
-      "explanation": "Câu kể: chủ ngữ “Thanks” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Thanks for inviting me.”. Nguồn đối chiếu: đề IOE gốc số 5, câu 56."
+      "explanation": "Lời cảm ơn mở đầu bằng “Thanks”, phần sau nêu lí do hoặc mức độ: “for inviting me”. Câu hoàn chỉnh: “Thanks for inviting me.”. Nguồn đối chiếu: đề IOE gốc số 5, câu 56."
     },
     {
       "id": 39,
@@ -597,7 +597,7 @@
       "question": "You/ after/ eating./ mustn’t/ swim/",
       "options": [],
       "answer": "You mustn’t swim after eating.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “mustn’t”), tiếp theo là “mustn’t”, cuối cùng là phần còn lại “swim after eating”. Câu hoàn chỉnh: “You mustn’t swim after eating.”. Nguồn đối chiếu: đề IOE gốc số 8, câu 158."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “mustn’t”, cuối cùng là phần còn lại “swim after eating”. Câu hoàn chỉnh: “You mustn’t swim after eating.”. Nguồn đối chiếu: đề IOE gốc số 8, câu 158."
     },
     {
       "id": 72,
@@ -1151,7 +1151,7 @@
       "question": "and fishing?/ sitting in a boat/ Mr. Grim/ interested in/ Why is/",
       "options": [],
       "answer": "Why is Mr. Grim interested in sitting in a boat and fishing?",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Why is Mr” đứng trước; câu sau: câu hỏi nên trật tự là từ hỏi hoặc trợ động từ đứng đầu, rồi đến chủ ngữ. Câu hoàn chỉnh: “Why is Mr. Grim interested in sitting in a boat and fishing?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 128."
+      "explanation": "Câu hỏi bắt đầu bằng từ hỏi “Why”, tiếp theo là trợ động từ “is”, rồi mới đến chủ ngữ “Mr” và phần còn lại. Câu hoàn chỉnh: “Why is Mr. Grim interested in sitting in a boat and fishing?”. Nguồn đối chiếu: đề IOE gốc số 19, câu 128."
     },
     {
       "id": 149,
@@ -1172,7 +1172,7 @@
       "question": "You have to/ at the traffic light/ to the shop./ turn right/ to get/",
       "options": [],
       "answer": "You have to turn right at the traffic light to get to the shop.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “have”), tiếp theo là “have”, cuối cùng là phần còn lại “to turn right at the traffic light to get to the shop”. Câu hoàn chỉnh: “You have to turn right at the traffic light to get to the shop.”. Nguồn đối chiếu: đề IOE gốc số 18, câu 31."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “have”, cuối cùng là phần còn lại “to turn right at the traffic light to get to the shop”. Câu hoàn chỉnh: “You have to turn right at the traffic light to get to the shop.”. Nguồn đối chiếu: đề IOE gốc số 18, câu 31."
     },
     {
       "id": 152,
@@ -1368,7 +1368,7 @@
       "question": "are brown./ Jane’s hair/ her eyes/ is/ black and/",
       "options": [],
       "answer": "Jane’s hair is black and her eyes are brown.",
-      "explanation": "Câu kể: chủ ngữ “Jane” đứng đầu, viết liền với động từ thành “Jane’s” (= Jane is), rồi mới đến phần còn lại “hair is black and her eyes are brown”. Câu hoàn chỉnh: “Jane’s hair is black and her eyes are brown.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 131."
+      "explanation": "Câu kể: chủ ngữ “Jane”, viết liền với động từ thành “Jane’s” (= Jane is), rồi mới đến phần còn lại “hair is black and her eyes are brown”. Câu hoàn chỉnh: “Jane’s hair is black and her eyes are brown.”. Nguồn đối chiếu: đề IOE gốc số 29, câu 131."
     },
     {
       "id": 180,
@@ -1382,7 +1382,7 @@
       "question": "do your/ homework before/ TV./ watching/ You must/",
       "options": [],
       "answer": "You must do your homework before watching TV.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “must”), tiếp theo là “must”, cuối cùng là phần còn lại “do your homework before watching TV”. Câu hoàn chỉnh: “You must do your homework before watching TV.”. Nguồn đối chiếu: đề IOE gốc số 31, câu 128."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “must”, cuối cùng là phần còn lại “do your homework before watching TV”. Câu hoàn chỉnh: “You must do your homework before watching TV.”. Nguồn đối chiếu: đề IOE gốc số 31, câu 128."
     },
     {
       "id": 182,
@@ -1501,7 +1501,7 @@
       "question": "rises/ in the East/ and sets in/ the West./ The sun/",
       "options": [],
       "answer": "The sun rises in the East and sets in the West.",
-      "explanation": "Câu kể: chủ ngữ “The sun” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The sun rises in the East and sets in the West.”. Nguồn đối chiếu: đề IOE gốc số 33, câu 65."
+      "explanation": "Câu kể: chủ ngữ “The sun” đứng đầu, tiếp theo là động từ “rises”, cuối cùng là phần bổ sung “in the East and sets in the West”. Câu hoàn chỉnh: “The sun rises in the East and sets in the West.”. Nguồn đối chiếu: đề IOE gốc số 33, câu 65."
     },
     {
       "id": 199,

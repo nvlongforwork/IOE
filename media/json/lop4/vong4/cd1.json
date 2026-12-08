@@ -1421,7 +1421,7 @@
       "question": "watered / flowers / morning. / yesterday / I /",
       "options": [],
       "answer": "I watered flowers yesterday morning.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I watered flowers yesterday morning.”."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là động từ “watered”, cuối cùng là phần bổ sung “flowers yesterday morning”. Câu hoàn chỉnh: “I watered flowers yesterday morning.”."
     },
     {
       "id": 154,
@@ -1554,7 +1554,7 @@
       "question": "she likes / Tom’s sister / painting, / reading books. / doesn’t like /",
       "options": [],
       "answer": "Tom’s sister doesn’t like painting, she likes reading books.",
-      "explanation": "Câu kể: chủ ngữ “Tom” đứng đầu, viết liền với động từ thành “Tom’s” (= Tom is), rồi mới đến phần còn lại “sister doesn’t like painting, she likes reading books”. Câu hoàn chỉnh: “Tom’s sister doesn’t like painting, she likes reading books.”."
+      "explanation": "Câu kể: chủ ngữ “Tom”, viết liền với động từ thành “Tom’s” (= Tom is), rồi mới đến phần còn lại “sister doesn’t like painting, she likes reading books”. Câu hoàn chỉnh: “Tom’s sister doesn’t like painting, she likes reading books.”."
     },
     {
       "id": 173,
@@ -1603,14 +1603,14 @@
       "question": "I cannot / leg is / hurt. / play football / because my /",
       "options": [],
       "answer": "I cannot play football because my leg is hurt.",
-      "explanation": "Câu kể gồm hai vế nối bằng “because”: vế đầu “I cannot play football”, vế sau “my leg is hurt”. Câu hoàn chỉnh: “I cannot play football because my leg is hurt.”."
+      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, tiếp theo là “cannot”, cuối cùng là phần còn lại “play football because my leg is hurt”. Câu hoàn chỉnh: “I cannot play football because my leg is hurt.”."
     },
     {
       "id": 180,
       "question": "on Teacher’s Day. / their teachers / are going / to visit / The school children /",
       "options": [],
       "answer": "The school children are going to visit their teachers on Teacher’s Day.",
-      "explanation": "Câu kể: chủ ngữ “The school children” đứng đầu (chủ ngữ số nhiều nên dùng “are”), tiếp theo là “are”, cuối cùng là phần còn lại “going to visit their teachers on Teacher’s Day”. Câu hoàn chỉnh: “The school children are going to visit their teachers on Teacher’s Day.”."
+      "explanation": "Cụm “The school children are going to visit their teachers on” đứng đầu câu, rồi đến chủ ngữ “Teacher”, viết liền với động từ thành “Teacher’s” (= Teacher is), rồi mới đến phần còn lại “Day”. Câu hoàn chỉnh: “The school children are going to visit their teachers on Teacher’s Day.”."
     },
     {
       "id": 181,
@@ -1673,7 +1673,7 @@
       "question": "to the / I’m going / to buy some / bookshop because I want / school things. /",
       "options": [],
       "answer": "I’m going to the bookshop because I want to buy some school things.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “going to the bookshop because I want to buy some school things”. Câu hoàn chỉnh: “I’m going to the bookshop because I want to buy some school things.”."
+      "explanation": "Câu kể: chủ ngữ “I”, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “going to the bookshop because I want to buy some school things”. Câu hoàn chỉnh: “I’m going to the bookshop because I want to buy some school things.”."
     },
     {
       "id": 190,

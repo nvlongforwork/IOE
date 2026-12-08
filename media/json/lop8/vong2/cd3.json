@@ -162,7 +162,7 @@
       "question": "in Hue./ of his arrival/ My friend phoned/ to tell me/ the time/",
       "options": [],
       "answer": "My friend phoned to tell me the time of his arrival in Hue.",
-      "explanation": "Câu kể: chủ ngữ “My friend phoned to” đứng đầu, tiếp theo là động từ “tell”, cuối cùng là phần bổ sung “me the time of his arrival in Hue”. Câu hoàn chỉnh: “My friend phoned to tell me the time of his arrival in Hue.”."
+      "explanation": "Câu kể: chủ ngữ “My friend” đứng đầu, tiếp theo là động từ “phoned”, cuối cùng là phần bổ sung “to tell me the time of his arrival in Hue”. Câu hoàn chỉnh: “My friend phoned to tell me the time of his arrival in Hue.”."
     },
     {
       "id": 22,
@@ -218,14 +218,14 @@
       "question": "when I came/ Mr. James/ a picture/ to meet him./ was painting/",
       "options": [],
       "answer": "Mr. James was painting a picture when I came to meet him.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “James” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “painting a picture when I came to meet him”. Câu hoàn chỉnh: “Mr. James was painting a picture when I came to meet him.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. James” đứng đầu (chủ ngữ số ít nên dùng “was”), tiếp theo là “was”, cuối cùng là phần còn lại “painting a picture when I came to meet him”. Câu hoàn chỉnh: “Mr. James was painting a picture when I came to meet him.”."
     },
     {
       "id": 30,
       "question": "of/ lies/ My village/ at the foot/ the mountain. /",
       "options": [],
       "answer": "My village lies at the foot of the mountain.",
-      "explanation": "Câu kể: chủ ngữ “My village” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My village lies at the foot of the mountain.”."
+      "explanation": "Câu kể: chủ ngữ “My village” đứng đầu, tiếp theo là động từ “lies”, cuối cùng là phần bổ sung “at the foot of the mountain”. Câu hoàn chỉnh: “My village lies at the foot of the mountain.”."
     },
     {
       "id": 31,
@@ -309,7 +309,7 @@
       "question": "She / chance./ advised her / take the / husband to /",
       "options": [],
       "answer": "She advised her husband to take the chance.",
-      "explanation": "Câu kể: chủ ngữ “She advised her husband to” đứng đầu, tiếp theo là động từ “take”, cuối cùng là phần bổ sung “the chance”. Câu hoàn chỉnh: “She advised her husband to take the chance.”."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “advised”, cuối cùng là phần bổ sung “her husband to take the chance”. Câu hoàn chỉnh: “She advised her husband to take the chance.”."
     },
     {
       "id": 43,
@@ -323,7 +323,7 @@
       "question": "asked me/ thought of/ My parents/ the new house./ what I/",
       "options": [],
       "answer": "My parents asked me what I thought of the new house.",
-      "explanation": "Câu kể: chủ ngữ “My parents asked me what I” đứng đầu, tiếp theo là động từ “thought”, cuối cùng là phần bổ sung “of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
+      "explanation": "Câu kể: chủ ngữ “My parents” đứng đầu, tiếp theo là động từ “asked”, cuối cùng là phần bổ sung “me what I thought of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
     },
     {
       "id": 45,
@@ -393,7 +393,7 @@
       "question": "bleeding./ Cover the wound/ with a handkerchief/ and try to/ stop the/",
       "options": [],
       "answer": "Cover the wound with a handkerchief and try to stop the bleeding.",
-      "explanation": "Câu kể: chủ ngữ “Cover” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Cover the wound with a handkerchief and try to stop the bleeding.”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Cover” đứng ngay đầu câu, theo sau là “the wound with a handkerchief and try to stop the bleeding”. Câu hoàn chỉnh: “Cover the wound with a handkerchief and try to stop the bleeding.”."
     },
     {
       "id": 55,
@@ -449,7 +449,7 @@
       "question": "cooking / finally finished / and served dinner./ I / at 7.00 pm /",
       "options": [],
       "answer": "I finally finished cooking at 7.00 pm and served dinner.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “I finally finished cooking at 7.00 pm and served dinner.”."
+      "explanation": "Câu kể: chủ ngữ “I finally” đứng đầu, tiếp theo là động từ “finished”, cuối cùng là phần bổ sung “cooking at 7.00 pm and served dinner”. Câu hoàn chỉnh: “I finally finished cooking at 7.00 pm and served dinner.”."
     },
     {
       "id": 63,
@@ -498,7 +498,7 @@
       "question": "buy a motorcycle./ I’m going to/ I’m tired of/ riding on/ overcrowded buses./",
       "options": [],
       "answer": "I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I’m going to buy a motorcycle” đứng trước; câu sau: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “tired of riding on overcrowded buses”. Câu hoàn chỉnh: “I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “I’m going to buy a motorcycle” đứng trước; câu sau: chủ ngữ “I”, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “tired of riding on overcrowded buses”. Câu hoàn chỉnh: “I’m going to buy a motorcycle. I’m tired of riding on overcrowded buses.”."
     },
     {
       "id": 70,
@@ -547,7 +547,7 @@
       "question": "what I/ asked me/ the new house./ thought of/ My parents/",
       "options": [],
       "answer": "My parents asked me what I thought of the new house.",
-      "explanation": "Câu kể: chủ ngữ “My parents asked me what I” đứng đầu, tiếp theo là động từ “thought”, cuối cùng là phần bổ sung “of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
+      "explanation": "Câu kể: chủ ngữ “My parents” đứng đầu, tiếp theo là động từ “asked”, cuối cùng là phần bổ sung “me what I thought of the new house”. Câu hoàn chỉnh: “My parents asked me what I thought of the new house.”."
     },
     {
       "id": 77,
@@ -561,7 +561,7 @@
       "question": "stop the/ and try to/ with a handkerchief/ Cover the wound/ bleeding./",
       "options": [],
       "answer": "Cover the wound with a handkerchief and try to stop the bleeding.",
-      "explanation": "Câu kể: chủ ngữ “Cover” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Cover the wound with a handkerchief and try to stop the bleeding.”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Cover” đứng ngay đầu câu, theo sau là “the wound with a handkerchief and try to stop the bleeding”. Câu hoàn chỉnh: “Cover the wound with a handkerchief and try to stop the bleeding.”."
     },
     {
       "id": 79,
@@ -603,7 +603,7 @@
       "question": "come to / Jim has / decided to / for his holiday./ Ann’s place /",
       "options": [],
       "answer": "Jim has decided to come to Ann’s place for his holiday.",
-      "explanation": "Câu kể: chủ ngữ “Jim” đứng đầu, tiếp theo là “has”, cuối cùng là phần còn lại “decided to come to Ann’s place for his holiday”. Câu hoàn chỉnh: “Jim has decided to come to Ann’s place for his holiday.”."
+      "explanation": "Cụm “Jim has decided to come to” đứng đầu câu, rồi đến chủ ngữ “Ann”, viết liền với động từ thành “Ann’s” (= Ann is), rồi mới đến phần còn lại “place for his holiday”. Câu hoàn chỉnh: “Jim has decided to come to Ann’s place for his holiday.”."
     },
     {
       "id": 85,
@@ -722,7 +722,7 @@
       "question": "terribly depressed / the final exam./ about / failing / She’s /",
       "options": [],
       "answer": "She’s terribly depressed about failing the final exam.",
-      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, viết liền với động từ thành “She’s” (= She is), rồi mới đến phần còn lại “terribly depressed about failing the final exam”. Câu hoàn chỉnh: “She’s terribly depressed about failing the final exam.”."
+      "explanation": "Câu kể: chủ ngữ “She”, viết liền với động từ thành “She’s” (= She is), rồi mới đến phần còn lại “terribly depressed about failing the final exam”. Câu hoàn chỉnh: “She’s terribly depressed about failing the final exam.”."
     },
     {
       "id": 102,
@@ -785,7 +785,7 @@
       "question": "her younger brother/ waste paper./ why/ he collected/ She asked/",
       "options": [],
       "answer": "She asked her younger brother why he collected waste paper.",
-      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “She asked her younger brother why he collected waste paper.”."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “asked”, cuối cùng là phần bổ sung “her younger brother why he collected waste paper”. Câu hoàn chỉnh: “She asked her younger brother why he collected waste paper.”."
     },
     {
       "id": 111,
@@ -904,7 +904,7 @@
       "question": "My friend phoned/ of his arrival/ to tell me/ the time/ in Hue./",
       "options": [],
       "answer": "My friend phoned to tell me the time of his arrival in Hue.",
-      "explanation": "Câu kể: chủ ngữ “My friend phoned to” đứng đầu, tiếp theo là động từ “tell”, cuối cùng là phần bổ sung “me the time of his arrival in Hue”. Câu hoàn chỉnh: “My friend phoned to tell me the time of his arrival in Hue.”."
+      "explanation": "Câu kể: chủ ngữ “My friend” đứng đầu, tiếp theo là động từ “phoned”, cuối cùng là phần bổ sung “to tell me the time of his arrival in Hue”. Câu hoàn chỉnh: “My friend phoned to tell me the time of his arrival in Hue.”."
     },
     {
       "id": 128,
@@ -960,14 +960,14 @@
       "question": "our car / We drive / as possible./ quickly / as /",
       "options": [],
       "answer": "We drive our car as quickly as possible.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We drive our car as quickly as possible.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “drive”, cuối cùng là phần bổ sung “our car as quickly as possible”. Câu hoàn chỉnh: “We drive our car as quickly as possible.”."
     },
     {
       "id": 136,
       "question": "for / My father / suggested / a walk./ going out/",
       "options": [],
       "answer": "My father suggested going out for a walk.",
-      "explanation": "Câu kể: chủ ngữ “My father suggested going out for a” đứng đầu, tiếp theo là động từ “walk”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “My father suggested going out for a walk.”."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu, tiếp theo là động từ “suggested”, cuối cùng là phần bổ sung “going out for a walk”. Câu hoàn chỉnh: “My father suggested going out for a walk.”."
     },
     {
       "id": 137,
@@ -1009,7 +1009,7 @@
       "question": "suggested/ turning off/ Mrs. Hoa/ going out./ the lights before/",
       "options": [],
       "answer": "Mrs. Hoa suggested turning off the lights before going out.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: câu kể gồm hai vế nối bằng “before”: vế đầu “Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
+      "explanation": "Câu kể gồm hai vế nối bằng “before”: vế đầu “Mrs. Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
     },
     {
       "id": 143,
@@ -1051,7 +1051,7 @@
       "question": "all the way/ was checked/ Peter’s luggage/ through his/ final destination./",
       "options": [],
       "answer": "Peter’s luggage was checked all the way through his final destination.",
-      "explanation": "Câu kể: chủ ngữ “Peter” đứng đầu, viết liền với động từ thành “Peter’s” (= Peter is), rồi mới đến phần còn lại “luggage was checked all the way through his final destination”. Câu hoàn chỉnh: “Peter’s luggage was checked all the way through his final destination.”."
+      "explanation": "Câu kể: chủ ngữ “Peter”, viết liền với động từ thành “Peter’s” (= Peter is), rồi mới đến phần còn lại “luggage was checked all the way through his final destination”. Câu hoàn chỉnh: “Peter’s luggage was checked all the way through his final destination.”."
     },
     {
       "id": 149,
@@ -1072,14 +1072,14 @@
       "question": "I’m / down./ broken / afraid / my car’s /",
       "options": [],
       "answer": "I’m afraid my car’s broken down.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “afraid my car’s broken down”. Câu hoàn chỉnh: “I’m afraid my car’s broken down.”."
+      "explanation": "Câu kể: chủ ngữ “I”, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “afraid my car’s broken down”. Câu hoàn chỉnh: “I’m afraid my car’s broken down.”."
     },
     {
       "id": 152,
       "question": "Mrs. Hoa/ going out./ turning off/ the lights before/ suggested/",
       "options": [],
       "answer": "Mrs. Hoa suggested turning off the lights before going out.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: câu kể gồm hai vế nối bằng “before”: vế đầu “Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
+      "explanation": "Câu kể gồm hai vế nối bằng “before”: vế đầu “Mrs. Hoa suggested turning off the lights”, vế sau “going out”. Câu hoàn chỉnh: “Mrs. Hoa suggested turning off the lights before going out.”."
     },
     {
       "id": 153,
@@ -1128,7 +1128,7 @@
       "question": "advised her / husband to / take the / chance./ She /",
       "options": [],
       "answer": "She advised her husband to take the chance.",
-      "explanation": "Câu kể: chủ ngữ “She advised her husband to” đứng đầu, tiếp theo là động từ “take”, cuối cùng là phần bổ sung “the chance”. Câu hoàn chỉnh: “She advised her husband to take the chance.”."
+      "explanation": "Câu kể: chủ ngữ “She” đứng đầu, tiếp theo là động từ “advised”, cuối cùng là phần bổ sung “her husband to take the chance”. Câu hoàn chỉnh: “She advised her husband to take the chance.”."
     },
     {
       "id": 160,
@@ -1170,7 +1170,7 @@
       "question": "to the police./ not to say / advised me / My lawyer / anything /",
       "options": [],
       "answer": "My lawyer advised me not to say anything to the police.",
-      "explanation": "Câu kể: chủ ngữ “My lawyer advised me not to” đứng đầu, tiếp theo là động từ “say”, cuối cùng là phần bổ sung “anything to the police”. Câu hoàn chỉnh: “My lawyer advised me not to say anything to the police.”."
+      "explanation": "Câu kể: chủ ngữ “My lawyer” đứng đầu, tiếp theo là động từ “advised”, cuối cùng là phần bổ sung “me not to say anything to the police”. Câu hoàn chỉnh: “My lawyer advised me not to say anything to the police.”."
     },
     {
       "id": 166,
@@ -1282,14 +1282,14 @@
       "question": "Mr. Nam/ the next month./ he would/ go to Nha Trang/ said/",
       "options": [],
       "answer": "Mr. Nam said he would go to Nha Trang the next month.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Nam said he” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “go to Nha Trang the next month”. Câu hoàn chỉnh: “Mr. Nam said he would go to Nha Trang the next month.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Nam said he” đứng đầu, tiếp theo là “would”, cuối cùng là phần còn lại “go to Nha Trang the next month”. Câu hoàn chỉnh: “Mr. Nam said he would go to Nha Trang the next month.”."
     },
     {
       "id": 182,
       "question": "much sweet things/ for your teeth./ it’s not good/ You shouldn’t eat too/ because/",
       "options": [],
       "answer": "You shouldn’t eat too much sweet things because it’s not good for your teeth.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “shouldn’t”), tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too much sweet things because it’s not good for your teeth”. Câu hoàn chỉnh: “You shouldn’t eat too much sweet things because it’s not good for your teeth.”."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too much sweet things because it’s not good for your teeth”. Câu hoàn chỉnh: “You shouldn’t eat too much sweet things because it’s not good for your teeth.”."
     },
     {
       "id": 183,

@@ -560,7 +560,7 @@
       "question": "Good/ morning,/ teacher!/",
       "options": [],
       "answer": "Good morning, teacher!",
-      "explanation": "Lời chào “Good morning” đứng đầu, sau dấu phẩy mới đến phần còn lại “teacher”. Câu hoàn chỉnh: “Good morning, teacher!”."
+      "explanation": "Lời chúc/lời chào: cụm “Good morning” đứng đầu, phần còn lại “teacher” đi sau. Câu hoàn chỉnh: “Good morning, teacher!”."
     },
     {
       "id": 81,
@@ -581,7 +581,7 @@
       "question": "is/ teacher./ my/ Mr. Loc/",
       "options": [],
       "answer": "Mr. Loc is my teacher.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Loc” đứng đầu (chủ ngữ số ít nên dùng “is”), tiếp theo là “is”, cuối cùng là phần còn lại “my teacher”. Câu hoàn chỉnh: “Mr. Loc is my teacher.”."
     },
     {
       "id": 84,
@@ -609,14 +609,14 @@
       "question": "words./ down/ the/ Copy/",
       "options": [],
       "answer": "Copy down the words.",
-      "explanation": "Câu kể: chủ ngữ “Copy” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Copy down the words.”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Copy” đứng ngay đầu câu, theo sau là “down the words”. Câu hoàn chỉnh: “Copy down the words.”."
     },
     {
       "id": 88,
       "question": "gym. It's/ a/ This/ is/ new./",
       "options": [],
       "answer": "This is a gym. It's new.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is a gym” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “new”. Câu hoàn chỉnh: “This is a gym. It's new.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is a gym” đứng trước; câu sau: chủ ngữ “It”, viết liền với động từ thành “It's” (= It is), rồi mới đến phần còn lại “new”. Câu hoàn chỉnh: “This is a gym. It's new.”."
     },
     {
       "id": 89,
@@ -644,7 +644,7 @@
       "question": ", please./ the/ answer/ Circle/",
       "options": [],
       "answer": "Circle the answer , please.",
-      "explanation": "Cụm chỉ thời gian/nơi chốn “Circle the answer” được đưa lên đầu câu, sau dấu phẩy mới đến chủ ngữ “please” và phần còn lại. Câu hoàn chỉnh: “Circle the answer , please.”."
+      "explanation": "Câu mệnh lệnh nên không có chủ ngữ: động từ nguyên mẫu “Circle” đứng ngay đầu câu, theo sau là “the answer , please”. Câu hoàn chỉnh: “Circle the answer , please.”."
     },
     {
       "id": 93,
@@ -693,7 +693,7 @@
       "question": "to work./ his/ drives/ car/ My father/",
       "options": [],
       "answer": "My father drives his car to work.",
-      "explanation": "Câu kể: chủ ngữ “My father drives his car to” đứng đầu, tiếp theo là động từ “work”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “My father drives his car to work.”."
+      "explanation": "Câu kể: chủ ngữ “My father” đứng đầu, tiếp theo là động từ “drives”, cuối cùng là phần bổ sung “his car to work”. Câu hoàn chỉnh: “My father drives his car to work.”."
     },
     {
       "id": 100,
@@ -763,7 +763,7 @@
       "question": "It’s big./ The house/ isn’t/ small./",
       "options": [],
       "answer": "The house isn’t small. It’s big.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “The house isn’t small” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “The house isn’t small” đứng trước; câu sau: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “big”. Câu hoàn chỉnh: “The house isn’t small. It’s big.”."
     },
     {
       "id": 110,
@@ -798,7 +798,7 @@
       "question": "pen. It’s not/ This is/ my/ your pen./",
       "options": [],
       "answer": "This is my pen. It’s not your pen.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is my pen” đứng trước; câu sau: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not your pen”. Câu hoàn chỉnh: “This is my pen. It’s not your pen.”."
+      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “This is my pen” đứng trước; câu sau: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not your pen”. Câu hoàn chỉnh: “This is my pen. It’s not your pen.”."
     },
     {
       "id": 115,

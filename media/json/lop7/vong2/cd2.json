@@ -63,7 +63,7 @@
       "question": "stopped/ for dinner./ We/ restaurant/ at the/",
       "options": [],
       "answer": "We stopped at the restaurant for dinner.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “stopped”, cuối cùng là phần bổ sung “at the restaurant for dinner”. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
     },
     {
       "id": 10,
@@ -154,7 +154,7 @@
       "question": "What/ she has!/ a/ hat/ beautiful/",
       "options": [],
       "answer": "What a beautiful hat she has!",
-      "explanation": "Câu kể: chủ ngữ “What a beautiful hat she” đứng đầu, tiếp theo là động từ “has”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “What a beautiful hat she has!”."
+      "explanation": "Câu cảm thán: mở đầu bằng “What”, tiếp theo là phần nêu tính chất, cuối câu dùng dấu chấm than thay vì dấu hỏi. Câu hoàn chỉnh: “What a beautiful hat she has!”."
     },
     {
       "id": 23,
@@ -189,7 +189,7 @@
       "question": "for dinner./ at the/ We/ stopped/ restaurant/",
       "options": [],
       "answer": "We stopped at the restaurant for dinner.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
+      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, tiếp theo là động từ “stopped”, cuối cùng là phần bổ sung “at the restaurant for dinner”. Câu hoàn chỉnh: “We stopped at the restaurant for dinner.”."
     },
     {
       "id": 28,
@@ -217,7 +217,7 @@
       "question": "a/ doll/ What/ lovely/ it is!/",
       "options": [],
       "answer": "What a lovely doll it is!",
-      "explanation": "Câu kể: chủ ngữ “What” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “What a lovely doll it is!”."
+      "explanation": "Câu cảm thán: mở đầu bằng “What”, tiếp theo là phần nêu tính chất, cuối câu dùng dấu chấm than thay vì dấu hỏi. Câu hoàn chỉnh: “What a lovely doll it is!”."
     },
     {
       "id": 32,
@@ -343,28 +343,28 @@
       "question": "called/ Mrs. Lan/ newspaper delivery./ her/ about/",
       "options": [],
       "answer": "Mrs. Lan called about her newspaper delivery.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mrs” đứng trước; câu sau: chủ ngữ “Lan” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
+      "explanation": "Câu kể: chủ ngữ “Mrs. Lan” đứng đầu, tiếp theo là động từ “called”, cuối cùng là phần bổ sung “about her newspaper delivery”. Câu hoàn chỉnh: “Mrs. Lan called about her newspaper delivery.”."
     },
     {
       "id": 50,
       "question": "you/ the stadium./ outside/ I’ll wait/ for/",
       "options": [],
       "answer": "I’ll wait for you outside the stadium.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’ll” (= I will), rồi mới đến phần còn lại “wait for you outside the stadium”. Câu hoàn chỉnh: “I’ll wait for you outside the stadium.”."
+      "explanation": "Câu kể: chủ ngữ “I”, viết liền với động từ thành “I’ll” (= I will), rồi mới đến phần còn lại “wait for you outside the stadium”. Câu hoàn chỉnh: “I’ll wait for you outside the stadium.”."
     },
     {
       "id": 51,
       "question": "hat/ she has!/ a/ beautiful/ What/",
       "options": [],
       "answer": "What a beautiful hat she has!",
-      "explanation": "Câu kể: chủ ngữ “What a beautiful hat she” đứng đầu, tiếp theo là động từ “has”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “What a beautiful hat she has!”."
+      "explanation": "Câu cảm thán: mở đầu bằng “What”, tiếp theo là phần nêu tính chất, cuối câu dùng dấu chấm than thay vì dấu hỏi. Câu hoàn chỉnh: “What a beautiful hat she has!”."
     },
     {
       "id": 52,
       "question": "during/ eat food/ You/ the class./ mustn’t/",
       "options": [],
       "answer": "You mustn’t eat food during the class.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “mustn’t”), tiếp theo là “mustn’t”, cuối cùng là phần còn lại “eat food during the class”. Câu hoàn chỉnh: “You mustn’t eat food during the class.”."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “mustn’t”, cuối cùng là phần còn lại “eat food during the class”. Câu hoàn chỉnh: “You mustn’t eat food during the class.”."
     },
     {
       "id": 53,
@@ -469,7 +469,7 @@
       "question": "smiled/ kindly./ at/ The dentist/ him/",
       "options": [],
       "answer": "The dentist smiled at him kindly.",
-      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
+      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, tiếp theo là động từ “smiled”, cuối cùng là phần bổ sung “at him kindly”. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
     },
     {
       "id": 68,
@@ -518,7 +518,7 @@
       "question": "You shouldn’t/ much/ meat./ too/ eat/",
       "options": [],
       "answer": "You shouldn’t eat too much meat.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “shouldn’t”), tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too much meat”. Câu hoàn chỉnh: “You shouldn’t eat too much meat.”."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “shouldn’t”, cuối cùng là phần còn lại “eat too much meat”. Câu hoàn chỉnh: “You shouldn’t eat too much meat.”."
     },
     {
       "id": 75,
@@ -588,7 +588,7 @@
       "question": "dining room./ having/ We’re/ the/ dinner in/",
       "options": [],
       "answer": "We’re having dinner in the dining room.",
-      "explanation": "Câu kể: chủ ngữ “We” đứng đầu, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “having dinner in the dining room”. Câu hoàn chỉnh: “We’re having dinner in the dining room.”."
+      "explanation": "Câu kể: chủ ngữ “We”, viết liền với động từ thành “We’re” (= We are), rồi mới đến phần còn lại “having dinner in the dining room”. Câu hoàn chỉnh: “We’re having dinner in the dining room.”."
     },
     {
       "id": 85,
@@ -637,7 +637,7 @@
       "question": "The dentist/ smiled/ kindly./ him/ at/",
       "options": [],
       "answer": "The dentist smiled at him kindly.",
-      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
+      "explanation": "Câu kể: chủ ngữ “The dentist” đứng đầu, tiếp theo là động từ “smiled”, cuối cùng là phần bổ sung “at him kindly”. Câu hoàn chỉnh: “The dentist smiled at him kindly.”."
     },
     {
       "id": 92,
@@ -693,7 +693,7 @@
       "question": "Tomorrow/ birthday./ Jennifer’s/ will be/ 9th/",
       "options": [],
       "answer": "Tomorrow will be Jennifer’s 9th birthday.",
-      "explanation": "Câu kể: chủ ngữ “Tomorrow” đứng đầu, tiếp theo là “will”, cuối cùng là phần còn lại “be Jennifer’s 9th birthday”. Câu hoàn chỉnh: “Tomorrow will be Jennifer’s 9th birthday.”."
+      "explanation": "Cụm “Tomorrow will be” đứng đầu câu, rồi đến chủ ngữ “Jennifer”, viết liền với động từ thành “Jennifer’s” (= Jennifer is), rồi mới đến phần còn lại “9th birthday”. Câu hoàn chỉnh: “Tomorrow will be Jennifer’s 9th birthday.”."
     },
     {
       "id": 100,
@@ -707,7 +707,7 @@
       "question": "an hour/ spends half/ cooking/ My mother/ lunch./",
       "options": [],
       "answer": "My mother spends half an hour cooking lunch.",
-      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “My mother spends half an hour cooking lunch.”."
+      "explanation": "Câu kể: chủ ngữ “My mother” đứng đầu, tiếp theo là động từ “spends”, cuối cùng là phần bổ sung “half an hour cooking lunch”. Câu hoàn chỉnh: “My mother spends half an hour cooking lunch.”."
     },
     {
       "id": 102,
@@ -728,7 +728,7 @@
       "question": "friends again./ They’re/ forward to/ looking/ meeting old/",
       "options": [],
       "answer": "They’re looking forward to meeting old friends again.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, viết liền với động từ thành “They’re” (= They are), rồi mới đến phần còn lại “looking forward to meeting old friends again”. Câu hoàn chỉnh: “They’re looking forward to meeting old friends again.”."
+      "explanation": "Câu kể: chủ ngữ “They”, viết liền với động từ thành “They’re” (= They are), rồi mới đến phần còn lại “looking forward to meeting old friends again”. Câu hoàn chỉnh: “They’re looking forward to meeting old friends again.”."
     },
     {
       "id": 105,
@@ -763,7 +763,7 @@
       "question": "Mr. Steve/ never/ listens/ this kind of music./ to/",
       "options": [],
       "answer": "Mr. Steve never listens to this kind of music.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Steve” đứng đầu, trạng từ tần suất “never” đứng trước động từ “listens”, cuối cùng là phần bổ sung “to this kind of music”. Câu hoàn chỉnh: “Mr. Steve never listens to this kind of music.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Steve” đứng đầu, trạng từ tần suất “never” đứng trước động từ “listens”, cuối cùng là phần bổ sung “to this kind of music”. Câu hoàn chỉnh: “Mr. Steve never listens to this kind of music.”."
     },
     {
       "id": 110,
@@ -777,7 +777,7 @@
       "question": "lovely and/ you have!/ What a/ cozy/ house/",
       "options": [],
       "answer": "What a lovely and cozy house you have!",
-      "explanation": "Câu kể: chủ ngữ “What a lovely and cozy house you” đứng đầu, tiếp theo là động từ “have”, cuối cùng là phần bổ sung “”. Câu hoàn chỉnh: “What a lovely and cozy house you have!”."
+      "explanation": "Câu cảm thán: mở đầu bằng “What”, tiếp theo là phần nêu tính chất, cuối câu dùng dấu chấm than thay vì dấu hỏi. Câu hoàn chỉnh: “What a lovely and cozy house you have!”."
     },
     {
       "id": 112,
@@ -826,7 +826,7 @@
       "question": "the morning./ regularly at/ eight in/ The post/ arrives/",
       "options": [],
       "answer": "The post arrives regularly at eight in the morning.",
-      "explanation": "Câu kể: chủ ngữ “The post” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The post arrives regularly at eight in the morning.”."
+      "explanation": "Câu kể: chủ ngữ “The post” đứng đầu, tiếp theo là động từ “arrives”, cuối cùng là phần bổ sung “regularly at eight in the morning”. Câu hoàn chỉnh: “The post arrives regularly at eight in the morning.”."
     },
     {
       "id": 119,
@@ -861,7 +861,7 @@
       "question": "years/ the Earth thousands/ Dinosaurs/ lived on/ ago./",
       "options": [],
       "answer": "Dinosaurs lived on the Earth thousands years ago.",
-      "explanation": "Câu kể: chủ ngữ “Dinosaurs” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Dinosaurs lived on the Earth thousands years ago.”."
+      "explanation": "Câu kể: chủ ngữ “Dinosaurs” đứng đầu, tiếp theo là động từ “lived”, cuối cùng là phần bổ sung “on the Earth thousands years ago”. Câu hoàn chỉnh: “Dinosaurs lived on the Earth thousands years ago.”."
     },
     {
       "id": 124,
@@ -987,7 +987,7 @@
       "question": "from/ the city centre./ very/ far/ John’s apartment is/",
       "options": [],
       "answer": "John’s apartment is very far from the city centre.",
-      "explanation": "Câu kể: chủ ngữ “John” đứng đầu, viết liền với động từ thành “John’s” (= John is), rồi mới đến phần còn lại “apartment is very far from the city centre”. Câu hoàn chỉnh: “John’s apartment is very far from the city centre.”."
+      "explanation": "Câu kể: chủ ngữ “John”, viết liền với động từ thành “John’s” (= John is), rồi mới đến phần còn lại “apartment is very far from the city centre”. Câu hoàn chỉnh: “John’s apartment is very far from the city centre.”."
     },
     {
       "id": 142,
@@ -1029,7 +1029,7 @@
       "question": "has/ long/ Nam’s new friend/ hair./ black/",
       "options": [],
       "answer": "Nam’s new friend has long black hair.",
-      "explanation": "Câu kể: chủ ngữ “Nam” đứng đầu, viết liền với động từ thành “Nam’s” (= Nam is), rồi mới đến phần còn lại “new friend has long black hair”. Câu hoàn chỉnh: “Nam’s new friend has long black hair.”."
+      "explanation": "Câu kể: chủ ngữ “Nam”, viết liền với động từ thành “Nam’s” (= Nam is), rồi mới đến phần còn lại “new friend has long black hair”. Câu hoàn chỉnh: “Nam’s new friend has long black hair.”."
     },
     {
       "id": 148,
@@ -1113,7 +1113,7 @@
       "question": "The early/ into my/ room./ flooded/ morning sunlight/",
       "options": [],
       "answer": "The early morning sunlight flooded into my room.",
-      "explanation": "Câu kể: chủ ngữ “The early” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The early morning sunlight flooded into my room.”."
+      "explanation": "Câu kể: chủ ngữ “The early morning sunlight” đứng đầu, tiếp theo là động từ “flooded”, cuối cùng là phần bổ sung “into my room”. Câu hoàn chỉnh: “The early morning sunlight flooded into my room.”."
     },
     {
       "id": 160,
@@ -1176,7 +1176,7 @@
       "question": "this kind of music./ Mr. Steve/ to/ listens/ never/",
       "options": [],
       "answer": "Mr. Steve never listens to this kind of music.",
-      "explanation": "Đáp án gồm 2 câu. Phần mở đầu “Mr” đứng trước; câu sau: chủ ngữ “Steve” đứng đầu, trạng từ tần suất “never” đứng trước động từ “listens”, cuối cùng là phần bổ sung “to this kind of music”. Câu hoàn chỉnh: “Mr. Steve never listens to this kind of music.”."
+      "explanation": "Câu kể: chủ ngữ “Mr. Steve” đứng đầu, trạng từ tần suất “never” đứng trước động từ “listens”, cuối cùng là phần bổ sung “to this kind of music”. Câu hoàn chỉnh: “Mr. Steve never listens to this kind of music.”."
     },
     {
       "id": 169,
@@ -1197,14 +1197,14 @@
       "question": "stop/ use advising/ It’s no/ him to/ smoking./",
       "options": [],
       "answer": "It’s no use advising him to stop smoking.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “no use advising him to stop smoking”. Câu hoàn chỉnh: “It’s no use advising him to stop smoking.”."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “no use advising him to stop smoking”. Câu hoàn chỉnh: “It’s no use advising him to stop smoking.”."
     },
     {
       "id": 172,
       "question": "in finding/ I’m not/ job./ interested/ a new/",
       "options": [],
       "answer": "I’m not interested in finding a new job.",
-      "explanation": "Câu kể: chủ ngữ “I” đứng đầu, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “not interested in finding a new job”. Câu hoàn chỉnh: “I’m not interested in finding a new job.”."
+      "explanation": "Câu kể: chủ ngữ “I”, viết liền với động từ thành “I’m” (= I am), rồi mới đến phần còn lại “not interested in finding a new job”. Câu hoàn chỉnh: “I’m not interested in finding a new job.”."
     },
     {
       "id": 173,
@@ -1218,7 +1218,7 @@
       "question": "a short/ time./ They stopped/ restaurant for/ at the/",
       "options": [],
       "answer": "They stopped at the restaurant for a short time.",
-      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “They stopped at the restaurant for a short time.”."
+      "explanation": "Câu kể: chủ ngữ “They” đứng đầu, tiếp theo là động từ “stopped”, cuối cùng là phần bổ sung “at the restaurant for a short time”. Câu hoàn chỉnh: “They stopped at the restaurant for a short time.”."
     },
     {
       "id": 175,
@@ -1239,14 +1239,14 @@
       "question": "cold two/ Ban/ caught a/ terrible/ days ago./",
       "options": [],
       "answer": "Ban caught a terrible cold two days ago.",
-      "explanation": "Câu kể: chủ ngữ “Ban” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Ban caught a terrible cold two days ago.”."
+      "explanation": "Câu kể: chủ ngữ “Ban” đứng đầu, tiếp theo là động từ “caught”, cuối cùng là phần bổ sung “a terrible cold two days ago”. Câu hoàn chỉnh: “Ban caught a terrible cold two days ago.”."
     },
     {
       "id": 178,
       "question": "The chairman/ holding/ next week./ suggested/ another meeting/",
       "options": [],
       "answer": "The chairman suggested holding another meeting next week.",
-      "explanation": "Câu kể: chủ ngữ “The chairman” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “The chairman suggested holding another meeting next week.”."
+      "explanation": "Câu kể: chủ ngữ “The chairman” đứng đầu, tiếp theo là động từ “suggested”, cuối cùng là phần bổ sung “holding another meeting next week”. Câu hoàn chỉnh: “The chairman suggested holding another meeting next week.”."
     },
     {
       "id": 179,
@@ -1267,7 +1267,7 @@
       "question": "twenty-four/ sleeping./ worked for/ hours without/ Sometimes he/",
       "options": [],
       "answer": "Sometimes he worked for twenty-four hours without sleeping.",
-      "explanation": "Câu kể: chủ ngữ “Sometimes” đứng đầu, rồi mới đến động từ và phần bổ sung. Câu hoàn chỉnh: “Sometimes he worked for twenty-four hours without sleeping.”."
+      "explanation": "Câu kể: chủ ngữ “Sometimes he” đứng đầu, tiếp theo là động từ “worked”, cuối cùng là phần bổ sung “for twenty-four hours without sleeping”. Câu hoàn chỉnh: “Sometimes he worked for twenty-four hours without sleeping.”."
     },
     {
       "id": 182,
@@ -1344,7 +1344,7 @@
       "question": "to/ make/ difficult/ It’s not/ a new doll./",
       "options": [],
       "answer": "It’s not difficult to make a new doll.",
-      "explanation": "Câu kể: chủ ngữ “It” đứng đầu, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not difficult to make a new doll”. Câu hoàn chỉnh: “It’s not difficult to make a new doll.”."
+      "explanation": "Câu kể: chủ ngữ “It”, viết liền với động từ thành “It’s” (= It is), rồi mới đến phần còn lại “not difficult to make a new doll”. Câu hoàn chỉnh: “It’s not difficult to make a new doll.”."
     },
     {
       "id": 193,
@@ -1372,7 +1372,7 @@
       "question": "evening./ You/ alone in the/ should not/ go out/",
       "options": [],
       "answer": "You should not go out alone in the evening.",
-      "explanation": "Câu kể: chủ ngữ “You” đứng đầu (chủ ngữ “you” luôn đi với “should”), tiếp theo là “should”, cuối cùng là phần còn lại “not go out alone in the evening”. Câu hoàn chỉnh: “You should not go out alone in the evening.”."
+      "explanation": "Câu kể: chủ ngữ “You” đứng đầu, tiếp theo là “should”, cuối cùng là phần còn lại “not go out alone in the evening”. Câu hoàn chỉnh: “You should not go out alone in the evening.”."
     },
     {
       "id": 197,
