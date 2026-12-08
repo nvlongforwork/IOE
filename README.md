@@ -39,6 +39,23 @@ không còn phụ thuộc CDN Tailwind khi chạy.
 
 ## Kiểm tra dữ liệu
 
-Chạy `python scripts/verify_media.py` sau khi thêm hoặc sửa nội dung.
+Chạy hai lệnh sau mỗi khi thêm hoặc sửa nội dung:
+
+- `python3 scripts/verify_media.py` — kiểm ảnh và audio: mọi đường dẫn đều
+  tồn tại và nằm trong `media/`.
+- `python3 scripts/kiem_giai_thich.py` — kiểm phần giải thích của 27.808 câu.
+  Thêm `--chi-tiet` để xem ví dụ, `--lop 5` để chỉ kiểm một khối. Thoát với
+  mã 1 nếu có lỗi nên dùng được trong CI.
+
+`scripts/kiem_giai_thich.py` bắt 16 kiểu sai, tất cả đều đã xảy ra thật
+trong kho đề này: giải thích để trống hoặc chỉ chép lại đáp án; dùng lại
+khuôn vòng vo kiểu "đáp án đúng vì nó phù hợp"; viết bằng tiếng Anh; câu
+"hoàn chỉnh" mà vẫn còn ô trống; tách câu nhầm ở chữ viết tắt (`Mr.`,
+`Mrs.`); số chữ cái hoặc số ô trống không khớp đáp án; giải thích kiểu câu
+sắp xếp gắn nhầm vào câu không phải sắp xếp; tiền tố phương án (`C. `) lọt
+vào giải thích hoặc vào đáp án của câu không có lựa chọn; nháy kép cong
+không cân; và khuôn mới lặp trên 20 lần mà không chứa nội dung riêng của
+câu nào.
+
 `scripts/migrate_media.py` và `scripts/download_audio.py` ghi lại quy trình
 chuyển đổi từ cấu trúc dữ liệu cũ.
