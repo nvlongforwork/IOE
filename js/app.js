@@ -15,6 +15,12 @@
     };
 
     const POINTS_PER_QUESTION = 10;
+    const MEDIA_BASE_URL = 'https://raw.githubusercontent.com/nvlongforwork/IOE-MEDIA/main/';
+
+    function mediaUrl(path) {
+        if (!path.startsWith('media/')) throw new Error('Đường dẫn tài nguyên không hợp lệ');
+        return new URL(path, MEDIA_BASE_URL).href;
+    }
 
     function escapeHtml(str) {
         const d = document.createElement('div');
@@ -90,7 +96,7 @@
     async function fetchQuestions(fileName, count) {
         try {
         modal.show('Đang tải...','Vui lòng chờ...',[],'fa-spinner fa-spin','text-blue-500');
-        const res = await fetch(`./${fileName}`);
+        const res = await fetch(mediaUrl(fileName));
         if (!res.ok) throw new Error(`Không tìm thấy file: <b>${fileName}</b>`);
         const raw = await res.json();
         modal.hide();
@@ -465,7 +471,7 @@
         }
         const qImgEl = document.getElementById('question-image');
         if (q.image) {
-        qImgEl.innerHTML = `<img src="${q.image}" class="max-w-full rounded-xl mx-auto block question-media">`;
+        qImgEl.innerHTML = `<img src="${mediaUrl(q.image)}" class="max-w-full rounded-xl mx-auto block question-media">`;
         qImgEl.classList.remove('hidden');
         } else {
         qImgEl.innerHTML = '';
@@ -475,7 +481,7 @@
         const audPlayer = document.getElementById('audio-player');
         const audSrc = document.getElementById('audio-src');
         if (q.audio) {
-        audSrc.src = q.audio;
+        audSrc.src = mediaUrl(q.audio);
         audPlayer.load();
         qAudEl.classList.remove('hidden');
         } else {

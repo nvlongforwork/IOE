@@ -9,16 +9,12 @@
 - `css/styles.css`: các kiểu giao diện bổ sung.
 - `js/app.js`: xử lý bài thi, chấm điểm và giao diện.
 - `tailwind.config.cjs` và `css/tailwind.input.css`: cấu hình và nguồn để biên dịch lại CSS.
-- `media/json/lop<lớp>/vong<vòng>/cd<chuyên đề>.json`: 140 bộ câu hỏi, chia từ lớn
-  đến nhỏ theo lớp, vòng thi rồi chuyên đề (ví dụ `media/json/lop3/vong2/cd4.json`).
-- `media/images/lop<lớp>/vong<vòng>/cd<chuyên đề>/`: ảnh minh họa của câu hỏi,
-  chia cùng cách với câu hỏi. Ảnh dùng ở nhiều chuyên đề được nhân bản vào
-  từng thư mục để mỗi chuyên đề là một bộ hoàn chỉnh.
-- `media/audio/lop<lớp>/`: các MP3 dùng trong câu hỏi, chia theo lớp. Bản ghi
-  dùng chung giữa các vòng của cùng một lớp chỉ lưu một lần; dùng chung giữa
-  nhiều lớp thì nhân bản vào từng lớp. `sources.json` ghi nguồn gốc tải về.
+- [IOE-MEDIA](https://github.com/nvlongforwork/IOE-MEDIA): giữ toàn bộ thư mục
+  `media/`, gồm 140 bộ JSON câu hỏi, ảnh, MP3 và `media/audio/sources.json`.
+  `js/app.js` tải trực tiếp các file ở nhánh `main` qua `raw.githubusercontent.com`.
+  Các đường dẫn `media/...` trong JSON vẫn giữ nguyên.
 
-Ứng dụng tải câu hỏi và tài nguyên qua đường dẫn từ thư mục gốc của website.
+Ứng dụng cần kết nối Internet để tải câu hỏi, ảnh và audio từ repo media.
 Để chạy trên máy, hãy dùng một máy chủ HTTP thay vì mở `index.html`
 trực tiếp, ví dụ:
 
@@ -41,9 +37,10 @@ không còn phụ thuộc CDN Tailwind khi chạy.
 
 Chạy hai lệnh sau mỗi khi thêm hoặc sửa nội dung:
 
-- `python3 scripts/verify_media.py` — kiểm ảnh và audio: mọi đường dẫn đều
-  tồn tại và nằm trong `media/`.
-- `python3 scripts/kiem_giai_thich.py` — kiểm phần giải thích của 27.808 câu.
+- `IOE_MEDIA_ROOT=/duong/dan/IOE-MEDIA/media python3 scripts/verify_media.py`
+  — kiểm mọi đường dẫn ảnh và audio trong repo media.
+- `IOE_MEDIA_ROOT=/duong/dan/IOE-MEDIA/media python3 scripts/kiem_giai_thich.py`
+  — kiểm phần giải thích của 27.808 câu.
   Thêm `--chi-tiet` để xem ví dụ, `--lop 5` để chỉ kiểm một khối. Thoát với
   mã 1 nếu có lỗi nên dùng được trong CI.
 
@@ -57,5 +54,6 @@ vào giải thích hoặc vào đáp án của câu không có lựa chọn; nh�
 không cân; và khuôn mới lặp trên 20 lần mà không chứa nội dung riêng của
 câu nào.
 
-`scripts/migrate_media.py` và `scripts/download_audio.py` ghi lại quy trình
-chuyển đổi từ cấu trúc dữ liệu cũ.
+Workflow CI tự clone IOE-MEDIA để chạy hai bộ kiểm. Khi thêm nội dung, hãy
+chỉnh trong IOE-MEDIA rồi chạy bộ kiểm trước khi dùng trên app. Các script
+`migrate_media.py` và `download_audio.py` chỉ ghi lại quá trình chuyển đổi cũ.

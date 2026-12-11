@@ -13,10 +13,12 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import argparse
 import json
+import os
 import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+MEDIA_ROOT = Path(os.environ.get("IOE_MEDIA_ROOT", ROOT / "media")).resolve()
 # Từ chức năng tiếng Anh: nhiều từ loại này mà không có dấu tiếng Việt
 # thì gần như chắc chắn cả câu viết bằng tiếng Anh.
 TU_CHUC_NANG_ANH = re.compile(
@@ -97,7 +99,7 @@ def so_o_trong(de):
 
 
 def nap(lop_loc=None):
-    for path in sorted((ROOT / "media" / "json").glob("**/*.json")):
+    for path in sorted((MEDIA_ROOT / "json").glob("**/*.json")):
         lop = re.search(r"lop(\d)", str(path))
         if lop_loc and (not lop or int(lop.group(1)) != lop_loc):
             continue
@@ -115,7 +117,7 @@ def kiem(lop_loc=None):
 
     for path, phan, q in nap(lop_loc):
         tong += 1
-        viet_tat_duong_dan = str(path.relative_to(ROOT))
+        viet_tat_duong_dan = "media/" + str(path.relative_to(MEDIA_ROOT))
         o = f"{viet_tat_duong_dan} id={q.get('id')}"
         gt_goc = q.get("explanation") or ""
         gt = bo_the(gt_goc).strip()
@@ -234,6 +236,8 @@ def kiem(lop_loc=None):
 
 
 def main():
+    if not (MEDIA_ROOT / "json").is_dir():
+        sys.exit(f"Missing IOE media JSON: {MEDIA_ROOT / 'json'}")
     ap = argparse.ArgumentParser(description="Kiểm tra phần giải thích của câu hỏi.")
     ap.add_argument("--chi-tiet", action="store_true", help="in kèm ví dụ của mỗi lỗi")
     ap.add_argument("--lop", type=int, default=None, help="chỉ kiểm một khối (3-9)")
