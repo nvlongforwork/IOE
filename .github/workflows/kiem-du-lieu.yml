@@ -20,29 +20,40 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # Bộ kiểm này chỉ đọc media/json (13 MB), không cần tải ảnh và audio
-      # (hơn 300 MB), nên dùng sparse-checkout cho nhanh.
+      # Chỉ tải mã kiểm và 13 MB JSON từ IOE-MEDIA.
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             scripts
-            media/json
           sparse-checkout-cone-mode: true
+      - name: Tải JSON từ IOE-MEDIA
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/nvlongforwork/IOE-MEDIA.git /tmp/ioe-media
+          git -C /tmp/ioe-media sparse-checkout set media/json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Kiểm phần giải thích của 27.808 câu
         run: python3 scripts/kiem_giai_thich.py --chi-tiet
+        env:
+          IOE_MEDIA_ROOT: /tmp/ioe-media/media
 
   media:
     name: Ảnh và audio
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      # Bộ kiểm này phải mở từng file ảnh và audio nên cần toàn bộ repo.
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+          sparse-checkout-cone-mode: true
+      - name: Tải IOE-MEDIA
+        run: git clone --depth 1 https://github.com/nvlongforwork/IOE-MEDIA.git /tmp/ioe-media
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Kiểm ảnh và audio
         run: python3 scripts/verify_media.py
+        env:
+          IOE_MEDIA_ROOT: /tmp/ioe-media/media
